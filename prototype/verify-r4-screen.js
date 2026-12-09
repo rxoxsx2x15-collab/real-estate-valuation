@@ -85,6 +85,13 @@ const MANSION = { buildYear: 2005, area: 70, floor: 5, totalFloors: 10, hasEleva
 function houseMarket(mid) {
   return { low: mid * 0.95, mid: mid, high: mid * 1.05, land: 2000, landLow: 1900, landHigh: 2100 };
 }
+// v1.23: 再販想定価格 S（万円）を狙って作る戸建て相場。S = 相場 × 再販係数 ＋ リフォーム費 のうち、
+// 現状相場を十分大きく置いて係数を 0.9 側（相場の掛け替えなし）に固定し、相場 = S − リフォーム費 とする
+const HOUSE_R_MAN = 900; // HOUSE（延床60㎡）: 面積階梯 650万円 ＋ 戸建て加算 250万円（実値は [1] の前提チェックで検証する）
+function houseMarketForResale(Sman) {
+  const m = Sman - HOUSE_R_MAN;
+  return { low: m * 0.95, mid: m, high: m * 1.05, land: 2000, landLow: 1900, landHigh: 2100, asIsMid: 2000, resaleScalable: m };
+}
 
 const DEMOLITION_NOTE = "建物を解体して土地として売却する前提で目安を計算しています";
 const AS_IS_NOTE = "お部屋の状態によっては、現状のまま売却できる場合もあります。その場合は、担当者が状態を確認したうえで正式に査定します。";
@@ -92,20 +99,22 @@ const AS_IS_NOTE = "お部屋の状態によっては、現状のまま売却で
 /* ---------- 1. 手数料境界 ---------- */
 console.log("[1] 再販仲介手数料の境界（1,000万円）");
 {
-  run("house", HOUSE, STATS_OK, houseMarket(1000));
+  check("前提: 戸建て延床60㎡のリフォーム費（加算込み）は 900万円",
+    globalThis.BuyoutEngine.renovationCost(HOUSE.buildingArea, true) === HOUSE_R_MAN * 10000);
+  run("house", HOUSE, STATS_OK, houseMarketForResale(1000));
   const rec = app.getRecord();
   const bd = rec.buyout.engine.mid.breakdown;
   check("通常分岐で計算している", rec.buyout.demolitionBranch === false);
   check("S=10,000,000円ちょうど", bd.resalePrice === 10000000, "S=" + bd.resalePrice);
   check("S=1,000万円ちょうど → resaleFee=220,000", bd.resaleFee === 220000, "resaleFee=" + bd.resaleFee);
 
-  run("house", HOUSE, STATS_OK, houseMarket(1000.01)); // S=10,000,100円
+  run("house", HOUSE, STATS_OK, houseMarketForResale(1000.01)); // S=10,000,100円
   const bd2 = app.getRecord().buyout.engine.mid.breakdown;
   check("S=1,000万円を少し超える（" + bd2.resalePrice + "円）→ resaleFee=round(S×0.02)",
     bd2.resalePrice > 10000000 && bd2.resaleFee === Math.round(bd2.resalePrice * 0.02),
     "resaleFee=" + bd2.resaleFee);
 
-  run("house", HOUSE, STATS_OK, houseMarket(1001)); // S=10,010,000円
+  run("house", HOUSE, STATS_OK, houseMarketForResale(1001)); // S=10,010,000円
   const bd3 = app.getRecord().buyout.engine.mid.breakdown;
   check("S=1,001万円 → resaleFee=" + Math.round(10010000 * 0.02), bd3.resaleFee === Math.round(10010000 * 0.02), "resaleFee=" + bd3.resaleFee);
 }
@@ -114,21 +123,25 @@ console.log("[1] 再販仲介手数料の境界（1,000万円）");
 console.log("[2] 適用外ライン（500万円）: 非解体分岐は表示の出し分けに使わない（v1.19）／解体分岐は従来どおり対象外");
 {
   // 非解体分岐（v1.19）: ラインは前提切替線でも価格を出さない線でもない。
-  // mid=500万円は通常計算が計算不能で、下限表示の上限（300万円）超のため stage 2（個別査定誘導）になる
-  const html = run("house", HOUSE, STATS_OK, houseMarket(500));
-  check("通常分岐 mid=500万円 → stage 2 の誘導画面（price-card を含まない）", html.indexOf("price-card") === -1);
-  check("通常分岐 mid=500万円 → 「個別査定で確認します」を表示", html.indexOf("個別査定で確認します") !== -1);
-  check("通常分岐 mid=500万円 → 「買取目安の対象外」を含まない", html.indexOf("買取目安の対象外") === -1);
-  check("通常分岐 mid=500万円 → stage=2", app.getRecord().stage === 2, JSON.stringify(app.getRecord().stage));
-  check("通常分岐 mid=500万円 → assessment_fallback_individual（reason=as_is, fallback_stage=2）",
+  // v1.23: 再販想定にリフォーム費が載り、控除側と相殺されるため、計算可否は「現状相場 × 係数 が
+  // 手数料・銀行手数料・その他費用・粗利の合計（約338万円）を上回るか」で決まる。
+  // 現状相場300万円（相場 mid=270万円）は計算不能で、下限表示の上限（現状相場200万円）超のため stage 2（個別査定誘導）
+  const html = run("house", HOUSE, STATS_OK, houseMarket(270));
+  check("通常分岐 現状相場300万円 → stage 2 の誘導画面（price-card を含まない）", html.indexOf("price-card") === -1);
+  check("通常分岐 現状相場300万円 → 「個別査定で確認します」を表示", html.indexOf("個別査定で確認します") !== -1);
+  check("通常分岐 現状相場300万円 → 「買取目安の対象外」を含まない", html.indexOf("買取目安の対象外") === -1);
+  check("通常分岐 現状相場300万円 → stage=2", app.getRecord().stage === 2, JSON.stringify(app.getRecord().stage));
+  check("通常分岐 現状相場300万円 → assessment_fallback_individual（reason=as_is, fallback_stage=2）",
     lastEvent().event === "assessment_fallback_individual" && lastEvent().reason === "as_is" && lastEvent().fallback_stage === 2, JSON.stringify(lastEvent()));
+  check("通常分岐 現状相場300万円 → 再販想定にリフォーム費が載る（S = 300万円 × 1.0 ＋ 900万円）",
+    app.getRecord().buyout.resaleYen.mid === 12000000 && app.getRecord().buyout.resaleFactor === 1, JSON.stringify(app.getRecord().buyout.resaleYen));
 
-  // 通常分岐（延床60㎡）は通常計算の費用合計が約1,224万円のため、510万円でも計算不能 → stage 2
-  const html2 = run("house", HOUSE, STATS_OK, houseMarket(510));
+  // 再販想定が500万円を超える（適用外フラグなし）でも、計算不能なら stage 2
+  const html2 = run("house", HOUSE, STATS_OK, houseMarket(280));
   const flags = app.getRecord().buyout.engine.mid.flags;
-  check("通常分岐 mid=510万円 → 適用外フラグなし", flags.belowEligibilityLine === false);
-  check("通常分岐 mid=510万円 → 「買取目安の対象外」を含まない", html2.indexOf("買取目安の対象外") === -1);
-  check("通常分岐 mid=510万円 → stage 2 の誘導画面（price-card を含まない）",
+  check("通常分岐 現状相場311万円 → 適用外フラグなし", flags.belowEligibilityLine === false);
+  check("通常分岐 現状相場311万円 → 「買取目安の対象外」を含まない", html2.indexOf("買取目安の対象外") === -1);
+  check("通常分岐 現状相場311万円 → stage 2 の誘導画面（price-card を含まない）",
     app.getRecord().stage === 2 && html2.indexOf("price-card") === -1 && lastEvent().reason === "as_is", JSON.stringify(lastEvent()));
 
   // 解体分岐（費用合計 約483万円）なら 500万円境界の両側を画面で確認できる
@@ -189,7 +202,7 @@ console.log("[4] 現状売りの案内文");
   check("買取適用外フォールバック（解体分岐）→ 案内文を含まない", htmlB.indexOf(AS_IS_NOTE) === -1);
   check("買取適用外フォールバック（解体分岐）→ 「買取目安の対象外」を表示", htmlB.indexOf("買取目安の対象外") !== -1);
   // stage 2 の誘導画面では、現状売りの「目安」は出さず、個別査定で確認する趣旨の案内になる（v1.19）
-  const htmlS2 = run("house", HOUSE, STATS_OK, houseMarket(500));
+  const htmlS2 = run("house", HOUSE, STATS_OK, houseMarket(270));
   check("stage 2 の誘導画面 → 現状のまま売却の案内を含む", htmlS2.indexOf("現状のまま売却できる場合があります") !== -1);
   check("stage 2 の誘導画面 → 個別査定で確認する文言を含む", htmlS2.indexOf("個別に査定します") !== -1);
   check("stage 2 の誘導画面 → price-card を含まない（目安を出さない）", htmlS2.indexOf("price-card") === -1);
@@ -283,7 +296,10 @@ console.log("[6] R-5: 階数補正カーブ・最上階・上限・EV切替・�
   const s1 = app.getRecord().buyout.engine.mid.breakdown.resalePrice;
   run("mansion", m(3, 10, true), STATS_OK, app.calcMansion(m(3, 10, true), STATS_OK));
   const s3 = app.getRecord().buyout.engine.mid.breakdown.resalePrice;
-  check("(g) 査定記録の再販想定価格 1階/3階 ≒ 0.95（" + s1 + " / " + s3 + "）", Math.abs(s1 / s3 - 0.95) < 1e-6, "比=" + (s1 / s3));
+  // v1.23: 再販想定 = 相場部分 ＋ リフォーム費。階数補正の比は相場部分（リフォーム費を除いた部分）に現れる
+  const rAdd = app.getRecord().buyout.renovationAdded;
+  check("(g) 査定記録の再販想定価格（リフォーム費を除く相場部分）1階/3階 ≒ 0.95（" + (s1 - rAdd) + " / " + (s3 - rAdd) + "）",
+    rAdd > 0 && Math.abs((s1 - rAdd) / (s3 - rAdd) - 0.95) < 1e-6, "比=" + ((s1 - rAdd) / (s3 - rAdd)));
 }
 
 /* ---------- 7. 低価格帯フォールバック（v1.19 再編: stage 2=個別査定誘導／stage 3=下限表示） ---------- */
@@ -299,9 +315,9 @@ console.log("[7] 低価格帯フォールバック: stage 2 の誘導画面／st
   check("通常案件 → 旧・現状売り前提ラベルを含まない", htmlN.indexOf(STAGE2_LABEL) === -1);
   check("通常案件 → assessment_complete の fallback_stage=1", lastEvent().event === "assessment_complete" && lastEvent().fallback_stage === 1, JSON.stringify(lastEvent()));
 
-  // stage 2: ライン超（800万円）でも通常計算が計算不能なら、目安を出さず個別査定へ誘導する
-  const htmlS2 = run("mansion", MANSION, STATS_OK, { low: 760, mid: 800, high: 840 });
-  check("マンション mid=800万円 → stage=2", app.getRecord().stage === 2);
+  // stage 2: 通常計算が計算不能なら、目安を出さず個別査定へ誘導する（v1.23: 現状相場300万円＝相場 mid 270万円）
+  const htmlS2 = run("mansion", MANSION, STATS_OK, { low: 243, mid: 270, high: 297 });
+  check("マンション 現状相場300万円 → stage=2", app.getRecord().stage === 2);
   check("stage 2 → price-card を含まない（目安を出さない）", htmlS2.indexOf("price-card") === -1);
   check("stage 2 → 旧・現状売り前提ラベルを含まない", htmlS2.indexOf(STAGE2_LABEL) === -1);
   check("stage 2 → 「個別査定で確認します」を含む", htmlS2.indexOf("個別査定で確認します") !== -1);
@@ -312,9 +328,9 @@ console.log("[7] 低価格帯フォールバック: stage 2 の誘導画面／st
     lastEvent().event === "assessment_fallback_individual" && lastEvent().reason === "as_is" && lastEvent().fallback_stage === 2, JSON.stringify(lastEvent()));
   check("stage 2 → premise は renovated のまま（現状売り前提で計算していない）", app.getRecord().buyout.engine.mid.details.premise === "renovated");
 
-  // stage 3: 再販想定が概ね300万円以下の最深部は下限表示で受ける
-  const htmlS3 = run("mansion", MANSION, STATS_OK, { low: 180, mid: 200, high: 220 });
-  check("マンション mid=200万円 → stage=3", app.getRecord().stage === 3);
+  // stage 3（v1.23）: 現状相場（係数前）の中央値が200万円以下は下限表示で受ける
+  const htmlS3 = run("mansion", MANSION, STATS_OK, { low: 162, mid: 180, high: 198 });
+  check("マンション 現状相場200万円ちょうど → stage=3", app.getRecord().stage === 3, JSON.stringify(app.getRecord().buyout && app.getRecord().buyout.asIsMarketMidYen));
   check("第3段 → 市場相場カードは表示しない（v1.18）", htmlS3.indexOf("市場相場（仲介で売った場合の目安）") === -1);
   check("第3段 → 「10万円から」の金額表示を含む", htmlS3.indexOf("万円から") !== -1);
   check("第3段 → 下限ポリシーの宣言文を含む", htmlS3.indexOf(FLOOR_POLICY) !== -1);
@@ -325,6 +341,8 @@ console.log("[7] 低価格帯フォールバック: stage 2 の誘導画面／st
   check("第3段 → 現状売り前提ラベルを含まない", htmlS3.indexOf(STAGE2_LABEL) === -1);
   check("第3段 → CTA を含む", htmlS3.indexOf("正式な買取価格を聞く") !== -1);
   check("第3段 → fallback_stage=3", lastEvent().event === "assessment_complete" && lastEvent().fallback_stage === 3, JSON.stringify(lastEvent()));
+  run("mansion", MANSION, STATS_OK, { low: 162, mid: 180.09, high: 198 });
+  check("マンション 現状相場200.1万円 → stage=2（下限表示の上限を超える）", app.getRecord().stage === 2);
 
   // 解体分岐の最深部: 第2段・第3段に進まず、従来どおり計算不能フォールバック（下限表示もしない）
   const demoDeep = Object.assign({}, HOUSE, { buildYear: 1979, buildingArea: 200 });
@@ -464,7 +482,7 @@ console.log("[9] v1.18: 結果画面は買取目安カード単独構成（仲�
   check("査定記録 → 買取エンジンの再販想定価格（内部入力）も保持される", rec.buyout.engine.mid.breakdown.resalePrice > 0);
 
   // stage 2（個別査定誘導）では価格カード自体を出さない（v1.19）
-  const htmlS2 = run("mansion", MANSION, STATS_OK, { low: 760, mid: 800, high: 840 });
+  const htmlS2 = run("mansion", MANSION, STATS_OK, { low: 243, mid: 270, high: 297 });
   check("stage 2 → 市場相場カードを含まない", htmlS2.indexOf("市場相場（仲介で売った場合の目安）") === -1);
   check("stage 2 → 買取目安カードも含まない（価格を出さない）", htmlS2.indexOf("買取目安（らくうるが買う場合の目安）") === -1);
 
@@ -682,14 +700,15 @@ console.log("[12] v1.21: 再販想定係数（resaleMedianFactor）の全レイ�
   check("集計DBの生データは不変（セル中央値は係数を掛けていない生値のまま）",
     AGG.wards["01101"].S1["大通西"]["21-30"].median === cellS1.median && cellS1.median > 0);
 
-  // 再販想定価格（エンジンへの入力）が中央値ベース相場 × F になっていること（記録で確認）
+  // 再販想定価格（エンジンへの入力）が 中央値ベース相場 × F ＋ リフォーム費 になっていること（記録で確認。v1.23）
   const inputF = Object.assign({}, MANSION, { buildYear: 2001, area: 70 });
   run("mansion", inputF, stS1, app.calcMansion(inputF, stS1));
   const bdF = app.getRecord().buyout.engine.mid.breakdown;
   const rawStats = { unitMedian: cellS1.median / 10000, q1Ratio: cellS1.q1 / cellS1.median, q3Ratio: cellS1.q3 / cellS1.median, landUnit: 0, n: cellS1.n, level: 0 };
   const midRaw = app.calcMansion(inputF, rawStats).mid;
-  check("再販想定価格（査定記録）≒ 中央値ベースの相場 × " + F,
-    Math.abs(bdF.resalePrice - Math.round(midRaw * F * 10000)) <= 2,
+  const rF = globalThis.BuyoutEngine.renovationCost(inputF.area, false);
+  check("再販想定価格（査定記録）≒ 中央値ベースの相場 × " + F + " ＋ リフォーム費（現状相場1,000万円超のため係数は " + F + "）",
+    app.getRecord().buyout.resaleFactor === F && Math.abs(bdF.resalePrice - (Math.round(midRaw * F * 10000) + rF)) <= 2,
     "resalePrice=" + bdF.resalePrice + " / 中央値ベース=" + Math.round(midRaw * 10000));
 
   /* 算出内訳の非表示（仕様 v1.21 §2.3）:
@@ -720,12 +739,12 @@ console.log("[12] v1.21: 再販想定係数（resaleMedianFactor）の全レイ�
   noBreakdown("通常画面（戸建て）", run("house", HOUSE, STATS_OK, app.calcHouse(HOUSE, STATS_OK)));
 
   // (c) 下限表示画面（stage 3）
-  const htmlFloor = run("mansion", MANSION, STATS_OK, { low: 180, mid: 200, high: 220 });
+  const htmlFloor = run("mansion", MANSION, STATS_OK, { low: 162, mid: 180, high: 198 });
   check("下限表示画面 → 「最低10万円から表示しています」を含む", htmlFloor.indexOf("買取目安は、最低10万円から表示しています") !== -1);
   noBreakdown("下限表示画面（stage 3）", htmlFloor);
 
   // (d) 個別査定の誘導画面（stage 2）
-  noBreakdown("誘導画面（stage 2）", run("mansion", MANSION, STATS_OK, { low: 760, mid: 800, high: 840 }));
+  noBreakdown("誘導画面（stage 2）", run("mansion", MANSION, STATS_OK, { low: 243, mid: 270, high: 297 }));
 
   // (e) 事例不足・対象外の連絡誘導画面
   noBreakdown("連絡誘導画面（事例不足）", run("mansion", MANSION, STATS_FEW, app.calcMansion(MANSION, STATS_FEW)));
@@ -925,6 +944,81 @@ console.log("[13] v1.22: 戸建て実データ接続／フォールバック連�
     htmlNDH.indexOf("price-card") === -1 && htmlNDH.indexOf("この物件は自動査定の対象外です") !== -1);
   check("代表ケース 事例不足 → 個別査定（詳細査定フォーム）へのリンクを含む",
     htmlNDH.indexOf("詳細査定を申し込む") !== -1 && htmlNDH.indexOf("電話で相談する") !== -1);
+}
+
+/* ---------- 14. v1.23: 再販想定 = 現状相場 × 再販係数 ＋ リフォーム費／低価格帯の係数緩和／下限表示の基準／戸建てのレンジ拡大／調整区域の注記 ---------- */
+console.log("[14] v1.23: 内部計算モデル（現状相場×係数＋リフォーム費）／低価格帯の係数／下限表示（現状相場200万円以下）／戸建て案C／調整区域");
+{
+  const ENG = globalThis.BuyoutEngine;
+  const F = PARAMETER_SET.resaleMedianFactor;
+  const M70 = Object.assign({}, MANSION, { area: 70, floorInfoMissing: true }); // 階数補正なし（現状相場 = 単価 × 面積 ÷ 0.9 を厳密に作るため）
+  const R70 = ENG.renovationCost(70, false);
+  function mansionWithAsIs(asIsMan) { // 現状相場（係数前・万円）から、集計単価（係数適用済み）の stats を作る
+    return { unitMedian: asIsMan * F / 70, q1Ratio: 0.9, q3Ratio: 1.1, landUnit: 0, n: 12, level: 0 };
+  }
+  // (a) 通常価格帯（現状相場1,000万円超）: 係数 0.9、S = 現状相場 × 0.9 ＋ R
+  const stHi = mansionWithAsIs(2000);
+  const mkHi = app.calcMansion(M70, stHi);
+  check("(a) calcMansion → 現状相場（係数前）asIsMid を返す", Math.abs(mkHi.asIsMid * F - mkHi.mid) < 1e-9 && mkHi.resaleScalable === mkHi.mid);
+  run("mansion", M70, stHi, mkHi);
+  let b = app.getRecord().buyout;
+  check("(a) 現状相場2,000万円 → 再販係数 0.9", b.resaleFactor === F, "f=" + b.resaleFactor);
+  check("(a) 再販想定 mid = 現状相場 × 0.9 ＋ リフォーム費", Math.abs(b.resaleYen.mid - (Math.round(mkHi.mid * 10000) + R70)) <= 1, JSON.stringify(b.resaleYen));
+  check("(a) 査定記録にリフォーム費の載せ分・現状相場が残る", b.renovationAdded === R70 && Math.abs(b.asIsMarketMidYen - Math.round(mkHi.asIsMid * 10000)) <= 1);
+  check("(a) エンジンの控除側のリフォーム費と載せ分が一致する（相殺＝二重負担の解消）", b.engine.mid.breakdown.renovationOrDemolition === b.renovationAdded);
+  // (b) 低価格帯（現状相場800万円以下）: 係数 1.0
+  const stLo = mansionWithAsIs(500);
+  const mkLo = app.calcMansion(M70, stLo);
+  run("mansion", M70, stLo, mkLo);
+  b = app.getRecord().buyout;
+  check("(b) 現状相場500万円 → 再販係数 1.0", b.resaleFactor === 1, "f=" + b.resaleFactor);
+  check("(b) 再販想定 mid = 現状相場 × 1.0 ＋ リフォーム費", Math.abs(b.resaleYen.mid - (Math.round(mkLo.asIsMid * 10000) + R70)) <= 1, JSON.stringify(b.resaleYen));
+  check("(b) low / high も同じ係数で掛け替える（レンジの形を保つ）",
+    Math.abs((b.resaleYen.low - R70) / (b.resaleYen.mid - R70) - mkLo.low / mkLo.mid) < 1e-6 &&
+    Math.abs((b.resaleYen.high - R70) / (b.resaleYen.mid - R70) - mkLo.high / mkLo.mid) < 1e-6);
+  // (c) 移行帯（800万〜1,000万円）は線形
+  run("mansion", M70, mansionWithAsIs(900), app.calcMansion(M70, mansionWithAsIs(900)));
+  b = app.getRecord().buyout;
+  check("(c) 現状相場900万円 → 再販係数 0.95（線形）", Math.abs(b.resaleFactor - 0.95) < 1e-9, "f=" + b.resaleFactor);
+  // (d) 下限表示（stage 3）は現状相場200万円以下で発動し、計算可否に依存しない
+  run("mansion", M70, mansionWithAsIs(200), app.calcMansion(M70, mansionWithAsIs(200)));
+  check("(d) 現状相場200万円 → stage 3（下限表示）", app.getRecord().stage === 3);
+  run("mansion", M70, mansionWithAsIs(250), app.calcMansion(M70, mansionWithAsIs(250)));
+  check("(d) 現状相場250万円（計算不能）→ stage 2（個別査定誘導）", app.getRecord().stage === 2);
+  run("mansion", M70, mansionWithAsIs(400), app.calcMansion(M70, mansionWithAsIs(400)));
+  check("(d) 現状相場400万円 → stage 1（新モデルではリフォーム費が相殺され、低価格でも目安が出る）",
+    app.getRecord().stage === 1 && app.getRecord().buyout.mid > 0, JSON.stringify(app.getRecord().buyout.mid));
+  check("(d) 旧基準のパラメータ（再販想定300万円以下）は廃止されている", PARAMETER_SET.lowPriceFallback.floorDisplayMaxResaleYen === undefined);
+
+  // (e) 戸建て（通常分岐）: レンジ拡大・信頼度 C・専用注記
+  const mkH = app.calcHouse(HOUSE, STATS_OK);
+  check("(e) 戸建て通常分岐 → houseRangeWidened=true", mkH.houseRangeWidened === true);
+  const W = PARAMETER_SET.houseRangeWiden;
+  check("(e) 戸建て通常分岐 → 四分位の上下乖離に houseRangeWiden（" + W + "）を乗じる",
+    Math.abs(mkH.low - mkH.mid * (1 - (1 - STATS_OK.q1Ratio) * W)) < 1e-9 && Math.abs(mkH.high - mkH.mid * (1 + (STATS_OK.q3Ratio - 1) * W)) < 1e-9);
+  check("(e) 戸建て → 現状相場 = 土地 ÷ 0.9 ＋ 建物、掛け替え対象は土地のみ",
+    Math.abs(mkH.asIsMid - (mkH.land / F + mkH.building)) < 1e-9 && mkH.resaleScalable === mkH.land);
+  const htmlH = run("house", HOUSE, STATS_OK, mkH);
+  check("(e) 戸建て通常分岐 → 信頼度 C（計測イベント）", lastEvent().reliability === "C", JSON.stringify(lastEvent()));
+  check("(e) 戸建て通常分岐 → 幅を広めに出す注記を含む", htmlH.indexOf("house-range-note") !== -1);
+  check("(e) 戸建て通常分岐 → 「事例が少ない」注記は出さない（理由が違うため）", htmlH.indexOf("事例が少ないため") === -1);
+  const mkM = app.calcMansion(MANSION, STATS_OK);
+  check("(e) マンションには戸建てのレンジ拡大を掛けない", !mkM.houseRangeWidened && run("mansion", MANSION, STATS_OK, mkM).indexOf("house-range-note") === -1);
+  // (f) 解体分岐は新モデル・係数緩和・レンジ拡大の対象外（土地 × 0.9 のみ）
+  const demo = Object.assign({}, HOUSE, { buildYear: 1979 });
+  const mkD = app.calcHouse(demo, STATS_OK);
+  check("(f) 解体分岐 → houseRangeWidened=false", mkD.houseRangeWidened === false);
+  run("house", demo, STATS_OK, mkD);
+  b = app.getRecord().buyout;
+  check("(f) 解体分岐 → 再販想定は土地価格のみ（リフォーム費を載せない・係数は 0.9 のまま）",
+    b.demolitionBranch && b.renovationAdded === 0 && b.resaleFactor === F && b.resaleYen.mid === Math.round(mkD.land * 10000), JSON.stringify(b.resaleYen));
+
+  // (g) 市街化調整区域: 査定前の入力画面で対象外と断る注記（自動判定はしない）
+  const houseHtml = fs.readFileSync(path.join(__dirname, "house.html"), "utf8");
+  const formPart = houseHtml.slice(houseHtml.indexOf('<form id="assessForm"'), houseHtml.indexOf("</form>"));
+  check("(g) 戸建て入力フォーム内に市街化調整区域の注記がある（送信ボタンより前）",
+    formPart.indexOf("市街化調整区域にある物件は、自動査定（目安の表示）の対象外です") !== -1 &&
+    formPart.indexOf("市街化調整区域") < formPart.indexOf('type="submit"'));
 }
 
 /* ---------- まとめ ---------- */

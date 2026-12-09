@@ -27,7 +27,7 @@ function mansion(S, extra) {
 
 section("0. パラメータ");
 test("version と parameterHash（8桁16進・決定的・変更で変化）", function () {
-  assert.strictEqual(P.version, "2026-12-04.2");
+  assert.strictEqual(P.version, "2026-12-09.1");
   var h = paramsMod.parameterHash();
   assert.match(h, /^[0-9a-f]{8}$/);
   assert.strictEqual(paramsMod.parameterHash(), h);
@@ -250,7 +250,7 @@ test("otherCosts 未指定・不正な propertyType はエラー", function () {
 });
 test("details に parameterVersion と parameterHash が入る", function () {
   var r = E.calcBuyout(mansion(20000000));
-  assert.strictEqual(r.details.parameterVersion, "2026-12-04.2");
+  assert.strictEqual(r.details.parameterVersion, "2026-12-09.1");
   assert.strictEqual(r.details.parameterHash, paramsMod.parameterHash());
 });
 
@@ -276,11 +276,11 @@ test("適用外ラインは表示の出し分けに使わない（mid=4,900,000�
   // v1.19: ライン以下でも「前提切替」や「下限表示への自動振り分け」はしない。
   // 現行パラメータでは、非解体分岐でライン以下（S≤500万円）の通常計算は構造的に計算不能になる
   // （リフォーム費の最小 550万円＋粗利200万円等が S を上回るため）ため、
-  // ライン以下・計算不能の受け皿は「下限表示の上限（300万円）以下かどうか」で決まる。
-  var out = E.calcBuyoutRangeWithFallback(mansion(0), { low: 4600000, mid: 4900000, high: 5200000 });
+  // ライン以下・計算不能の受け皿は「現状相場が下限表示の上限（200万円。v1.23）以下かどうか」で決まる。
+  var out = E.calcBuyoutRangeWithFallback(mansion(0, { asIsMarketMid: 3000000 }), { low: 4600000, mid: 4900000, high: 5200000 });
   assert.strictEqual(out.results.mid.flags.belowEligibilityLine, true);
   assert.strictEqual(out.results.mid.flags.notCalculable, true);
-  assert.strictEqual(out.stage, 2); // 300万円超のため下限表示ではなく個別査定誘導
+  assert.strictEqual(out.stage, 2); // 現状相場が200万円超のため下限表示ではなく個別査定誘導
   assert.strictEqual(out.floorDisplay, false);
 });
 test("計算不能・ライン超（mid=8,000,000）は stage 2（個別査定誘導）", function () {
@@ -293,20 +293,32 @@ test("計算不能・ライン超（mid=8,000,000）は stage 2（個別査定�
   // 現状売り前提の再計算は行わない（results は通常計算の結果のまま）
   assert.strictEqual(out.results.mid.details.premise, "renovated");
 });
-test("計算不能・再販想定が下限表示の上限（300万円）以下は stage 3（下限表示）", function () {
-  var out = E.calcBuyoutRangeWithFallback(mansion(0), { low: 1900000, mid: 2090000, high: 2300000 });
+test("v1.23: 現状相場（係数前）が200万円以下は stage 3（下限表示）", function () {
+  var out = E.calcBuyoutRangeWithFallback(mansion(0, { asIsMarketMid: 1800000 }), { low: 7700000, mid: 8120000, high: 8500000 });
   assert.strictEqual(out.stage, 3);
   assert.strictEqual(out.floorDisplay, true);
   assert.strictEqual(out.floorDisplayYen, 100000);
   assert.strictEqual(out.results.mid.flags.notCalculable, true);
 });
-test("下限表示の価格帯の境界: mid=3,000,000 は stage 3／3,000,001 は stage 2", function () {
-  var at = E.calcBuyoutRangeWithFallback(mansion(0), { low: 2900000, mid: 3000000, high: 3100000 });
+test("v1.23: 下限表示の境界: 現状相場 2,000,000 は stage 3／2,000,001 は stage 2（計算不能時）", function () {
+  var range = { low: 7900000, mid: 8300000, high: 8700000 };
+  var at = E.calcBuyoutRangeWithFallback(mansion(0, { asIsMarketMid: 2000000 }), range);
   assert.strictEqual(at.stage, 3);
   assert.strictEqual(at.floorDisplay, true);
-  var over = E.calcBuyoutRangeWithFallback(mansion(0), { low: 2900001, mid: 3000001, high: 3100001 });
+  var over = E.calcBuyoutRangeWithFallback(mansion(0, { asIsMarketMid: 2000001 }), range);
   assert.strictEqual(over.stage, 2);
   assert.strictEqual(over.floorDisplay, false);
+});
+test("v1.23: 現状相場200万円以下は、通常計算で価格が出ても下限表示を優先する", function () {
+  var out = E.calcBuyoutRangeWithFallback(mansion(0, { asIsMarketMid: 1500000 }), { low: 16000000, mid: 20000000, high: 24000000 });
+  assert.strictEqual(out.results.mid.flags.notCalculable, false);
+  assert.strictEqual(out.stage, 3);
+});
+test("v1.23: asIsMarketMid が無い場合は下限表示の判定をしない（旧基準＝再販想定300万円以下は廃止）", function () {
+  var out = E.calcBuyoutRangeWithFallback(mansion(0), { low: 1900000, mid: 2090000, high: 2300000 });
+  assert.strictEqual(out.stage, 2);
+  assert.strictEqual(P.lowPriceFallback.floorDisplayMaxResaleYen, undefined);
+  assert.strictEqual(P.lowPriceFallback.floorDisplayMaxAsIsYen, 2000000);
 });
 test("解体分岐は stage 2・3 に進まない（計算不能でも stage=1 のまま）", function () {
   var input = { propertyType: "house", buildYear: 1979, areaSqm: 100, otherCosts: 450000, date: "2026-12-03" };
@@ -316,6 +328,30 @@ test("解体分岐は stage 2・3 に進まない（計算不能でも stage=1 �
   assert.strictEqual(out.floorDisplayYen, null);
   assert.strictEqual(out.results.mid.flags.demolitionBranch, true);
   assert.strictEqual(out.results.mid.flags.notCalculable, true);
+});
+
+section("12. 再販想定価格の組み立て（v1.23: 現状相場 × 再販係数 ＋ リフォーム費）");
+test("resaleModel は転嫁率 1.0（築年帯別にしない）", function () {
+  assert.strictEqual(P.resaleModel.method, "asIsTimesFactorPlusRenovation");
+  assert.strictEqual(P.resaleModel.renovationPassThrough, 1.0);
+});
+test("低価格帯の再販係数: 800万円以下 1.0／1,000万円以上 0.9／間は線形", function () {
+  assert.strictEqual(E.resaleFactorForAsIs(3000000), 1.0);
+  assert.strictEqual(E.resaleFactorForAsIs(8000000), 1.0);
+  assert.ok(Math.abs(E.resaleFactorForAsIs(9000000) - 0.95) < 1e-12);
+  assert.strictEqual(E.resaleFactorForAsIs(10000000), P.resaleMedianFactor);
+  assert.strictEqual(E.resaleFactorForAsIs(30000000), 0.9);
+  // 単調非増加（境界で跳ばない）
+  var prev = 2;
+  for (var a = 7000000; a <= 11000000; a += 250000) {
+    var f = E.resaleFactorForAsIs(a);
+    assert.ok(f <= prev + 1e-12, "a=" + a);
+    prev = f;
+  }
+  assert.throws(function () { E.resaleFactorForAsIs(NaN); }, TypeError);
+});
+test("戸建てのレンジ拡大係数 houseRangeWiden は 1.5", function () {
+  assert.strictEqual(P.houseRangeWiden, 1.5);
 });
 
 console.log("\n結果: " + passed + " passed, " + failed + " failed (" + (passed + failed) + " total)");

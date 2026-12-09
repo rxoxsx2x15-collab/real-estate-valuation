@@ -473,7 +473,10 @@ const floorRangeWidened = isFloorRangeWidened(input);
 const floorWiden = floorRangeWidened ? PARAMETER_SET.floorCorrection.withoutElevator.highFloorRangeWiden : 1;
 const low = price * (1 - (1 - stats.q1Ratio) * widen * floorWiden);
 const high = price * (1 + (stats.q3Ratio - 1) * widen * floorWiden);
-return { mid: price, low: low, high: high, floorRangeWidened: floorRangeWidened};
+// v1.23: 現状相場（係数を掛ける前）と、再販係数の掛け替え対象の部分を返す（calcBuyout アダプタで使う）。
+// mid は集計単価に resaleMedianFactor が適用済みの値のため、現状相場 = mid ÷ resaleMedianFactor
+return { mid: price, low: low, high: high, floorRangeWidened: floorRangeWidened,
+asIsMid: price / PARAMETER_SET.resaleMedianFactor, resaleScalable: price};
 }
 
 /* ---------- 戸建て計算（土地＋建物の合算。v1.22 で実データ接続） ---------- */
@@ -485,8 +488,12 @@ const residual = Math.max(0.10, 1 - age / s.life); // 残存年数率（下限10
 const building = s.unit * input.buildingArea * residual;
 const mid = land + building;
 const widen = 1 + stats.level * 0.08;
-const low = mid * (1 - (1 - stats.q1Ratio) * widen);
-const high = mid * (1 + (stats.q3Ratio - 1) * widen);
+// v1.23（戸建ての相場の置き方 案C）: 合算式の決着がつくまで、通常分岐の戸建てはレンジを広げて出す
+// （四分位の上下乖離に houseRangeWiden を乗じる）。解体分岐（土地レンジ）には適用しない
+const houseWidened = !BuyoutEngine.isDemolitionBranch("house", input.buildYear);
+const houseWiden = houseWidened ? PARAMETER_SET.houseRangeWiden : 1;
+const low = mid * (1 - (1 - stats.q1Ratio) * widen * houseWiden);
+const high = mid * (1 + (stats.q3Ratio - 1) * widen * houseWiden);
 // 土地成分のレンジ（解体分岐で再販想定価格を土地のみで作るため）は、土地レイヤー
 // 自身の四分位比率と段階（landLevel）で作る（v1.22）。本体と土地で発動段が
 // ずれる場合に、本体の比率・段階で土地レンジを作ると広さが実態と合わないため。
@@ -502,13 +509,21 @@ const landHigh = land * (1 + (lq3 - 1) * landWiden);
 // から見た物件規模の目安になる。土地＋建物の合算（mid）と並べて記録し、合算式の
 // 検証・微調整（仕様 §3.2 手順3）の材料にする。解体分岐（unitMedian = 0）では null
 const bodyImplied = stats.unitMedian > 0 ? stats.unitMedian * input.landArea : null;
-return { mid: mid, low: low, high: high, land: land, building: building, landLow: landLow, landHigh: landHigh, bodyImplied: bodyImplied};
+// v1.23: 現状相場（係数前）= 土地 ÷ resaleMedianFactor ＋ 建物（建物成分には係数が掛かっていない）。
+// 再販係数の掛け替え対象は土地成分のみ（v1.22 までの係数の掛かり方を維持する）
+return { mid: mid, low: low, high: high, land: land, building: building, landLow: landLow, landHigh: landHigh, bodyImplied: bodyImplied,
+houseRangeWidened: houseWidened, asIsMid: land / PARAMETER_SET.resaleMedianFactor + building, resaleScalable: land};
 }
 
-/* ---------- 買取目安（アダプタ：buyout-engine.js へ委譲。仕様 §3.6 v1.14 / R-3 S-1・S-4） ----------
-入力の相場（万円）を円に換算して再販想定レンジとしてエンジンへ渡し、
+/* ---------- 買取目安（アダプタ：buyout-engine.js へ委譲。仕様 §3.6 v1.23 / R-3 S-1・S-4） ----------
+入力の相場（万円）から再販想定レンジ（円）を組み立ててエンジンへ渡し、
 表示用に displayPrice（表示買取目安）を万円へ戻して返す。
-- 戸建ての解体分岐（旧耐震）では、再販想定レンジを土地価格のみで作る（建物分は含めない）。
+- v1.23: 再販想定価格 = 現状相場 × 再販係数 ＋ リフォーム費（転嫁率 resaleModel.renovationPassThrough = 1.0）。
+  再販係数は BuyoutEngine.resaleFactorForAsIs（原則 resaleMedianFactor 0.9、現状相場800万円以下は 1.0、
+  800万〜1,000万円は線形）。係数は現状相場の中央値で1つ決め、low / mid / high に共通で使う（レンジの形を崩さない）。
+  market の値は集計単価に 0.9 が適用済みのため、掛け替え対象（resaleScalable）を f ÷ 0.9 倍して係数を差し替える。
+  エンジン側はリフォーム費を従来どおり控除するため、リフォーム費は再販価格に載せた分と相殺される（二重負担の解消）。
+- 戸建ての解体分岐（旧耐震）では、再販想定レンジを土地価格のみで作る（建物分・リフォーム費は含めない。係数は 0.9 のまま）。
 - その他費用は estimateOtherCosts を明示的に呼んで渡す（calcBuyout は未指定だとエラーになる設計）。
 - 戻り値の engine（breakdown を含む）は記録・検証用。利用者画面には出さない。 */
 const YEN_PER_MAN = 10000;
@@ -521,21 +536,36 @@ return "A-" + Date.now().toString(36).toUpperCase() + "-" + ("0000" + rand).slic
 }
 function calcBuyout(type, input, market) {
 const demolitionBranch = type === "house" && BuyoutEngine.isDemolitionBranch("house", input.buildYear);
-const resaleMan = demolitionBranch
-? { low: market.landLow, mid: market.land, high: market.landHigh}
-: { low: market.low, mid: market.mid, high: market.high};
-const resaleYen = {
-low: Math.round(resaleMan.low * YEN_PER_MAN),
-mid: Math.round(resaleMan.mid * YEN_PER_MAN),
-high: Math.round(resaleMan.high * YEN_PER_MAN)
-};
 const otherCosts = BuyoutEngine.estimateOtherCosts({ propertyType: type});
 const engineInput = type === "mansion"
 ? { propertyType: "mansion", buildYear: input.buildYear, areaSqm: input.area, otherCosts: otherCosts}
 : { propertyType: "house", buildYear: input.buildYear, areaSqm: input.buildingArea, otherCosts: otherCosts};
-// 低価格帯フォールバック（仕様 v1.19 で再編）:
-// stage 1=通常計算で価格表示 → 計算不能なら stage 2=個別査定への誘導（現状売りの案内を含む）
-// または stage 3=下限表示（再販想定が概ね300万円以下の最深部）。
+let resaleYen, resaleFactor = PARAMETER_SET.resaleMedianFactor, renovationAdded = 0, asIsMarketMidYen = null;
+if (demolitionBranch) {
+resaleYen = {
+low: Math.round(market.landLow * YEN_PER_MAN),
+mid: Math.round(market.land * YEN_PER_MAN),
+high: Math.round(market.landHigh * YEN_PER_MAN)
+};
+} else {
+// asIsMid / resaleScalable を持たない相場（検証用の手作りオブジェクト等）は、全体に係数が掛かっているものとみなす
+const asIsMid = isFinite(market.asIsMid) ? market.asIsMid : market.mid / PARAMETER_SET.resaleMedianFactor;
+const scalable = isFinite(market.resaleScalable) ? market.resaleScalable : market.mid;
+asIsMarketMidYen = Math.round(asIsMid * YEN_PER_MAN);
+resaleFactor = BuyoutEngine.resaleFactorForAsIs(asIsMarketMidYen);
+const scaledMid = market.mid + scalable * (resaleFactor / PARAMETER_SET.resaleMedianFactor - 1);
+const k = market.mid > 0 ? scaledMid / market.mid : 1;
+renovationAdded = Math.round(BuyoutEngine.renovationCost(engineInput.areaSqm, type === "house") * PARAMETER_SET.resaleModel.renovationPassThrough);
+resaleYen = {
+low: Math.round(market.low * k * YEN_PER_MAN) + renovationAdded,
+mid: Math.round(market.mid * k * YEN_PER_MAN) + renovationAdded,
+high: Math.round(market.high * k * YEN_PER_MAN) + renovationAdded
+};
+engineInput.asIsMarketMid = asIsMarketMidYen; // 下限表示（stage 3）の判定用（v1.23）
+}
+// 低価格帯フォールバック（仕様 v1.19 で再編、v1.23 で下限表示の基準を変更）:
+// stage 3=下限表示（現状相場の中央値が200万円以下）→ それ以外で stage 1=通常計算で価格表示
+// → 計算不能なら stage 2=個別査定への誘導（現状売りの案内を含む）。
 // 旧・第2段（現状売り前提で再計算して目安を表示）は v1.19 で廃止した。
 // 段階判定はエンジン側（calcBuyoutRangeWithFallback）が行い、ここでは結果を受け取るだけ。
 // 解体分岐では常に stage=1 が返る。
@@ -561,6 +591,9 @@ stage: staged.stage, // 低価格帯フォールバックの段階（v1.19: 1=�
 floorDisplay: staged.floorDisplay,
 floorDisplayYen: staged.floorDisplayYen,
 resaleYen: resaleYen,
+resaleFactor: resaleFactor, // 記録用（v1.23）: 実際に使った再販係数
+renovationAdded: renovationAdded, // 記録用（v1.23）: 再販想定価格に載せたリフォーム費（円）
+asIsMarketMidYen: asIsMarketMidYen, // 記録用（v1.23）: 現状相場の中央値（係数前・円）。解体分岐は null
 engine: engine
 };
 }
@@ -615,7 +648,8 @@ resultEl.scrollIntoView({ behavior: "smooth"});
 }
 
 function showResult(type, input, stats, market) {
-const rel = reliabilityOf(stats);
+// v1.23（戸建ての相場の置き方 案C）: 通常分岐の戸建ては合算式が未決着のため信頼度を C に固定する
+const rel = market && market.houseRangeWidened ? "C" : reliabilityOf(stats);
 const resultEl = document.getElementById("result");
 // 価格を出さない分岐（仕様 §3.5）。優先順: 1.計測対象外・事例不足 → 2.解体分岐の適用外・計算不能 →
 // 3.stage 2 の個別査定誘導（現状売りの案内を含む）→ 4.stage 3 の下限表示
@@ -655,7 +689,7 @@ if (buyout.stage === 2) {
 showAsIsGuide(type, rel, paramInfo);
 return;
 }
-// 4. stage 3: 再販想定が概ね300万円以下の最深部は、下限表示で受ける（仕様 v1.19 §3.6）
+// 4. stage 3: 現状相場の中央値が200万円以下は、下限表示で受ける（仕様 v1.23 §3.6）
 if (buyout.stage === 3) {
 showFloorResult(type, input, stats, market, buyout, rel, paramInfo);
 return;
@@ -663,7 +697,8 @@ return;
 // stage 1（通常計算）は通常レンダリング
 trackEvent("assessment_complete", Object.assign({ property_type: type, reliability: rel, basis_count: stats.n, coef_version: PARAMETER_SET.version, fallback_stage: buyout.stage, assessment_id: currentAssessmentId, data_stage: stats.stage || null, data_basis: stats.basis || null}, paramInfo));
 resultEl.innerHTML = `
-${stats.cityWide? `<div class="notice">地区が未選択のため、区全体の成約事例で計算しています。目安の幅は広めになっています。</div>`: (rel === "C"? `<div class="notice">事例が少ないため、目安の幅が広くなっています。正確な価格は担当者が無料で確認します。</div>`: "")}
+${stats.cityWide? `<div class="notice">地区が未選択のため、区全体の成約事例で計算しています。目安の幅は広めになっています。</div>`: (rel === "C" && !market.houseRangeWidened? `<div class="notice">事例が少ないため、目安の幅が広くなっています。正確な価格は担当者が無料で確認します。</div>`: "")}
+${market.houseRangeWidened? `<div class="notice house-range-note">一戸建ては土地と建物の状態によって価格の差が大きいため、目安の幅を広めに表示しています。正確な価格は担当者が無料で確認します。</div>`: ""}
 ${market.floorRangeWidened? `<div class="notice floor-range-note">エレベーターのない建物の上層階は価格の振れ幅が大きいため、目安の幅を広めに表示しています。正確な価格は担当者が無料で確認します。</div>`: ""}
 <div class="price-card buyout">
 <div class="kind">買取目安（らくうるが買う場合の目安）</div>
@@ -746,7 +781,7 @@ resultEl.scrollIntoView({ behavior: "smooth"});
 }
 
 /* 低価格帯フォールバック stage 3: 下限表示の結果画面（仕様 v1.19 §3.6）
-発動条件は「通常計算で価格が出ず、再販想定価格（中央値）が下限表示の上限（概ね300万円）以下」。
+発動条件は v1.23 で「現状相場の中央値（係数前）が200万円以下」に変更した（実務「現状販売価格200万円以下はだいたい10万円で買う」）。
 買取側は金額の代わりに表示ポリシーの下限（最低10万円から）を宣言する。
 「保証」という語は使わない（表示ポリシーの宣言に留める）。必須注記は必ず併記する。
 市場相場は v1.18 で結果画面に表示しない（内部計算・記録のみ）。 */
@@ -755,7 +790,7 @@ const resultEl = document.getElementById("result");
 trackEvent("assessment_complete", Object.assign({ property_type: type, reliability: rel, basis_count: stats.n, coef_version: PARAMETER_SET.version, fallback_stage: 3, assessment_id: currentAssessmentId, data_stage: stats.stage || null, data_basis: stats.basis || null}, paramInfo || {}));
 const floorMan = PARAMETER_SET.lowPriceFallback.floorDisplayYen / YEN_PER_MAN;
 resultEl.innerHTML = `
-${rel === "C"? `<div class="notice">事例が少ないため、目安の幅が広くなっています。正確な価格は担当者が無料で確認します。</div>`: ""}
+${rel === "C" && !market.houseRangeWidened? `<div class="notice">事例が少ないため、目安の幅が広くなっています。正確な価格は担当者が無料で確認します。</div>`: ""}
 ${market.floorRangeWidened? `<div class="notice floor-range-note">エレベーターのない建物の上層階は価格の振れ幅が大きいため、目安の幅を広めに表示しています。正確な価格は担当者が無料で確認します。</div>`: ""}
 <div class="price-card buyout">
 <div class="kind">買取目安（らくうるが買う場合の目安）</div>
