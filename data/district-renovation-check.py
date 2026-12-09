@@ -13,9 +13,11 @@ district-renovation-check.py — 地区単位で「成約中央値が現状価�
     - ツールの集計DB（mansion-agg.json）の S1 / S2 セル中央値（係数を掛ける前の生値）
 
 使い方（リポジトリルートで実行）:
-  python3 data/district-renovation-check.py --ward 01105 --district 平岸
+  python3 data/district-renovation-check.py --ward 01105 --district 平岸 --since 2024
     --district は部分一致（「平岸」なら平岸１条〜平岸８条をまとめて集計し、地区ごとの内訳も出す）
-    --years 2 で直近2年（ツールの第1段と同じ期間の目安）、省略時は全期間
+    --since 2024 で令和6年（2024年）第1四半期以降に絞る。この確認は令和6年以降で行う
+      （2026-12-09 ユーザー指示。理由: コロナショックや現在の金利状況などで相場が著しく変動したため）
+    --years 2 で直近2年（ツールの第1段と同じ期間の目安）。--since と --years を両方省略すると全期間
 
 入力: data/raw/xit001_01_<区コード>_<年>.json（取引価格情報）、data/raw/xit001_02_<区コード>_<年>.json（成約価格情報）
   どちらかが無い場合は、その部分を「データなし」として飛ばす。
@@ -126,13 +128,20 @@ def main():
     ap.add_argument('--ward', required=True, help='区コード（例: 01105 = 豊平区）')
     ap.add_argument('--district', required=True, help='地区名（部分一致）')
     ap.add_argument('--years', type=float, default=None, help='直近N年に絞る（省略時は全期間）')
+    ap.add_argument('--since', type=int, default=None, help='この年の第1四半期以降に絞る（例: 2024 = 令和6年以降）')
     a = ap.parse_args()
     r01 = load('01', a.ward); r02 = load('02', a.ward)
     if a.years:
         latest = max([r['py'] for r in r01 + r02 if r['py'] is not None] or [0])
         keep = lambda r: r['py'] is not None and r['py'] > latest - a.years
         r01 = [r for r in r01 if keep(r)]; r02 = [r for r in r02 if keep(r)]
-    print('# 地区単位の改装混在チェック: 区コード %s／地区「%s」／期間 %s' % (a.ward, a.district, '直近%g年' % a.years if a.years else '全期間'))
+    if a.since:
+        r01 = [r for r in r01 if r['py'] is not None and r['py'] >= a.since]
+        r02 = [r for r in r02 if r['py'] is not None and r['py'] >= a.since]
+    span = []
+    if a.since: span.append('%d年第1四半期以降' % a.since)
+    if a.years: span.append('直近%g年' % a.years)
+    print('# 地区単位の改装混在チェック: 区コード %s／地区「%s」／期間 %s' % (a.ward, a.district, '・'.join(span) or '全期間'))
     print('\n入力件数（中古マンション等）: 01 取引 %d件、02 成約 %d件%s' % (
         len(r01), len(r02), '' if r02 else '（※02 の生データが data/raw に無いため、成約側は集計できない）'))
     d01 = [r for r in r01 if a.district in r['district']]; d02 = [r for r in r02 if a.district in r['district']]
