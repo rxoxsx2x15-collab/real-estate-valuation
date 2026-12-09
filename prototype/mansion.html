@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マンション無料AI査定（目安）｜らくうる</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="mansion">
+<header class="site">
+  <div class="logo">らくうる</div>
+  <div class="sub">札幌の不動産買取</div>
+</header>
+<main>
+  <h1>マンション査定（目安）</h1>
+  <p class="lead">区・築年・面積を入れるだけ。登録不要で、その場で目安を表示します。地区や階数を入れると、目安の幅が狭まります。</p>
+  <form id="assessForm" class="card">
+    <label class="f">区<span class="req">必須</span>
+      <select id="city" required>
+        <option value="">区を選んでください</option>
+      </select>
+    </label>
+    <label class="f">築年<span class="req">必須</span>
+      <select id="buildYear" required>
+        <option value="">築年を選んでください</option>
+      </select>
+    </label>
+    <label class="f">専有面積（㎡）<span class="req">必須</span>
+      <input type="number" id="area" min="20" max="250" step="0.1" placeholder="例: 70" required>
+    </label>
+    <fieldset>
+      <legend>任意項目（入れると目安の幅が狭まります）</legend>
+      <label class="f">地区（町・大字）<span class="opt">任意</span>
+        <select id="district">
+          <option value="">先に区を選んでください</option>
+        </select>
+      </label>
+      <label class="f">階数<span class="opt">任意</span>
+        <select id="floor">
+          <option value="">お部屋の階</option>
+        </select>
+      </label>
+      <label class="f">建物の総階数<span class="opt">任意</span>
+        <select id="totalFloors">
+          <option value="">総階数</option>
+        </select>
+      </label>
+      <label class="f">エレベーター<span class="opt">任意</span>
+        <select id="elevator">
+          <option value="">エレベーターの有無</option>
+          <option value="あり">あり</option>
+          <option value="なし">なし</option>
+        </select>
+      </label>
+      <label class="f">主な窓の方位<span class="opt">任意</span>
+        <select id="orientation">
+          <option value="">未選択</option>
+          <option value="南">南</option>
+          <option value="東">東</option>
+          <option value="西">西</option>
+          <option value="北">北</option>
+        </select>
+      </label>
+      <label class="f">リノベーション・リフォーム<span class="opt">任意</span>
+        <select id="reno">
+          <option value="">未選択</option>
+          <option value="5年以内">5年以内に実施した</option>
+          <option value="5年超">5年より前に実施した</option>
+          <option value="なし">実施していない</option>
+        </select>
+      </label>
+      <label class="f">間取り<span class="opt">任意</span>
+        <select id="layout">
+          <option value="">未選択</option>
+          <option>1LDK</option><option>2LDK</option><option>3LDK</option><option>4LDK</option><option>その他</option>
+        </select>
+      </label>
+    </fieldset>
+    <button type="submit" class="btn btn-primary">無料で目安を見る</button>
+  </form>
+  <section id="result" class="hidden" aria-live="polite"></section>
+  <section id="detail" class="hidden" aria-live="polite"></section>
+  <p class="backlink"><a href="index.html">物件の種類を選び直す</a>／<a href="https://rakuuru.site/lp/sapporo/">らくうる トップページへ</a></p>
+</main>
+<footer class="site">
+  <p>運営会社情報・宅地建物取引業免許番号は、らくうるLPと同一の表記を実装時に転記すること（プロトタイプではプレースホルダ）。</p>
+</footer>
+<script src="params.js"></script>
+<script src="buyout-engine.js"></script>
+<script src="detail-form.js"></script>
+<script src="mansion-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

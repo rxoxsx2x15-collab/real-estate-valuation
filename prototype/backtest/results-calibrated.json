@@ -1,0 +1,1408 @@
+{
+ "bt1": [
+  {
+   "id": 1,
+   "price": 4000000,
+   "diff": 0
+  },
+  {
+   "id": 2,
+   "price": 15500000,
+   "diff": 0
+  },
+  {
+   "id": 3,
+   "price": 2300000,
+   "diff": 0
+  },
+  {
+   "id": 4,
+   "price": 1500000,
+   "diff": 0
+  },
+  {
+   "id": 5,
+   "price": 12000000,
+   "diff": 0
+  },
+  {
+   "id": 6,
+   "price": 2400000,
+   "diff": 0
+  },
+  {
+   "id": 7,
+   "price": 7500000,
+   "diff": 0
+  },
+  {
+   "id": 8,
+   "price": 150000,
+   "diff": 0
+  },
+  {
+   "id": 9,
+   "price": 25500000,
+   "diff": 0
+  },
+  {
+   "id": 10,
+   "price": 4700000,
+   "diff": 0
+  },
+  {
+   "id": 11,
+   "price": 6000000,
+   "diff": 0
+  },
+  {
+   "id": 12,
+   "price": 19500000,
+   "diff": 0
+  },
+  {
+   "id": 13,
+   "price": 12800000,
+   "diff": 0
+  },
+  {
+   "id": 14,
+   "price": 13000000,
+   "diff": 0
+  },
+  {
+   "id": 15,
+   "price": 6300000,
+   "diff": 0
+  },
+  {
+   "id": 16,
+   "price": 4300000,
+   "diff": 0
+  },
+  {
+   "id": 17,
+   "price": 5300000,
+   "diff": 0
+  },
+  {
+   "id": 18,
+   "price": 200000,
+   "diff": 0
+  },
+  {
+   "id": 19,
+   "price": 1300000,
+   "diff": 0
+  },
+  {
+   "id": 20,
+   "price": 5000000,
+   "diff": 0
+  },
+  {
+   "id": 21,
+   "price": 1000000,
+   "diff": 0
+  },
+  {
+   "id": 22,
+   "price": 2500000,
+   "diff": 0
+  },
+  {
+   "id": 23,
+   "price": 14000000,
+   "diff": 0
+  },
+  {
+   "id": 24,
+   "price": 1900000,
+   "diff": 0
+  },
+  {
+   "id": 25,
+   "price": 25000000,
+   "diff": 0
+  },
+  {
+   "id": 26,
+   "price": 11000000,
+   "diff": 0
+  },
+  {
+   "id": 27,
+   "price": 5000000,
+   "diff": 0
+  },
+  {
+   "id": 28,
+   "price": 10000000,
+   "diff": 0
+  },
+  {
+   "id": 29,
+   "price": 10400000,
+   "diff": 0
+  },
+  {
+   "id": 30,
+   "price": 7000000,
+   "diff": 0
+  },
+  {
+   "id": 31,
+   "price": 21500000,
+   "diff": 0
+  },
+  {
+   "id": 32,
+   "price": 2500000,
+   "diff": 0
+  },
+  {
+   "id": 33,
+   "price": 3600000,
+   "diff": 0
+  },
+  {
+   "id": 34,
+   "price": 15000000,
+   "diff": 0
+  },
+  {
+   "id": 35,
+   "price": 500000,
+   "diff": 0
+  },
+  {
+   "id": 36,
+   "price": 14000000,
+   "diff": 0
+  },
+  {
+   "id": 37,
+   "price": 2500000,
+   "diff": 0
+  },
+  {
+   "id": 38,
+   "price": 2000000,
+   "diff": 0
+  },
+  {
+   "id": 39,
+   "price": 500000,
+   "diff": 0
+  },
+  {
+   "id": 40,
+   "price": 10500000,
+   "diff": 0
+  },
+  {
+   "id": 41,
+   "price": 3800000,
+   "diff": 0
+  },
+  {
+   "id": 42,
+   "price": 12000000,
+   "diff": 0
+  },
+  {
+   "id": 43,
+   "price": 1000000,
+   "diff": 0
+  },
+  {
+   "id": 44,
+   "price": 8300000,
+   "diff": 0
+  }
+ ],
+ "bt1_main": [
+  {
+   "id": 1,
+   "price": 4000000,
+   "diff": 0
+  },
+  {
+   "id": 2,
+   "price": 15500000,
+   "diff": 0
+  },
+  {
+   "id": 3,
+   "price": 2300000,
+   "diff": 0
+  },
+  {
+   "id": 4,
+   "price": 1500000,
+   "diff": 0
+  },
+  {
+   "id": 5,
+   "price": 12000000,
+   "diff": 0
+  },
+  {
+   "id": 6,
+   "price": 2400000,
+   "diff": 0
+  },
+  {
+   "id": 7,
+   "price": 7500000,
+   "diff": 0
+  },
+  {
+   "id": 8,
+   "price": 150000,
+   "diff": 0
+  },
+  {
+   "id": 9,
+   "price": 25500000,
+   "diff": 0
+  },
+  {
+   "id": 10,
+   "price": 4700000,
+   "diff": 0
+  },
+  {
+   "id": 11,
+   "price": 6000000,
+   "diff": 0
+  },
+  {
+   "id": 12,
+   "price": 19500000,
+   "diff": 0
+  },
+  {
+   "id": 13,
+   "price": 12800000,
+   "diff": 0
+  },
+  {
+   "id": 14,
+   "price": 13000000,
+   "diff": 0
+  },
+  {
+   "id": 15,
+   "price": 6300000,
+   "diff": 0
+  },
+  {
+   "id": 16,
+   "price": 4300000,
+   "diff": 0
+  },
+  {
+   "id": 17,
+   "price": 5300000,
+   "diff": 0
+  },
+  {
+   "id": 18,
+   "price": 200000,
+   "diff": 0
+  },
+  {
+   "id": 19,
+   "price": 1300000,
+   "diff": 0
+  },
+  {
+   "id": 20,
+   "price": 5000000,
+   "diff": 0
+  },
+  {
+   "id": 21,
+   "price": 1000000,
+   "diff": 0
+  },
+  {
+   "id": 22,
+   "price": 2500000,
+   "diff": 0
+  }
+ ],
+ "bt1_all_pass": true,
+ "bt1_main_pass": true,
+ "bt1_max_abs_diff": 0,
+ "bt2a": [
+  {
+   "id": 1,
+   "price": 5622013,
+   "displayPrice": 5059811,
+   "cover": true,
+   "dev": 0.1672178350515464,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 2,
+   "price": 17167927,
+   "displayPrice": 15451134,
+   "cover": true,
+   "dev": 0.05893734982332156,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 3,
+   "price": 2996858,
+   "displayPrice": 2697172,
+   "cover": true,
+   "dev": 0.049775571428571426,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 4,
+   "price": 1981580,
+   "displayPrice": 1783422,
+   "cover": true,
+   "dev": 0.096316,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 5,
+   "price": 14271046,
+   "displayPrice": 12843942,
+   "cover": true,
+   "dev": 0.07885576388888889,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 6,
+   "price": 5773171,
+   "displayPrice": 5195854,
+   "cover": true,
+   "dev": 0.2444326811594203,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 7,
+   "price": 11140174,
+   "displayPrice": 10026157,
+   "cover": true,
+   "dev": 0.1596567543859649,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 8,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 9,
+   "price": 26510146,
+   "displayPrice": 23859131,
+   "cover": true,
+   "dev": 0.02927959420289855,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 10,
+   "price": 4656738,
+   "displayPrice": 4191064,
+   "cover": false,
+   "dev": -0.004916136363636364,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 11,
+   "price": 4963592,
+   "displayPrice": 4467233,
+   "cover": false,
+   "dev": -0.12193035294117648,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 12,
+   "price": 19132190,
+   "displayPrice": 17218971,
+   "cover": false,
+   "dev": -0.013724253731343283,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 13,
+   "price": 14150978,
+   "displayPrice": 12735880,
+   "cover": true,
+   "dev": 0.0555958024691358,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 14,
+   "price": 14015193,
+   "displayPrice": 12613674,
+   "cover": true,
+   "dev": 0.05547502732240437,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 15,
+   "price": 8595230,
+   "displayPrice": 7735707,
+   "cover": true,
+   "dev": 0.1391048484848485,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 16,
+   "price": 6076418,
+   "displayPrice": 5468777,
+   "cover": true,
+   "dev": 0.11460761290322581,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 17,
+   "price": 6353442,
+   "displayPrice": 5718097,
+   "cover": true,
+   "dev": 0.059182134831460675,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 18,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 19,
+   "price": 1343504,
+   "displayPrice": 1209154,
+   "cover": true,
+   "dev": 0.010117209302325582,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 20,
+   "price": 5717486,
+   "displayPrice": 5145737,
+   "cover": true,
+   "dev": 0.07321285714285715,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 21,
+   "price": 1335357,
+   "displayPrice": 1201822,
+   "cover": true,
+   "dev": 0.08825184210526316,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 22,
+   "price": 1471378,
+   "displayPrice": 1324240,
+   "cover": false,
+   "dev": -0.2571555,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 23,
+   "price": 15316171,
+   "displayPrice": 13784554,
+   "cover": true,
+   "dev": 0.045700381944444445,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 24,
+   "price": 1062783,
+   "displayPrice": 956504,
+   "cover": false,
+   "dev": -0.19470162790697673,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 25,
+   "price": 25568293,
+   "displayPrice": 23011464,
+   "cover": true,
+   "dev": 0.017870849056603775,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 26,
+   "price": 19060754,
+   "displayPrice": 17154679,
+   "cover": true,
+   "dev": 0.24575469512195122,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 27,
+   "price": 8905367,
+   "displayPrice": 8014830,
+   "cover": true,
+   "dev": 0.20027523076923076,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 28,
+   "price": 11729915,
+   "displayPrice": 10556923,
+   "cover": true,
+   "dev": 0.07268550420168067,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 29,
+   "price": 9689303,
+   "displayPrice": 8720373,
+   "cover": false,
+   "dev": -0.052644222222222224,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 30,
+   "price": 9701449,
+   "displayPrice": 8731304,
+   "cover": true,
+   "dev": 0.18253033783783784,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 31,
+   "price": 24025026,
+   "displayPrice": 21622523,
+   "cover": true,
+   "dev": 0.07940333333333334,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 32,
+   "price": 1648563,
+   "displayPrice": 1483707,
+   "cover": false,
+   "dev": -0.066518515625,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 33,
+   "price": 3657620,
+   "displayPrice": 3291858,
+   "cover": true,
+   "dev": 0.006547727272727273,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 34,
+   "price": 14710145,
+   "displayPrice": 13239130,
+   "cover": false,
+   "dev": -0.014639141414141413,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 35,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 36,
+   "price": 14500380,
+   "displayPrice": 13050342,
+   "cover": true,
+   "dev": 0.016791275167785235,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 37,
+   "price": 3148325,
+   "displayPrice": 2833493,
+   "cover": true,
+   "dev": 0.081040625,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 38,
+   "price": 1287634,
+   "displayPrice": 1158870,
+   "cover": false,
+   "dev": -0.14840958333333334,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 39,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 40,
+   "price": 10477976,
+   "displayPrice": 9430178,
+   "cover": false,
+   "dev": -0.0014209032258064517,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 41,
+   "price": 3548727,
+   "displayPrice": 3193855,
+   "cover": false,
+   "dev": -0.03695191176470588,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 42,
+   "price": 13851314,
+   "displayPrice": 12466183,
+   "cover": true,
+   "dev": 0.08900548076923077,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 43,
+   "price": 211529,
+   "displayPrice": 190376,
+   "cover": false,
+   "dev": -0.09276129411764705,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 44,
+   "price": 10574879,
+   "displayPrice": 9517391,
+   "cover": true,
+   "dev": 0.10435224770642201,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  }
+ ],
+ "bt2a_gate": {
+  "n": 18,
+  "calculable": 17,
+  "coverCount": 13,
+  "coverRate": 0.7222222222222222,
+  "devMedian": 0.0555958024691358,
+  "devMin": -0.2571555,
+  "devMax": 0.1596567543859649
+ },
+ "bt2a_main_all": {
+  "n": 22,
+  "calculable": 20,
+  "coverCount": 16,
+  "coverRate": 0.7272727272727273,
+  "devMedian": 0.05905974232739111,
+  "devMin": -0.2571555,
+  "devMax": 0.2444326811594203
+ },
+ "bt2a_ref": {
+  "n": 19,
+  "calculable": 18,
+  "coverCount": 10,
+  "coverRate": 0.5263157894736842,
+  "devMedian": 0.011669501220256253,
+  "devMin": -0.19470162790697673,
+  "devMax": 0.24575469512195122
+ },
+ "bt2b": [
+  {
+   "id": 1,
+   "price": 5674396,
+   "displayPrice": 5106957,
+   "cover": true,
+   "dev": 0.17261814432989692,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 2,
+   "price": 18285990,
+   "displayPrice": 16457391,
+   "cover": true,
+   "dev": 0.09844487632508835,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 3,
+   "price": 3441546,
+   "displayPrice": 3097391,
+   "cover": true,
+   "dev": 0.081539,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 4,
+   "price": 1567150,
+   "displayPrice": 1410435,
+   "cover": true,
+   "dev": 0.01343,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 5,
+   "price": 14717874,
+   "displayPrice": 13246087,
+   "cover": true,
+   "dev": 0.094370625,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 6,
+   "price": 8217225,
+   "displayPrice": 7395502,
+   "cover": true,
+   "dev": 0.42153804347826085,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 7,
+   "price": 11870531,
+   "displayPrice": 10683478,
+   "cover": true,
+   "dev": 0.19168995614035086,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 8,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 9,
+   "price": 27006763,
+   "displayPrice": 24306087,
+   "cover": true,
+   "dev": 0.04367428985507246,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 10,
+   "price": 4658937,
+   "displayPrice": 4193043,
+   "cover": false,
+   "dev": -0.00466625,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 11,
+   "price": 4948792,
+   "displayPrice": 4453913,
+   "cover": false,
+   "dev": -0.12367152941176471,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 12,
+   "price": 19715942,
+   "displayPrice": 17744348,
+   "cover": true,
+   "dev": 0.008057537313432835,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 13,
+   "price": 14933333,
+   "displayPrice": 13440000,
+   "cover": true,
+   "dev": 0.08779148148148148,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 14,
+   "price": 14276329,
+   "displayPrice": 12848696,
+   "cover": true,
+   "dev": 0.06974475409836066,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 15,
+   "price": 8997101,
+   "displayPrice": 8097391,
+   "cover": true,
+   "dev": 0.16346066666666667,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 16,
+   "price": 6214493,
+   "displayPrice": 5593043,
+   "cover": true,
+   "dev": 0.12351567741935483,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 17,
+   "price": 7619324,
+   "displayPrice": 6857391,
+   "cover": true,
+   "dev": 0.1302991011235955,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 18,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 19,
+   "price": 890821,
+   "displayPrice": 801739,
+   "cover": false,
+   "dev": -0.09515790697674419,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 20,
+   "price": 6337198,
+   "displayPrice": 5703478,
+   "cover": true,
+   "dev": 0.13644877551020407,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 21,
+   "price": 930435,
+   "displayPrice": 837391,
+   "cover": false,
+   "dev": -0.01830657894736842,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 22,
+   "price": 600966,
+   "displayPrice": 540870,
+   "cover": false,
+   "dev": -0.4747585,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 23,
+   "price": 16167150,
+   "displayPrice": 14550435,
+   "cover": true,
+   "dev": 0.07524826388888889,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 24,
+   "price": 890821,
+   "displayPrice": 801739,
+   "cover": false,
+   "dev": -0.23469279069767443,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 25,
+   "price": 25974163,
+   "displayPrice": 23376746,
+   "cover": true,
+   "dev": 0.030634056603773586,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 26,
+   "price": 20725646,
+   "displayPrice": 18653081,
+   "cover": true,
+   "dev": 0.2965135975609756,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 27,
+   "price": 9953623,
+   "displayPrice": 8958261,
+   "cover": true,
+   "dev": 0.2540319487179487,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 28,
+   "price": 12728502,
+   "displayPrice": 11455652,
+   "cover": true,
+   "dev": 0.11464294117647059,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 29,
+   "price": 9584689,
+   "displayPrice": 8626220,
+   "cover": false,
+   "dev": -0.06039340740740741,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 30,
+   "price": 10128502,
+   "displayPrice": 9115652,
+   "cover": true,
+   "dev": 0.21138527027027026,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 31,
+   "price": 24773913,
+   "displayPrice": 22296522,
+   "cover": true,
+   "dev": 0.10295323899371069,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 32,
+   "price": 2305314,
+   "displayPrice": 2074783,
+   "cover": false,
+   "dev": -0.01520984375,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 33,
+   "price": 3683092,
+   "displayPrice": 3314783,
+   "cover": true,
+   "dev": 0.009442272727272728,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 34,
+   "price": 15696618,
+   "displayPrice": 14126957,
+   "cover": true,
+   "dev": 0.035182727272727275,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 35,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 36,
+   "price": 15329469,
+   "displayPrice": 13796522,
+   "cover": true,
+   "dev": 0.04461305369127517,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 37,
+   "price": 3132057,
+   "displayPrice": 2818852,
+   "cover": true,
+   "dev": 0.079007125,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 38,
+   "price": 1373913,
+   "displayPrice": 1236522,
+   "cover": false,
+   "dev": -0.13043479166666666,
+   "notCalculable": false,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 39,
+   "price": null,
+   "displayPrice": null,
+   "cover": false,
+   "dev": null,
+   "notCalculable": true,
+   "belowLine": true,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 40,
+   "price": 11274396,
+   "displayPrice": 10146957,
+   "cover": true,
+   "dev": 0.04996103225806452,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 41,
+   "price": 3405742,
+   "displayPrice": 3065167,
+   "cover": false,
+   "dev": -0.05797911764705883,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.045
+  },
+  {
+   "id": 42,
+   "price": 14885990,
+   "displayPrice": 13397391,
+   "cover": true,
+   "dev": 0.13874951923076922,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 43,
+   "price": 243478,
+   "displayPrice": 219130,
+   "cover": false,
+   "dev": -0.08900258823529411,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  },
+  {
+   "id": 44,
+   "price": 11116908,
+   "displayPrice": 10005217,
+   "cover": true,
+   "dev": 0.12921596330275228,
+   "notCalculable": false,
+   "belowLine": false,
+   "rateUsed": 0.035
+  }
+ ],
+ "bt2b_gate": {
+  "n": 18,
+  "calculable": 17,
+  "coverCount": 13,
+  "coverRate": 0.7222222222222222,
+  "devMedian": 0.081539,
+  "devMin": -0.4747585,
+  "devMax": 0.19168995614035086
+ },
+ "bt2b_ref": {
+  "n": 19,
+  "calculable": 18,
+  "coverCount": 12,
+  "coverRate": 0.631578947368421,
+  "devMedian": 0.03989789048200122,
+  "devMin": -0.23469279069767443,
+  "devMax": 0.2965135975609756
+ },
+ "bt2b_profile": "calibrated",
+ "bt3": [
+  {
+   "id": 2,
+   "ratio": 0.9968473548387097,
+   "displayPrice": 15451134,
+   "actual": 15500000
+  },
+  {
+   "id": 3,
+   "ratio": 1.1726834782608695,
+   "displayPrice": 2697172,
+   "actual": 2300000
+  },
+  {
+   "id": 4,
+   "ratio": 1.188948,
+   "displayPrice": 1783422,
+   "actual": 1500000
+  },
+  {
+   "id": 5,
+   "ratio": 1.0703285,
+   "displayPrice": 12843942,
+   "actual": 12000000
+  },
+  {
+   "id": 7,
+   "ratio": 1.3368209333333334,
+   "displayPrice": 10026157,
+   "actual": 7500000
+  },
+  {
+   "id": 9,
+   "ratio": 0.9356521960784314,
+   "displayPrice": 23859131,
+   "actual": 25500000
+  },
+  {
+   "id": 10,
+   "ratio": 0.891715744680851,
+   "displayPrice": 4191064,
+   "actual": 4700000
+  },
+  {
+   "id": 11,
+   "ratio": 0.7445388333333334,
+   "displayPrice": 4467233,
+   "actual": 6000000
+  },
+  {
+   "id": 12,
+   "ratio": 0.8830241538461538,
+   "displayPrice": 17218971,
+   "actual": 19500000
+  },
+  {
+   "id": 13,
+   "ratio": 0.994990625,
+   "displayPrice": 12735880,
+   "actual": 12800000
+  },
+  {
+   "id": 14,
+   "ratio": 0.9702826153846154,
+   "displayPrice": 12613674,
+   "actual": 13000000
+  },
+  {
+   "id": 15,
+   "ratio": 1.22789,
+   "displayPrice": 7735707,
+   "actual": 6300000
+  },
+  {
+   "id": 16,
+   "ratio": 1.2718086046511627,
+   "displayPrice": 5468777,
+   "actual": 4300000
+  },
+  {
+   "id": 17,
+   "ratio": 1.0788862264150942,
+   "displayPrice": 5718097,
+   "actual": 5300000
+  },
+  {
+   "id": 19,
+   "ratio": 0.9301184615384616,
+   "displayPrice": 1209154,
+   "actual": 1300000
+  },
+  {
+   "id": 20,
+   "ratio": 1.0291474,
+   "displayPrice": 5145737,
+   "actual": 5000000
+  },
+  {
+   "id": 22,
+   "ratio": 0.529696,
+   "displayPrice": 1324240,
+   "actual": 2500000
+  }
+ ],
+ "bt3_ratios": [
+  0.9968473548387097,
+  1.1726834782608695,
+  1.188948,
+  1.0703285,
+  1.3368209333333334,
+  0.9356521960784314,
+  0.891715744680851,
+  0.7445388333333334,
+  0.8830241538461538,
+  0.994990625,
+  0.9702826153846154,
+  1.22789,
+  1.2718086046511627,
+  1.0788862264150942,
+  0.9301184615384616,
+  1.0291474,
+  0.529696
+ ],
+ "bt3_median": 0.9968473548387097,
+ "bt3_above": 8,
+ "case4_with_tier_renovation": {
+  "price": null,
+  "notCalculable": true
+ },
+ "case8_bt2a": {
+  "id": 8,
+  "price": null,
+  "displayPrice": null,
+  "cover": false,
+  "dev": null,
+  "notCalculable": true,
+  "belowLine": true,
+  "rateUsed": 0.035
+ }
+}

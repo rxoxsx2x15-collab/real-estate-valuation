@@ -1,0 +1,69 @@
+/* らくうる 査定ページ プロトタイプ（ダミーデータ版）
+   トーン: らくうるLPに寄せた、緑基調＋オレンジCTAのスマホ前提デザイン */
+:root{
+  --green:#0b6e4f; --green-dark:#084f39; --orange:#f39800; --orange-dark:#d98500;
+  --ink:#222; --muted:#666; --bg:#f7f5f0; --card:#fff; --line:#ddd6c9;
+  --warn-bg:#fff7e6; --warn-line:#f0c36d;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+header.site{background:var(--green);color:#fff;padding:14px 16px}
+header.site .logo{font-weight:700;font-size:20px;letter-spacing:.05em}
+header.site .sub{font-size:12px;opacity:.85}
+main{max-width:640px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:22px;line-height:1.4;margin:10px 0 6px}
+h2{font-size:18px;margin:0 0 10px}
+.lead{color:var(--muted);font-size:14px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.type-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.type-btn{display:block;text-align:center;padding:22px 8px;border:2px solid var(--green);border-radius:12px;color:var(--green-dark);font-weight:700;font-size:18px;text-decoration:none;background:#fff}
+.type-btn small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+label.f{display:block;margin-bottom:14px;font-size:14px;font-weight:700}
+label.f .req{color:#c0392b;font-size:11px;margin-left:6px}
+label.f .opt{color:var(--muted);font-size:11px;margin-left:6px;font-weight:400}
+select,input[type=number],input[type=text],input[type=tel],input[type=email],textarea{width:100%;margin-top:6px;padding:12px;font-size:16px;border:1px solid #bbb;border-radius:8px;background:#fff;font-weight:400}
+textarea{resize:vertical}
+.form-errors{background:#fdf0ef;border:1px solid #e0a49e;border-radius:8px;padding:10px 14px;font-size:13px;color:#8c2f26;margin-bottom:14px}
+.form-errors ul{margin:0;padding-left:18px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:400;margin-bottom:16px;cursor:pointer}
+.consent input[type=checkbox]{width:20px;height:20px;margin-top:2px;flex:none}
+.thanks h2{color:var(--green-dark)}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 14px;padding:10px 12px}
+legend{font-size:13px;font-weight:700;color:var(--muted);padding:0 6px}
+.btn{display:block;width:100%;padding:16px;border:none;border-radius:10px;font-size:17px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:active{background:var(--orange-dark)}
+.btn-tel{background:var(--green);color:#fff;margin-bottom:10px}
+.btn-line{background:#06c755;color:#fff;margin-bottom:10px}
+.btn-ghost{background:#fff;color:var(--green-dark);border:2px solid var(--green)}
+.price-card{border:2px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px;background:#fff}
+.price-card.buyout{border-color:var(--green);background:#f2f9f5}
+.price-card .kind{font-size:13px;font-weight:700;color:var(--muted)}
+.price-card .price{font-size:26px;font-weight:800;margin:4px 0}
+.price-card .price small{font-size:14px;font-weight:700}
+.price-card .meta{font-size:12px;color:var(--muted)}
+.breakdown{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;font-size:13px}
+.breakdown .bd-title{font-weight:700;font-size:13px;margin-bottom:6px}
+.breakdown .bd-row{display:flex;justify-content:space-between;gap:12px;padding:2px 0}
+.breakdown .bd-row.total{border-top:1px solid var(--line);margin-top:6px;padding-top:8px;font-weight:800}
+.breakdown .bd-note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.price-card .premise-note{font-size:13px;font-weight:700;margin:6px 0 2px}
+.price-card .floor-policy{font-size:14px;font-weight:700;margin:6px 0 2px}
+.price-card .floor-note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.badge{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:2px 10px;background:var(--green);color:#fff;vertical-align:middle;margin-left:6px}
+.badge.c{background:#b7791f}
+.notice{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:12px 14px;font-size:13px;margin-bottom:16px}
+.notes{font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.notes p{margin:0 0 8px}
+.notes p:last-child{margin-bottom:0}
+.appeal{list-style:none;margin:0;padding:0}
+.appeal li{padding:8px 0 8px 26px;position:relative;border-bottom:1px dashed var(--line);font-size:14px}
+.appeal li:last-child{border-bottom:none}
+.appeal li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:800}
+.diff{font-size:14px;background:#f2f9f5;border-radius:8px;padding:10px 12px;margin-bottom:12px}
+details.basis{font-size:13px;color:var(--muted);margin-top:8px}
+details.basis summary{cursor:pointer;font-weight:700;color:var(--green-dark)}
+.hidden{display:none}
+footer.site{max-width:640px;margin:0 auto;padding:0 14px 30px;font-size:11px;color:var(--muted)}
+.credit{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.backlink{font-size:13px}

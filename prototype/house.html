@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戸建て無料AI査定（目安）｜らくうる</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="house">
+<header class="site">
+  <div class="logo">らくうる</div>
+  <div class="sub">札幌の不動産買取</div>
+</header>
+<main>
+  <h1>戸建て査定（目安）</h1>
+  <p class="lead">区・築年・建物面積・土地面積・構造を入れるだけ。登録不要で、その場で目安を表示します。土地と建物を分けて計算します。地区を入れると、目安の幅が狭まります。</p>
+  <form id="assessForm" class="card">
+    <label class="f">区<span class="req">必須</span>
+      <select id="city" required>
+        <option value="">区を選んでください</option>
+      </select>
+    </label>
+    <label class="f">地区（町・大字）<span class="opt">任意</span>
+      <select id="district">
+        <option value="">先に区を選んでください</option>
+      </select>
+    </label>
+    <label class="f">築年<span class="req">必須</span>
+      <select id="buildYear" required>
+        <option value="">築年を選んでください</option>
+      </select>
+    </label>
+    <label class="f">建物面積（延床・㎡）<span class="req">必須</span>
+      <input type="number" id="buildingArea" min="30" max="400" step="0.1" placeholder="例: 100" required>
+    </label>
+    <label class="f">土地面積（㎡）<span class="req">必須</span>
+      <input type="number" id="landArea" min="30" max="1000" step="0.1" placeholder="例: 165" required>
+    </label>
+    <label class="f">構造<span class="req">必須</span>
+      <select id="structure" required>
+        <option value="">構造を選んでください</option>
+        <option value="木造">木造</option>
+        <option value="軽量鉄骨">軽量鉄骨</option>
+        <option value="RC">RC（鉄筋コンクリート）</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend>任意項目</legend>
+      <label class="f">間取り<span class="opt">任意</span>
+        <select id="layout">
+          <option value="">未選択</option>
+          <option>3LDK</option><option>4LDK</option><option>5LDK</option><option>その他</option>
+        </select>
+      </label>
+      <label class="f">角地・接道の状況<span class="opt">任意</span>
+        <select id="corner">
+          <option value="">未選択</option>
+          <option>角地</option>
+          <option>角地ではない</option>
+          <option>分からない</option>
+        </select>
+      </label>
+    </fieldset>
+    <button type="submit" class="btn btn-primary">無料で目安を見る</button>
+  </form>
+  <section id="result" class="hidden" aria-live="polite"></section>
+  <section id="detail" class="hidden" aria-live="polite"></section>
+  <p class="backlink"><a href="index.html">物件の種類を選び直す</a>／<a href="https://rakuuru.site/lp/sapporo/">らくうる トップページへ</a></p>
+</main>
+<footer class="site">
+  <p>運営会社情報・宅地建物取引業免許番号は、らくうるLPと同一の表記を実装時に転記すること（プロトタイプではプレースホルダ）。</p>
+</footer>
+<script src="params.js"></script>
+<script src="buyout-engine.js"></script>
+<script src="detail-form.js"></script>
+<script src="house-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

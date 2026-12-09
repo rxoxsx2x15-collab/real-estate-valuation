@@ -1,0 +1,1400 @@
+{
+ "meta": {
+  "generated_by": "data/accuracy-age-pooling.py",
+  "method": "leave-one-out（プール = 同じ粒度・同じ期間窓の他レコード全部）。プール残り件数 >= 3 のときのみ推定可能とした",
+  "estimator": "プール内㎡単価の中央値（build-agg と同じ線形補間）",
+  "error_def": "誤差率(%) = (推定単価 - 実単価) / 実単価 × 100（推定総額 vs 実成約価格の誤差率と同一）",
+  "note": "プールには対象レコードより後の時期の成約も含む横断的測定。時点修正は未適用",
+  "total_valid_records": 12959,
+  "tally": {
+   "total_contract": 24140,
+   "mansion": 13712,
+   "skipped_invalid": 137
+  },
+  "thin_districts_count": 108
+ },
+ "L1_window": {
+  "evaluated_records": 11867,
+  "grains": {
+   "A_district_band": {
+    "n": 11027,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 16.37,
+    "within15_pct": 46.8,
+    "within20_pct": 57.6,
+    "coverage_pct": 92.9,
+    "by_ward": {
+     "中央区": {
+      "n": 3947,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 15.99,
+      "within15_pct": 47.5,
+      "within20_pct": 58.6,
+      "coverage_pct": 96.5,
+      "evaluated_records": 4091
+     },
+     "北区": {
+      "n": 980,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.94,
+      "within15_pct": 45.2,
+      "within20_pct": 56.9,
+      "coverage_pct": 90.7,
+      "evaluated_records": 1081
+     },
+     "東区": {
+      "n": 655,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 12.5,
+      "within15_pct": 58.6,
+      "within20_pct": 68.1,
+      "coverage_pct": 81.5,
+      "evaluated_records": 804
+     },
+     "白石区": {
+      "n": 896,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.27,
+      "within15_pct": 47.5,
+      "within20_pct": 57.1,
+      "coverage_pct": 91.7,
+      "evaluated_records": 977
+     },
+     "豊平区": {
+      "n": 1574,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 17.09,
+      "within15_pct": 45.7,
+      "within20_pct": 55.5,
+      "coverage_pct": 94.2,
+      "evaluated_records": 1671
+     },
+     "南区": {
+      "n": 601,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 24.34,
+      "within15_pct": 35.1,
+      "within20_pct": 42.4,
+      "coverage_pct": 94.2,
+      "evaluated_records": 638
+     },
+     "西区": {
+      "n": 1242,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 17.03,
+      "within15_pct": 44.8,
+      "within20_pct": 57.2,
+      "coverage_pct": 91.2,
+      "evaluated_records": 1362
+     },
+     "厚別区": {
+      "n": 697,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.67,
+      "within15_pct": 46.1,
+      "within20_pct": 60.1,
+      "coverage_pct": 95.0,
+      "evaluated_records": 734
+     },
+     "手稲区": {
+      "n": 247,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 14.06,
+      "within15_pct": 53.0,
+      "within20_pct": 62.3,
+      "coverage_pct": 87.6,
+      "evaluated_records": 282
+     },
+     "清田区": {
+      "n": 188,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 14.07,
+      "within15_pct": 51.1,
+      "within20_pct": 61.7,
+      "coverage_pct": 82.8,
+      "evaluated_records": 227
+     }
+    },
+    "thin_districts": {
+     "n": 164,
+     "bias_median_pct": 0.11,
+     "mae_median_pct": 17.12,
+     "within15_pct": 43.3,
+     "within20_pct": 58.5,
+     "coverage_pct": 42.3,
+     "evaluated_records": 388
+    }
+   },
+   "B_district_pool": {
+    "n": 11742,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 27.46,
+    "within15_pct": 30.3,
+    "within20_pct": 38.9,
+    "coverage_pct": 98.9,
+    "by_ward": {
+     "中央区": {
+      "n": 4084,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 31.83,
+      "within15_pct": 26.2,
+      "within20_pct": 34.1,
+      "coverage_pct": 99.8,
+      "evaluated_records": 4091
+     },
+     "北区": {
+      "n": 1071,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 25.63,
+      "within15_pct": 30.2,
+      "within20_pct": 38.8,
+      "coverage_pct": 99.1,
+      "evaluated_records": 1081
+     },
+     "東区": {
+      "n": 777,
+      "bias_median_pct": 0.26,
+      "mae_median_pct": 21.43,
+      "within15_pct": 39.6,
+      "within20_pct": 47.4,
+      "coverage_pct": 96.6,
+      "evaluated_records": 804
+     },
+     "白石区": {
+      "n": 959,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 23.7,
+      "within15_pct": 33.2,
+      "within20_pct": 44.0,
+      "coverage_pct": 98.2,
+      "evaluated_records": 977
+     },
+     "豊平区": {
+      "n": 1661,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 28.67,
+      "within15_pct": 30.2,
+      "within20_pct": 38.0,
+      "coverage_pct": 99.4,
+      "evaluated_records": 1671
+     },
+     "南区": {
+      "n": 627,
+      "bias_median_pct": -0.27,
+      "mae_median_pct": 34.4,
+      "within15_pct": 23.6,
+      "within20_pct": 30.3,
+      "coverage_pct": 98.3,
+      "evaluated_records": 638
+     },
+     "西区": {
+      "n": 1346,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 27.1,
+      "within15_pct": 29.3,
+      "within20_pct": 38.1,
+      "coverage_pct": 98.8,
+      "evaluated_records": 1362
+     },
+     "厚別区": {
+      "n": 729,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 20.78,
+      "within15_pct": 36.8,
+      "within20_pct": 48.8,
+      "coverage_pct": 99.3,
+      "evaluated_records": 734
+     },
+     "手稲区": {
+      "n": 276,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 20.0,
+      "within15_pct": 39.9,
+      "within20_pct": 50.7,
+      "coverage_pct": 97.9,
+      "evaluated_records": 282
+     },
+     "清田区": {
+      "n": 212,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 12.53,
+      "within15_pct": 53.3,
+      "within20_pct": 63.2,
+      "coverage_pct": 93.4,
+      "evaluated_records": 227
+     }
+    },
+    "thin_districts": {
+     "n": 266,
+     "bias_median_pct": 0.0,
+     "mae_median_pct": 20.94,
+     "within15_pct": 38.7,
+     "within20_pct": 48.9,
+     "coverage_pct": 68.6,
+     "evaluated_records": 388
+    }
+   },
+   "C_ward_band": {
+    "n": 11862,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 20.67,
+    "within15_pct": 38.1,
+    "within20_pct": 49.1,
+    "coverage_pct": 100.0,
+    "by_ward": {
+     "中央区": {
+      "n": 4091,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 20.17,
+      "within15_pct": 37.5,
+      "within20_pct": 49.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 4091
+     },
+     "北区": {
+      "n": 1081,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 26.26,
+      "within15_pct": 29.9,
+      "within20_pct": 39.9,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1081
+     },
+     "東区": {
+      "n": 804,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.34,
+      "within15_pct": 47.5,
+      "within20_pct": 58.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 804
+     },
+     "白石区": {
+      "n": 977,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 19.38,
+      "within15_pct": 40.2,
+      "within20_pct": 51.2,
+      "coverage_pct": 100.0,
+      "evaluated_records": 977
+     },
+     "豊平区": {
+      "n": 1671,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 19.19,
+      "within15_pct": 41.5,
+      "within20_pct": 51.2,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1671
+     },
+     "南区": {
+      "n": 638,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 33.01,
+      "within15_pct": 25.1,
+      "within20_pct": 31.7,
+      "coverage_pct": 100.0,
+      "evaluated_records": 638
+     },
+     "西区": {
+      "n": 1362,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 21.87,
+      "within15_pct": 37.7,
+      "within20_pct": 47.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1362
+     },
+     "厚別区": {
+      "n": 734,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 17.37,
+      "within15_pct": 42.6,
+      "within20_pct": 55.6,
+      "coverage_pct": 100.0,
+      "evaluated_records": 734
+     },
+     "手稲区": {
+      "n": 282,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 18.75,
+      "within15_pct": 41.8,
+      "within20_pct": 51.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 282
+     },
+     "清田区": {
+      "n": 222,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 19.32,
+      "within15_pct": 40.5,
+      "within20_pct": 54.5,
+      "coverage_pct": 97.8,
+      "evaluated_records": 227
+     }
+    },
+    "thin_districts": {
+     "n": 385,
+     "bias_median_pct": 17.65,
+     "mae_median_pct": 27.17,
+     "within15_pct": 31.2,
+     "within20_pct": 40.0,
+     "coverage_pct": 99.2,
+     "evaluated_records": 388
+    }
+   },
+   "D_ward_pool": {
+    "n": 11867,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 35.42,
+    "within15_pct": 22.8,
+    "within20_pct": 30.2,
+    "coverage_pct": 100.0,
+    "by_ward": {
+     "中央区": {
+      "n": 4091,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 40.26,
+      "within15_pct": 19.5,
+      "within20_pct": 25.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 4091
+     },
+     "北区": {
+      "n": 1081,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 40.66,
+      "within15_pct": 20.8,
+      "within20_pct": 27.4,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1081
+     },
+     "東区": {
+      "n": 804,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 27.95,
+      "within15_pct": 31.0,
+      "within20_pct": 38.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 804
+     },
+     "白石区": {
+      "n": 977,
+      "bias_median_pct": -0.24,
+      "mae_median_pct": 31.41,
+      "within15_pct": 24.2,
+      "within20_pct": 34.2,
+      "coverage_pct": 100.0,
+      "evaluated_records": 977
+     },
+     "豊平区": {
+      "n": 1671,
+      "bias_median_pct": -0.28,
+      "mae_median_pct": 32.66,
+      "within15_pct": 24.2,
+      "within20_pct": 29.9,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1671
+     },
+     "南区": {
+      "n": 638,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 46.23,
+      "within15_pct": 16.8,
+      "within20_pct": 23.2,
+      "coverage_pct": 100.0,
+      "evaluated_records": 638
+     },
+     "西区": {
+      "n": 1362,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 36.23,
+      "within15_pct": 20.9,
+      "within20_pct": 27.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1362
+     },
+     "厚別区": {
+      "n": 734,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 25.88,
+      "within15_pct": 31.6,
+      "within20_pct": 43.3,
+      "coverage_pct": 100.0,
+      "evaluated_records": 734
+     },
+     "手稲区": {
+      "n": 282,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 23.44,
+      "within15_pct": 34.0,
+      "within20_pct": 46.1,
+      "coverage_pct": 100.0,
+      "evaluated_records": 282
+     },
+     "清田区": {
+      "n": 227,
+      "bias_median_pct": 0.75,
+      "mae_median_pct": 19.23,
+      "within15_pct": 32.6,
+      "within20_pct": 52.0,
+      "coverage_pct": 100.0,
+      "evaluated_records": 227
+     }
+    },
+    "thin_districts": {
+     "n": 388,
+     "bias_median_pct": 17.05,
+     "mae_median_pct": 34.28,
+     "within15_pct": 25.0,
+     "within20_pct": 33.0,
+     "coverage_pct": 100.0,
+     "evaluated_records": 388
+    }
+   }
+  },
+  "chains": {
+   "A_B_C_D": {
+    "n": 11867,
+    "bias_median_pct": -0.31,
+    "mae_median_pct": 17.09,
+    "within15_pct": 45.3,
+    "within20_pct": 55.9,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "A_district_band": 92.9,
+     "B_district_pool": 6.0,
+     "C_ward_band": 1.0,
+     "D_ward_pool": 0.0
+    }
+   },
+   "A_C_B_D": {
+    "n": 11867,
+    "bias_median_pct": 0.18,
+    "mae_median_pct": 16.67,
+    "within15_pct": 46.3,
+    "within20_pct": 57.1,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "A_district_band": 92.9,
+     "C_ward_band": 7.0,
+     "B_district_pool": 0.0,
+     "D_ward_pool": 0.0
+    }
+   },
+   "B_C_D": {
+    "n": 11867,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 27.5,
+    "within15_pct": 30.3,
+    "within20_pct": 38.8,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "B_district_pool": 98.9,
+     "C_ward_band": 1.0,
+     "D_ward_pool": 0.0
+    }
+   },
+   "C_B_D": {
+    "n": 11867,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 20.67,
+    "within15_pct": 38.1,
+    "within20_pct": 49.1,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "C_ward_band": 100.0,
+     "B_district_pool": 0.0,
+     "D_ward_pool": 0.0
+    }
+   }
+  },
+  "a_fallthrough": {
+   "records": 840,
+   "B": {
+    "n": 715,
+    "bias_median_pct": -21.61,
+    "mae_median_pct": 33.33,
+    "within15_pct": 23.8,
+    "within20_pct": 32.0
+   },
+   "C": {
+    "n": 835,
+    "bias_median_pct": 10.34,
+    "mae_median_pct": 20.58,
+    "within15_pct": 39.5,
+    "within20_pct": 49.1
+   },
+   "thin_records": 224,
+   "B_thin": {
+    "n": 102,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 24.86,
+    "within15_pct": 29.4,
+    "within20_pct": 43.1
+   },
+   "C_thin": {
+    "n": 221,
+    "bias_median_pct": 24.57,
+    "mae_median_pct": 29.03,
+    "within15_pct": 27.1,
+    "within20_pct": 33.5
+   }
+  },
+  "bias_by_band_B": {
+   "〜5年": {
+    "n": 685,
+    "bias_median_pct": -38.97,
+    "mae_median_pct": 39.16,
+    "within15_pct": 18.7,
+    "within20_pct": 24.2
+   },
+   "6〜10年": {
+    "n": 711,
+    "bias_median_pct": -35.71,
+    "mae_median_pct": 36.6,
+    "within15_pct": 18.0,
+    "within20_pct": 25.9
+   },
+   "11〜15年": {
+    "n": 635,
+    "bias_median_pct": -23.92,
+    "mae_median_pct": 25.43,
+    "within15_pct": 29.3,
+    "within20_pct": 38.3
+   },
+   "16〜20年": {
+    "n": 1190,
+    "bias_median_pct": -16.45,
+    "mae_median_pct": 20.0,
+    "within15_pct": 38.5,
+    "within20_pct": 50.3
+   },
+   "21〜30年": {
+    "n": 3267,
+    "bias_median_pct": -4.12,
+    "mae_median_pct": 17.65,
+    "within15_pct": 43.6,
+    "within20_pct": 55.3
+   },
+   "31年〜": {
+    "n": 5254,
+    "bias_median_pct": 33.94,
+    "mae_median_pct": 38.46,
+    "within15_pct": 23.3,
+    "within20_pct": 29.8
+   }
+  },
+  "age_spread": {
+   "districts_analyzed": 170,
+   "spearman_spread_vs_b_error": 0.699,
+   "top_spread_districts": [
+    {
+     "ward": "中央区",
+     "district": "宮の森４条",
+     "n": 32,
+     "band_spread_pct": 1103.7,
+     "b_median_abs_err_pct": 42.6
+    },
+    {
+     "ward": "西区",
+     "district": "二十四軒２条",
+     "n": 49,
+     "band_spread_pct": 326.7,
+     "b_median_abs_err_pct": 41.4
+    },
+    {
+     "ward": "中央区",
+     "district": "南２条西",
+     "n": 127,
+     "band_spread_pct": 287.2,
+     "b_median_abs_err_pct": 50.7
+    },
+    {
+     "ward": "北区",
+     "district": "北３３条西",
+     "n": 25,
+     "band_spread_pct": 274.7,
+     "b_median_abs_err_pct": 43.0
+    },
+    {
+     "ward": "豊平区",
+     "district": "平岸１条",
+     "n": 135,
+     "band_spread_pct": 259.6,
+     "b_median_abs_err_pct": 49.3
+    },
+    {
+     "ward": "北区",
+     "district": "北１７条西",
+     "n": 23,
+     "band_spread_pct": 257.0,
+     "b_median_abs_err_pct": 34.0
+    },
+    {
+     "ward": "中央区",
+     "district": "大通西",
+     "n": 269,
+     "band_spread_pct": 252.4,
+     "b_median_abs_err_pct": 52.6
+    },
+    {
+     "ward": "中央区",
+     "district": "南８条西",
+     "n": 68,
+     "band_spread_pct": 243.0,
+     "b_median_abs_err_pct": 44.7
+    },
+    {
+     "ward": "厚別区",
+     "district": "厚別中央３条",
+     "n": 51,
+     "band_spread_pct": 229.2,
+     "b_median_abs_err_pct": 39.6
+    },
+    {
+     "ward": "中央区",
+     "district": "南２０条西",
+     "n": 49,
+     "band_spread_pct": 220.3,
+     "b_median_abs_err_pct": 52.7
+    }
+   ],
+   "bottom_spread_districts": [
+    {
+     "ward": "中央区",
+     "district": "南２３条西",
+     "n": 37,
+     "band_spread_pct": 17.7,
+     "b_median_abs_err_pct": 11.3
+    },
+    {
+     "ward": "東区",
+     "district": "北１３条東",
+     "n": 20,
+     "band_spread_pct": 16.6,
+     "b_median_abs_err_pct": 11.7
+    },
+    {
+     "ward": "白石区",
+     "district": "菊水３条",
+     "n": 19,
+     "band_spread_pct": 16.6,
+     "b_median_abs_err_pct": 11.7
+    },
+    {
+     "ward": "清田区",
+     "district": "平岡６条",
+     "n": 24,
+     "band_spread_pct": 16.6,
+     "b_median_abs_err_pct": 5.8
+    },
+    {
+     "ward": "豊平区",
+     "district": "西岡３条",
+     "n": 10,
+     "band_spread_pct": 8.8,
+     "b_median_abs_err_pct": 16.5
+    }
+   ]
+  }
+ },
+ "L0_window": {
+  "evaluated_records": 5182,
+  "grains": {
+   "A_district_band": {
+    "n": 4322,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 17.43,
+    "within15_pct": 44.4,
+    "within20_pct": 54.7,
+    "coverage_pct": 83.4,
+    "by_ward": {
+     "中央区": {
+      "n": 1645,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.12,
+      "within15_pct": 47.4,
+      "within20_pct": 58.2,
+      "coverage_pct": 91.4,
+      "evaluated_records": 1800
+     },
+     "北区": {
+      "n": 343,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 15.38,
+      "within15_pct": 49.0,
+      "within20_pct": 58.9,
+      "coverage_pct": 73.4,
+      "evaluated_records": 467
+     },
+     "東区": {
+      "n": 244,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 13.4,
+      "within15_pct": 52.0,
+      "within20_pct": 64.3,
+      "coverage_pct": 64.6,
+      "evaluated_records": 378
+     },
+     "白石区": {
+      "n": 363,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 17.5,
+      "within15_pct": 44.6,
+      "within20_pct": 55.6,
+      "coverage_pct": 83.4,
+      "evaluated_records": 435
+     },
+     "豊平区": {
+      "n": 606,
+      "bias_median_pct": 0.08,
+      "mae_median_pct": 20.59,
+      "within15_pct": 41.1,
+      "within20_pct": 49.5,
+      "coverage_pct": 84.9,
+      "evaluated_records": 714
+     },
+     "南区": {
+      "n": 267,
+      "bias_median_pct": -1.05,
+      "mae_median_pct": 29.17,
+      "within15_pct": 29.6,
+      "within20_pct": 37.8,
+      "coverage_pct": 85.9,
+      "evaluated_records": 311
+     },
+     "西区": {
+      "n": 431,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 21.3,
+      "within15_pct": 37.4,
+      "within20_pct": 46.4,
+      "coverage_pct": 77.1,
+      "evaluated_records": 559
+     },
+     "厚別区": {
+      "n": 264,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 17.97,
+      "within15_pct": 44.7,
+      "within20_pct": 56.4,
+      "coverage_pct": 89.2,
+      "evaluated_records": 296
+     },
+     "手稲区": {
+      "n": 93,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.67,
+      "within15_pct": 44.1,
+      "within20_pct": 57.0,
+      "coverage_pct": 72.7,
+      "evaluated_records": 128
+     },
+     "清田区": {
+      "n": 66,
+      "bias_median_pct": 0.37,
+      "mae_median_pct": 13.01,
+      "within15_pct": 56.1,
+      "within20_pct": 68.2,
+      "coverage_pct": 70.2,
+      "evaluated_records": 94
+     }
+    },
+    "thin_districts": {
+     "n": 0,
+     "coverage_pct": 0.0,
+     "evaluated_records": 122
+    }
+   },
+   "B_district_pool": {
+    "n": 4994,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 29.63,
+    "within15_pct": 28.2,
+    "within20_pct": 36.3,
+    "coverage_pct": 96.4,
+    "by_ward": {
+     "中央区": {
+      "n": 1790,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 32.63,
+      "within15_pct": 25.6,
+      "within20_pct": 32.7,
+      "coverage_pct": 99.4,
+      "evaluated_records": 1800
+     },
+     "北区": {
+      "n": 435,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 24.62,
+      "within15_pct": 30.1,
+      "within20_pct": 40.7,
+      "coverage_pct": 93.1,
+      "evaluated_records": 467
+     },
+     "東区": {
+      "n": 348,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 23.58,
+      "within15_pct": 38.8,
+      "within20_pct": 46.8,
+      "coverage_pct": 92.1,
+      "evaluated_records": 378
+     },
+     "白石区": {
+      "n": 417,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 26.32,
+      "within15_pct": 28.8,
+      "within20_pct": 37.9,
+      "coverage_pct": 95.9,
+      "evaluated_records": 435
+     },
+     "豊平区": {
+      "n": 689,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 32.0,
+      "within15_pct": 26.9,
+      "within20_pct": 34.5,
+      "coverage_pct": 96.5,
+      "evaluated_records": 714
+     },
+     "南区": {
+      "n": 297,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 36.54,
+      "within15_pct": 23.6,
+      "within20_pct": 29.6,
+      "coverage_pct": 95.5,
+      "evaluated_records": 311
+     },
+     "西区": {
+      "n": 534,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 32.17,
+      "within15_pct": 27.0,
+      "within20_pct": 34.3,
+      "coverage_pct": 95.5,
+      "evaluated_records": 559
+     },
+     "厚別区": {
+      "n": 288,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 24.44,
+      "within15_pct": 31.2,
+      "within20_pct": 43.4,
+      "coverage_pct": 97.3,
+      "evaluated_records": 296
+     },
+     "手稲区": {
+      "n": 120,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 31.74,
+      "within15_pct": 25.8,
+      "within20_pct": 33.3,
+      "coverage_pct": 93.8,
+      "evaluated_records": 128
+     },
+     "清田区": {
+      "n": 76,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 12.92,
+      "within15_pct": 57.9,
+      "within20_pct": 69.7,
+      "coverage_pct": 80.9,
+      "evaluated_records": 94
+     }
+    },
+    "thin_districts": {
+     "n": 0,
+     "coverage_pct": 0.0,
+     "evaluated_records": 122
+    }
+   },
+   "C_ward_band": {
+    "n": 5177,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 21.03,
+    "within15_pct": 38.3,
+    "within20_pct": 48.4,
+    "coverage_pct": 99.9,
+    "by_ward": {
+     "中央区": {
+      "n": 1800,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 20.69,
+      "within15_pct": 38.8,
+      "within20_pct": 49.4,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1800
+     },
+     "北区": {
+      "n": 467,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 26.19,
+      "within15_pct": 29.1,
+      "within20_pct": 40.9,
+      "coverage_pct": 100.0,
+      "evaluated_records": 467
+     },
+     "東区": {
+      "n": 378,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.58,
+      "within15_pct": 46.8,
+      "within20_pct": 56.6,
+      "coverage_pct": 100.0,
+      "evaluated_records": 378
+     },
+     "白石区": {
+      "n": 435,
+      "bias_median_pct": -0.35,
+      "mae_median_pct": 20.36,
+      "within15_pct": 38.2,
+      "within20_pct": 49.7,
+      "coverage_pct": 100.0,
+      "evaluated_records": 435
+     },
+     "豊平区": {
+      "n": 714,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 18.44,
+      "within15_pct": 41.6,
+      "within20_pct": 51.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 714
+     },
+     "南区": {
+      "n": 307,
+      "bias_median_pct": 0.37,
+      "mae_median_pct": 32.95,
+      "within15_pct": 26.7,
+      "within20_pct": 33.6,
+      "coverage_pct": 98.7,
+      "evaluated_records": 311
+     },
+     "西区": {
+      "n": 559,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 22.79,
+      "within15_pct": 36.7,
+      "within20_pct": 46.2,
+      "coverage_pct": 100.0,
+      "evaluated_records": 559
+     },
+     "厚別区": {
+      "n": 296,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 18.43,
+      "within15_pct": 45.6,
+      "within20_pct": 53.0,
+      "coverage_pct": 100.0,
+      "evaluated_records": 296
+     },
+     "手稲区": {
+      "n": 128,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 23.35,
+      "within15_pct": 34.4,
+      "within20_pct": 43.8,
+      "coverage_pct": 100.0,
+      "evaluated_records": 128
+     },
+     "清田区": {
+      "n": 93,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 16.67,
+      "within15_pct": 44.1,
+      "within20_pct": 57.0,
+      "coverage_pct": 98.9,
+      "evaluated_records": 94
+     }
+    },
+    "thin_districts": {
+     "n": 120,
+     "bias_median_pct": 20.74,
+     "mae_median_pct": 32.66,
+     "within15_pct": 27.5,
+     "within20_pct": 36.7,
+     "coverage_pct": 98.4,
+     "evaluated_records": 122
+    }
+   },
+   "D_ward_pool": {
+    "n": 5182,
+    "bias_median_pct": 0.0,
+    "mae_median_pct": 38.97,
+    "within15_pct": 20.5,
+    "within20_pct": 27.4,
+    "coverage_pct": 100.0,
+    "by_ward": {
+     "中央区": {
+      "n": 1800,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 43.18,
+      "within15_pct": 18.4,
+      "within20_pct": 23.4,
+      "coverage_pct": 100.0,
+      "evaluated_records": 1800
+     },
+     "北区": {
+      "n": 467,
+      "bias_median_pct": 0.39,
+      "mae_median_pct": 49.79,
+      "within15_pct": 16.3,
+      "within20_pct": 23.1,
+      "coverage_pct": 100.0,
+      "evaluated_records": 467
+     },
+     "東区": {
+      "n": 378,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 28.46,
+      "within15_pct": 28.6,
+      "within20_pct": 36.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 378
+     },
+     "白石区": {
+      "n": 435,
+      "bias_median_pct": -0.42,
+      "mae_median_pct": 33.33,
+      "within15_pct": 23.2,
+      "within20_pct": 29.0,
+      "coverage_pct": 100.0,
+      "evaluated_records": 435
+     },
+     "豊平区": {
+      "n": 714,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 34.32,
+      "within15_pct": 20.3,
+      "within20_pct": 26.6,
+      "coverage_pct": 100.0,
+      "evaluated_records": 714
+     },
+     "南区": {
+      "n": 311,
+      "bias_median_pct": -0.52,
+      "mae_median_pct": 48.45,
+      "within15_pct": 15.8,
+      "within20_pct": 21.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 311
+     },
+     "西区": {
+      "n": 559,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 39.39,
+      "within15_pct": 19.0,
+      "within20_pct": 26.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 559
+     },
+     "厚別区": {
+      "n": 296,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 27.1,
+      "within15_pct": 26.7,
+      "within20_pct": 40.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 296
+     },
+     "手稲区": {
+      "n": 128,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 31.48,
+      "within15_pct": 21.9,
+      "within20_pct": 37.5,
+      "coverage_pct": 100.0,
+      "evaluated_records": 128
+     },
+     "清田区": {
+      "n": 94,
+      "bias_median_pct": 0.0,
+      "mae_median_pct": 18.64,
+      "within15_pct": 39.4,
+      "within20_pct": 54.3,
+      "coverage_pct": 100.0,
+      "evaluated_records": 94
+     }
+    },
+    "thin_districts": {
+     "n": 122,
+     "bias_median_pct": 30.21,
+     "mae_median_pct": 41.42,
+     "within15_pct": 22.1,
+     "within20_pct": 27.9,
+     "coverage_pct": 100.0,
+     "evaluated_records": 122
+    }
+   }
+  },
+  "chains": {
+   "A_B_C_D": {
+    "n": 5182,
+    "bias_median_pct": -0.81,
+    "mae_median_pct": 20.0,
+    "within15_pct": 40.6,
+    "within20_pct": 50.4,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "A_district_band": 83.4,
+     "B_district_pool": 13.0,
+     "C_ward_band": 3.6,
+     "D_ward_pool": 0.0
+    }
+   },
+   "A_C_B_D": {
+    "n": 5182,
+    "bias_median_pct": 0.51,
+    "mae_median_pct": 17.75,
+    "within15_pct": 43.9,
+    "within20_pct": 54.1,
+    "coverage_pct": 100.0,
+    "level_distribution": {
+     "A_district_band": 83.4,
+     "C_ward_band": 16.5,
+     "B_district_pool": 0.1,
+     "D_ward_pool": 0.0
+    }
+   }
+  }
+ },
+ "time_axis": {
+  "quarterly_index": [
+   {
+    "quarter": "2021年第1四半期",
+    "qidx": 8084,
+    "n": 469,
+    "median_unit_price_yen": 219048,
+    "index_first_q_100": 100.0,
+    "index_latest_q_100": 84.9
+   },
+   {
+    "quarter": "2021年第2四半期",
+    "qidx": 8085,
+    "n": 623,
+    "median_unit_price_yen": 226667,
+    "index_first_q_100": 103.5,
+    "index_latest_q_100": 87.9
+   },
+   {
+    "quarter": "2021年第3四半期",
+    "qidx": 8086,
+    "n": 555,
+    "median_unit_price_yen": 219048,
+    "index_first_q_100": 100.0,
+    "index_latest_q_100": 84.9
+   },
+   {
+    "quarter": "2021年第4四半期",
+    "qidx": 8087,
+    "n": 605,
+    "median_unit_price_yen": 228571,
+    "index_first_q_100": 104.3,
+    "index_latest_q_100": 88.6
+   },
+   {
+    "quarter": "2022年第1四半期",
+    "qidx": 8088,
+    "n": 573,
+    "median_unit_price_yen": 235294,
+    "index_first_q_100": 107.4,
+    "index_latest_q_100": 91.2
+   },
+   {
+    "quarter": "2022年第2四半期",
+    "qidx": 8089,
+    "n": 618,
+    "median_unit_price_yen": 246154,
+    "index_first_q_100": 112.4,
+    "index_latest_q_100": 95.4
+   },
+   {
+    "quarter": "2022年第3四半期",
+    "qidx": 8090,
+    "n": 552,
+    "median_unit_price_yen": 253333,
+    "index_first_q_100": 115.7,
+    "index_latest_q_100": 98.2
+   },
+   {
+    "quarter": "2022年第4四半期",
+    "qidx": 8091,
+    "n": 506,
+    "median_unit_price_yen": 246606,
+    "index_first_q_100": 112.6,
+    "index_latest_q_100": 95.6
+   },
+   {
+    "quarter": "2023年第1四半期",
+    "qidx": 8092,
+    "n": 493,
+    "median_unit_price_yen": 250000,
+    "index_first_q_100": 114.1,
+    "index_latest_q_100": 96.9
+   },
+   {
+    "quarter": "2023年第2四半期",
+    "qidx": 8093,
+    "n": 515,
+    "median_unit_price_yen": 257143,
+    "index_first_q_100": 117.4,
+    "index_latest_q_100": 99.7
+   },
+   {
+    "quarter": "2023年第3四半期",
+    "qidx": 8094,
+    "n": 542,
+    "median_unit_price_yen": 243651,
+    "index_first_q_100": 111.2,
+    "index_latest_q_100": 94.4
+   },
+   {
+    "quarter": "2023年第4四半期",
+    "qidx": 8095,
+    "n": 528,
+    "median_unit_price_yen": 245299,
+    "index_first_q_100": 112.0,
+    "index_latest_q_100": 95.1
+   },
+   {
+    "quarter": "2024年第1四半期",
+    "qidx": 8096,
+    "n": 560,
+    "median_unit_price_yen": 266667,
+    "index_first_q_100": 121.7,
+    "index_latest_q_100": 103.4
+   },
+   {
+    "quarter": "2024年第2四半期",
+    "qidx": 8097,
+    "n": 638,
+    "median_unit_price_yen": 250000,
+    "index_first_q_100": 114.1,
+    "index_latest_q_100": 96.9
+   },
+   {
+    "quarter": "2024年第3四半期",
+    "qidx": 8098,
+    "n": 592,
+    "median_unit_price_yen": 251316,
+    "index_first_q_100": 114.7,
+    "index_latest_q_100": 97.4
+   },
+   {
+    "quarter": "2024年第4四半期",
+    "qidx": 8099,
+    "n": 579,
+    "median_unit_price_yen": 263158,
+    "index_first_q_100": 120.1,
+    "index_latest_q_100": 102.0
+   },
+   {
+    "quarter": "2025年第1四半期",
+    "qidx": 8100,
+    "n": 645,
+    "median_unit_price_yen": 240000,
+    "index_first_q_100": 109.6,
+    "index_latest_q_100": 93.0
+   },
+   {
+    "quarter": "2025年第2四半期",
+    "qidx": 8101,
+    "n": 691,
+    "median_unit_price_yen": 226667,
+    "index_first_q_100": 103.5,
+    "index_latest_q_100": 87.9
+   },
+   {
+    "quarter": "2025年第3四半期",
+    "qidx": 8102,
+    "n": 668,
+    "median_unit_price_yen": 257143,
+    "index_first_q_100": 117.4,
+    "index_latest_q_100": 99.7
+   },
+   {
+    "quarter": "2025年第4四半期",
+    "qidx": 8103,
+    "n": 704,
+    "median_unit_price_yen": 250000,
+    "index_first_q_100": 114.1,
+    "index_latest_q_100": 96.9
+   },
+   {
+    "quarter": "2026年第1四半期",
+    "qidx": 8104,
+    "n": 615,
+    "median_unit_price_yen": 266667,
+    "index_first_q_100": 121.7,
+    "index_latest_q_100": 103.4
+   },
+   {
+    "quarter": "2026年第2四半期",
+    "qidx": 8105,
+    "n": 688,
+    "median_unit_price_yen": 257983,
+    "index_first_q_100": 117.8,
+    "index_latest_q_100": 100.0
+   }
+  ],
+  "eval_records": 5182,
+  "grains": {
+   "A_district_band": {
+    "P2_2yr": {
+     "n": 4322,
+     "bias_median_pct": 0.0,
+     "mae_median_pct": 17.43,
+     "within15_pct": 44.4,
+     "within20_pct": 54.7,
+     "coverage_pct": 83.4
+    },
+    "P5raw_5yr_no_adjust": {
+     "n": 4822,
+     "bias_median_pct": -3.13,
+     "mae_median_pct": 16.8,
+     "within15_pct": 45.7,
+     "within20_pct": 56.5,
+     "coverage_pct": 93.1
+    },
+    "P5adj_5yr_time_adjusted": {
+     "n": 4822,
+     "bias_median_pct": -2.07,
+     "mae_median_pct": 16.98,
+     "within15_pct": 45.3,
+     "within20_pct": 56.0,
+     "coverage_pct": 93.1
+    }
+   },
+   "B_district_pool": {
+    "P2_2yr": {
+     "n": 4994,
+     "bias_median_pct": 0.0,
+     "mae_median_pct": 29.63,
+     "within15_pct": 28.2,
+     "within20_pct": 36.3,
+     "coverage_pct": 96.4
+    },
+    "P5raw_5yr_no_adjust": {
+     "n": 5126,
+     "bias_median_pct": -1.81,
+     "mae_median_pct": 29.41,
+     "within15_pct": 28.4,
+     "within20_pct": 36.6,
+     "coverage_pct": 98.9
+    },
+    "P5adj_5yr_time_adjusted": {
+     "n": 5126,
+     "bias_median_pct": -0.31,
+     "mae_median_pct": 29.24,
+     "within15_pct": 27.5,
+     "within20_pct": 35.8,
+     "coverage_pct": 98.9
+    }
+   }
+  }
+ }
+}

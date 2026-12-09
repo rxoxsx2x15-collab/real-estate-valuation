@@ -1,0 +1,4552 @@
+{
+ "gutResults": [
+  {
+   "no": 1,
+   "label": "中央区・北１条西 65㎡",
+   "type": "mansion",
+   "age": 18,
+   "band": "16-20",
+   "rhoC": 0.475,
+   "rhoLo": 0.4,
+   "rhoHi": 0.55,
+   "pi": 0.11,
+   "presented": 3900,
+   "gut": 3000,
+   "engineMarketMid": 3545,
+   "cur": {
+    "low": 1647.3,
+    "mid": 2146,
+    "high": 2810.9,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 2210,
+    "mid": 2708.7,
+    "high": 3373.6,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 4212
+   },
+   "v2": {
+    "low": 1914.6,
+    "mid": 2413.3,
+    "high": 3078.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 3862
+   },
+   "v2lo": {
+    "low": 1872.4,
+    "mid": 2371.1,
+    "high": 3036,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 3812
+   },
+   "v2hi": {
+    "low": 1956.8,
+    "mid": 2455.5,
+    "high": 3120.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 3912
+   },
+   "v2band": null,
+   "v3": {
+    "low": 1921.6,
+    "mid": 2475.1,
+    "high": 3213.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 3935
+   },
+   "errPct": {
+    "cur": -28.5,
+    "v1": -9.7,
+    "v2": -19.6,
+    "v2lo": -21,
+    "v2hi": -18.1,
+    "v2band": null,
+    "v3": -17.5
+   },
+   "inRange": {
+    "cur": false,
+    "v1": true,
+    "v2": true,
+    "v3": true
+   }
+  },
+  {
+   "no": 2,
+   "label": "中央区・大通西 70㎡",
+   "type": "mansion",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.575,
+   "rhoLo": 0.5,
+   "rhoHi": 0.65,
+   "pi": 0.2,
+   "presented": 3030,
+   "gut": 2350,
+   "engineMarketMid": 2757,
+   "cur": {
+    "low": 952,
+    "mid": 1466.7,
+    "high": 2160.4,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 1528.8,
+    "mid": 2043.5,
+    "high": 2737.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 3441
+   },
+   "v2": {
+    "low": 1283.7,
+    "mid": 1798.3,
+    "high": 2492,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 3150
+   },
+   "v2lo": {
+    "low": 1240.4,
+    "mid": 1755.1,
+    "high": 2448.8,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 3099
+   },
+   "v2hi": {
+    "low": 1326.9,
+    "mid": 1841.6,
+    "high": 2535.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 3201
+   },
+   "v2band": null,
+   "v3": {
+    "low": 1314.6,
+    "mid": 1932.2,
+    "high": 2764.6,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 3309
+   },
+   "errPct": {
+    "cur": -37.6,
+    "v1": -13,
+    "v2": -23.5,
+    "v2lo": -25.3,
+    "v2hi": -21.6,
+    "v2band": null,
+    "v3": -17.8
+   },
+   "inRange": {
+    "cur": false,
+    "v1": true,
+    "v2": true,
+    "v3": true
+   }
+  },
+  {
+   "no": 3,
+   "label": "北区・北８条西 65㎡",
+   "type": "mansion",
+   "age": 18,
+   "band": "16-20",
+   "rhoC": 0.475,
+   "rhoLo": 0.4,
+   "rhoHi": 0.55,
+   "pi": 0.11,
+   "presented": 5140,
+   "gut": 3800,
+   "engineMarketMid": 4673,
+   "cur": {
+    "low": 2828.7,
+    "mid": 3098,
+    "high": 3486.6,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 3391.4,
+    "mid": 3660.7,
+    "high": 4049.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 5340
+   },
+   "v2": {
+    "low": 3096,
+    "mid": 3365.3,
+    "high": 3753.9,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 4990
+   },
+   "v2lo": {
+    "low": 3053.8,
+    "mid": 3323.1,
+    "high": 3711.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 4940
+   },
+   "v2hi": {
+    "low": 3138.2,
+    "mid": 3407.5,
+    "high": 3796.1,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 5040
+   },
+   "v2band": null,
+   "v3": {
+    "low": 3233,
+    "mid": 3531.9,
+    "high": 3963.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 5187
+   },
+   "errPct": {
+    "cur": -18.5,
+    "v1": -3.7,
+    "v2": -11.4,
+    "v2lo": -12.6,
+    "v2hi": -10.3,
+    "v2band": null,
+    "v3": -7.1
+   },
+   "inRange": {
+    "cur": false,
+    "v1": true,
+    "v2": false,
+    "v3": true
+   }
+  },
+  {
+   "no": 4,
+   "label": "豊平区・平岸１条 60㎡",
+   "type": "mansion",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.575,
+   "rhoLo": 0.5,
+   "rhoHi": 0.65,
+   "pi": 0.2,
+   "presented": 1840,
+   "gut": 800,
+   "engineMarketMid": 1675,
+   "cur": {
+    "low": 304.6,
+    "mid": 581.9,
+    "high": 856.1,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 853.3,
+    "mid": 1130.5,
+    "high": 1404.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 650,
+    "resaleMidMan": 2325
+   },
+   "v2": {
+    "low": 620.1,
+    "mid": 897.4,
+    "high": 1171.5,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 650,
+    "resaleMidMan": 2049
+   },
+   "v2lo": {
+    "low": 579,
+    "mid": 856.2,
+    "high": 1130.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 650,
+    "resaleMidMan": 2000
+   },
+   "v2hi": {
+    "low": 661.2,
+    "mid": 938.5,
+    "high": 1212.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 650,
+    "resaleMidMan": 2097
+   },
+   "v2band": null,
+   "v3": {
+    "low": 531.9,
+    "mid": 864.6,
+    "high": 1193.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 650,
+    "resaleMidMan": 2010
+   },
+   "errPct": {
+    "cur": -27.3,
+    "v1": 41.3,
+    "v2": 12.2,
+    "v2lo": 7,
+    "v2hi": 17.3,
+    "v2band": null,
+    "v3": 8.1
+   },
+   "inRange": {
+    "cur": true,
+    "v1": false,
+    "v2": true,
+    "v3": true
+   }
+  },
+  {
+   "no": 5,
+   "label": "西区・発寒６条 70㎡",
+   "type": "mansion",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.575,
+   "rhoLo": 0.5,
+   "rhoHi": 0.65,
+   "pi": 0.2,
+   "presented": 2060,
+   "gut": 1200,
+   "engineMarketMid": 1871,
+   "cur": {
+    "low": 340,
+    "mid": 719.1,
+    "high": 929.7,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 916.7,
+    "mid": 1295.8,
+    "high": 1506.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 2555
+   },
+   "v2": {
+    "low": 671.6,
+    "mid": 1050.7,
+    "high": 1261.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 2264
+   },
+   "v2lo": {
+    "low": 628.3,
+    "mid": 1007.4,
+    "high": 1218,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 2213
+   },
+   "v2hi": {
+    "low": 714.8,
+    "mid": 1093.9,
+    "high": 1304.6,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 2316
+   },
+   "v2band": null,
+   "v3": {
+    "low": 580.1,
+    "mid": 1035,
+    "high": 1287.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 683.3,
+    "resaleMidMan": 2246
+   },
+   "errPct": {
+    "cur": -40.1,
+    "v1": 8,
+    "v2": -12.4,
+    "v2lo": -16.1,
+    "v2hi": -8.8,
+    "v2band": null,
+    "v3": -13.7
+   },
+   "inRange": {
+    "cur": false,
+    "v1": true,
+    "v2": true,
+    "v3": true
+   }
+  },
+  {
+   "no": 6,
+   "label": "清田区・平岡公園東 65㎡",
+   "type": "mansion",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.575,
+   "rhoLo": 0.5,
+   "rhoHi": 0.65,
+   "pi": 0.2,
+   "presented": 1300,
+   "gut": 800,
+   "engineMarketMid": 1182,
+   "cur": {
+    "low": 120.1,
+    "mid": 151.2,
+    "high": 166.8,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 682.7,
+    "mid": 713.9,
+    "high": 729.5,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 1848
+   },
+   "v2": {
+    "low": 443.6,
+    "mid": 474.8,
+    "high": 490.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 1565
+   },
+   "v2lo": {
+    "low": 401.4,
+    "mid": 432.6,
+    "high": 448.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 1515
+   },
+   "v2hi": {
+    "low": 485.8,
+    "mid": 517,
+    "high": 532.6,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 1615
+   },
+   "v2band": null,
+   "v3": {
+    "low": 313.3,
+    "mid": 350.7,
+    "high": 369.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 666.7,
+    "resaleMidMan": 1418
+   },
+   "errPct": {
+    "cur": -81.1,
+    "v1": -10.8,
+    "v2": -40.6,
+    "v2lo": -45.9,
+    "v2hi": -35.4,
+    "v2band": null,
+    "v3": -56.2
+   },
+   "inRange": {
+    "cur": false,
+    "v1": false,
+    "v2": false,
+    "v3": false
+   }
+  },
+  {
+   "no": 7,
+   "label": "北区・南あいの里 土地180㎡/建物100㎡",
+   "type": "house",
+   "age": 13,
+   "band": "le15",
+   "rhoC": 0.9,
+   "rhoLo": 0.8,
+   "rhoHi": 1,
+   "pi": 0.05,
+   "presented": 2180,
+   "gut": 1200,
+   "engineMarketMid": 1645,
+   "cur": {
+    "low": 94.3,
+    "mid": 237.9,
+    "high": 379.7,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 966.4,
+    "mid": 1110,
+    "high": 1251.8,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2678
+   },
+   "v2": {
+    "low": 879.2,
+    "mid": 1022.8,
+    "high": 1164.6,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2575
+   },
+   "v2lo": {
+    "low": 792,
+    "mid": 935.6,
+    "high": 1077.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2471
+   },
+   "v2hi": {
+    "low": 966.4,
+    "mid": 1110,
+    "high": 1251.8,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2678
+   },
+   "v2band": {
+    "low": 399.5,
+    "mid": 543.1,
+    "high": 684.9,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2006
+   },
+   "v3": {
+    "low": 156.5,
+    "mid": 307.3,
+    "high": 456.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 1727
+   },
+   "errPct": {
+    "cur": -80.2,
+    "v1": -7.5,
+    "v2": -14.8,
+    "v2lo": -22,
+    "v2hi": -7.5,
+    "v2band": -54.7,
+    "v3": -74.4
+   },
+   "inRange": {
+    "cur": false,
+    "v1": true,
+    "v2": false,
+    "v3": false
+   }
+  },
+  {
+   "no": 8,
+   "label": "南区・澄川４条 土地180㎡/建物100㎡",
+   "type": "house",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.9,
+   "rhoLo": 0.8,
+   "rhoHi": 1,
+   "pi": 0.2,
+   "presented": 3360,
+   "gut": 2180,
+   "engineMarketMid": 2165,
+   "cur": {
+    "low": 378.5,
+    "mid": 677.5,
+    "high": 742.7,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 1250.6,
+    "mid": 1549.6,
+    "high": 1614.9,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3199
+   },
+   "v2": {
+    "low": 1163.4,
+    "mid": 1462.4,
+    "high": 1527.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3095
+   },
+   "v2lo": {
+    "low": 1076.2,
+    "mid": 1375.2,
+    "high": 1440.5,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2992
+   },
+   "v2hi": {
+    "low": 1250.6,
+    "mid": 1549.6,
+    "high": 1614.9,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3199
+   },
+   "v2band": {
+    "low": 880,
+    "mid": 1179,
+    "high": 1244.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2760
+   },
+   "v3": {
+    "low": 684.2,
+    "mid": 1043,
+    "high": 1121.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2598
+   },
+   "errPct": {
+    "cur": -68.9,
+    "v1": -28.9,
+    "v2": -32.9,
+    "v2lo": -36.9,
+    "v2hi": -28.9,
+    "v2band": -45.9,
+    "v3": -52.2
+   },
+   "inRange": {
+    "cur": false,
+    "v1": false,
+    "v2": false,
+    "v3": false
+   }
+  },
+  {
+   "no": 9,
+   "label": "清田区・平岡公園東 土地200㎡/建物100㎡",
+   "type": "house",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.9,
+   "rhoLo": 0.8,
+   "rhoHi": 1,
+   "pi": 0.2,
+   "presented": 2840,
+   "gut": 2400,
+   "engineMarketMid": 2272,
+   "cur": {
+    "low": 535.6,
+    "mid": 767.9,
+    "high": 940.2,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 1407.8,
+    "mid": 1640,
+    "high": 1812.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3306
+   },
+   "v2": {
+    "low": 1320.6,
+    "mid": 1552.8,
+    "high": 1725.1,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3202
+   },
+   "v2lo": {
+    "low": 1233.3,
+    "mid": 1465.6,
+    "high": 1637.9,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3099
+   },
+   "v2hi": {
+    "low": 1407.8,
+    "mid": 1640,
+    "high": 1812.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 3306
+   },
+   "v2band": {
+    "low": 1037.1,
+    "mid": 1269.4,
+    "high": 1441.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2867
+   },
+   "v3": {
+    "low": 872.8,
+    "mid": 1151.5,
+    "high": 1358.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2727
+   },
+   "errPct": {
+    "cur": -68,
+    "v1": -31.7,
+    "v2": -35.3,
+    "v2lo": -38.9,
+    "v2hi": -31.7,
+    "v2band": -47.1,
+    "v3": -52
+   },
+   "inRange": {
+    "cur": false,
+    "v1": false,
+    "v2": false,
+    "v3": false
+   }
+  },
+  {
+   "no": 10,
+   "label": "手稲区・明日風 土地165㎡/建物100㎡",
+   "type": "house",
+   "age": 18,
+   "band": "16-20",
+   "rhoC": 0.9,
+   "rhoLo": 0.8,
+   "rhoHi": 1,
+   "pi": 0.11,
+   "presented": 1830,
+   "gut": 1400,
+   "engineMarketMid": 1263,
+   "cur": {
+    "low": null,
+    "mid": null,
+    "high": 17.6,
+    "stage": 2,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 755.1,
+    "mid": 787.8,
+    "high": 889.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2296
+   },
+   "v2": {
+    "low": 667.9,
+    "mid": 700.6,
+    "high": 802.5,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2193
+   },
+   "v2lo": {
+    "low": 580.7,
+    "mid": 613.4,
+    "high": 715.3,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2089
+   },
+   "v2hi": {
+    "low": 755.1,
+    "mid": 787.8,
+    "high": 889.7,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2296
+   },
+   "v2band": {
+    "low": 297.2,
+    "mid": 329.9,
+    "high": 431.8,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 1754
+   },
+   "v3": {
+    "low": 32.9,
+    "mid": 32.9,
+    "high": 146,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 1402
+   },
+   "errPct": {
+    "cur": null,
+    "v1": -43.7,
+    "v2": -50,
+    "v2lo": -56.2,
+    "v2hi": -43.7,
+    "v2band": -76.4,
+    "v3": -97.6
+   },
+   "inRange": {
+    "cur": false,
+    "v1": false,
+    "v2": false,
+    "v3": false
+   }
+  },
+  {
+   "no": 11,
+   "label": "東区・東苗穂１４条 土地150㎡/建物100㎡",
+   "type": "house",
+   "age": 25,
+   "band": "21-30",
+   "rhoC": 0.9,
+   "rhoLo": 0.8,
+   "rhoHi": 1,
+   "pi": 0.2,
+   "presented": 1260,
+   "gut": 800,
+   "engineMarketMid": 1682,
+   "cur": {
+    "low": 184.5,
+    "mid": 269.5,
+    "high": 358.3,
+    "stage": 1,
+    "floorDisplay": false
+   },
+   "v1": {
+    "low": 1056.7,
+    "mid": 1141.7,
+    "high": 1230.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2715
+   },
+   "v2": {
+    "low": 969.4,
+    "mid": 1054.5,
+    "high": 1143.2,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2612
+   },
+   "v2lo": {
+    "low": 882.2,
+    "mid": 967.3,
+    "high": 1056,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2509
+   },
+   "v2hi": {
+    "low": 1056.7,
+    "mid": 1141.7,
+    "high": 1230.4,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2715
+   },
+   "v2band": {
+    "low": 686,
+    "mid": 771,
+    "high": 859.8,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2276
+   },
+   "v3": {
+    "low": 451.4,
+    "mid": 553.5,
+    "high": 660,
+    "stage": 1,
+    "floorDisplay": false,
+    "demolitionBranch": false,
+    "Rman": 1033.3,
+    "resaleMidMan": 2018
+   },
+   "errPct": {
+    "cur": -66.3,
+    "v1": 42.7,
+    "v2": 31.8,
+    "v2lo": 20.9,
+    "v2hi": 42.7,
+    "v2band": -3.6,
+    "v3": -30.8
+   },
+   "inRange": {
+    "cur": false,
+    "v1": false,
+    "v2": false,
+    "v3": false
+   }
+  }
+ ],
+ "gutSummary": {
+  "all": {
+   "cur": {
+    "medianErrPct": -53.2,
+    "inRange": 1,
+    "n": 11
+   },
+   "v1": {
+    "medianErrPct": -9.7,
+    "inRange": 5,
+    "n": 11
+   },
+   "v2": {
+    "medianErrPct": -19.6,
+    "inRange": 4,
+    "n": 11
+   },
+   "v2lo": {
+    "medianErrPct": -22,
+    "inRange": 4,
+    "n": 11
+   },
+   "v2hi": {
+    "medianErrPct": -18.1,
+    "inRange": 4,
+    "n": 11
+   },
+   "v3": {
+    "medianErrPct": -30.8,
+    "inRange": 5,
+    "n": 11
+   }
+  },
+  "mansion": {
+   "cur": {
+    "medianErrPct": -33,
+    "inRange": 1,
+    "n": 6
+   },
+   "v1": {
+    "medianErrPct": -6.7,
+    "inRange": 4,
+    "n": 6
+   },
+   "v2": {
+    "medianErrPct": -16,
+    "inRange": 4,
+    "n": 6
+   },
+   "v2lo": {
+    "medianErrPct": -18.5,
+    "inRange": 4,
+    "n": 6
+   },
+   "v2hi": {
+    "medianErrPct": -14.2,
+    "inRange": 4,
+    "n": 6
+   },
+   "v3": {
+    "medianErrPct": -15.6,
+    "inRange": 5,
+    "n": 6
+   }
+  },
+  "house": {
+   "cur": {
+    "medianErrPct": -68.4,
+    "inRange": 0,
+    "n": 5
+   },
+   "v1": {
+    "medianErrPct": -28.9,
+    "inRange": 1,
+    "n": 5
+   },
+   "v2": {
+    "medianErrPct": -32.9,
+    "inRange": 0,
+    "n": 5
+   },
+   "v2lo": {
+    "medianErrPct": -36.9,
+    "inRange": 0,
+    "n": 5
+   },
+   "v2hi": {
+    "medianErrPct": -28.9,
+    "inRange": 0,
+    "n": 5
+   },
+   "v3": {
+    "medianErrPct": -52.2,
+    "inRange": 0,
+    "n": 5
+   }
+  }
+ },
+ "btStats": {
+  "all60": {
+   "cur": {
+    "n": 56,
+    "nulls": 4,
+    "medianPct": 13.9,
+    "q1Pct": -0.2,
+    "q3Pct": 33.5,
+    "minPct": -78.8,
+    "maxPct": 359.8,
+    "within20Pct": 44.6
+   },
+   "v1": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -0.8,
+    "q1Pct": -13.7,
+    "q3Pct": 10.2,
+    "minPct": -88.4,
+    "maxPct": 281.4,
+    "within20Pct": 66.7
+   },
+   "v2_r0.35": {
+    "n": 50,
+    "nulls": 10,
+    "medianPct": -24.2,
+    "q1Pct": -45.3,
+    "q3Pct": -11.2,
+    "minPct": -96.5,
+    "maxPct": 44.4,
+    "within20Pct": 42
+   },
+   "v2_r0.475": {
+    "n": 51,
+    "nulls": 9,
+    "medianPct": -21.2,
+    "q1Pct": -37.2,
+    "q3Pct": -6.7,
+    "minPct": -86.4,
+    "maxPct": 90.1,
+    "within20Pct": 43.1
+   },
+   "v2_r0.575": {
+    "n": 51,
+    "nulls": 9,
+    "medianPct": -18.4,
+    "q1Pct": -31,
+    "q3Pct": -5.6,
+    "minPct": -81.8,
+    "maxPct": 126.6,
+    "within20Pct": 49
+   },
+   "v2_r0.9": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -5.2,
+    "q1Pct": -16.6,
+    "q3Pct": 4.1,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 70.4
+   },
+   "v3_p0.11": {
+    "n": 48,
+    "nulls": 12,
+    "medianPct": -21.2,
+    "q1Pct": -48,
+    "q3Pct": -4.1,
+    "minPct": -94.7,
+    "maxPct": 50.9,
+    "within20Pct": 45.8
+   },
+   "v3_p0.2": {
+    "n": 51,
+    "nulls": 9,
+    "medianPct": -14.4,
+    "q1Pct": -45.9,
+    "q3Pct": 3.9,
+    "minPct": -97.7,
+    "maxPct": 87.6,
+    "within20Pct": 41.2
+   },
+   "v3_p0.35": {
+    "n": 52,
+    "nulls": 8,
+    "medianPct": 1.2,
+    "q1Pct": -25,
+    "q3Pct": 23.3,
+    "minPct": -71.1,
+    "maxPct": 170.6,
+    "within20Pct": 40.4
+   },
+   "v3_p0.61": {
+    "n": 53,
+    "nulls": 7,
+    "medianPct": 38.4,
+    "q1Pct": -4.6,
+    "q3Pct": 62.1,
+    "minPct": -65.9,
+    "maxPct": 354,
+    "within20Pct": 28.3
+   },
+   "v2c_r0.35": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -4.6,
+    "q1Pct": -14.4,
+    "q3Pct": 5.7,
+    "minPct": -93.9,
+    "maxPct": 258.1,
+    "within20Pct": 68.5
+   },
+   "v2c_r0.475": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -3.7,
+    "q1Pct": -14.3,
+    "q3Pct": 6.2,
+    "minPct": -92.8,
+    "maxPct": 262.6,
+    "within20Pct": 70.4
+   },
+   "v2c_r0.575": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -3.7,
+    "q1Pct": -14.1,
+    "q3Pct": 6.9,
+    "minPct": -92,
+    "maxPct": 266.2,
+    "within20Pct": 68.5
+   },
+   "v2c_r0.9": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -1.5,
+    "q1Pct": -13.8,
+    "q3Pct": 9.4,
+    "minPct": -89.2,
+    "maxPct": 277.8,
+    "within20Pct": 68.5
+   },
+   "v3c": {
+    "n": 54,
+    "nulls": 6,
+    "medianPct": -5.2,
+    "q1Pct": -16.6,
+    "q3Pct": 4.1,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 70.4
+   }
+  },
+  "batch14_44": {
+   "cur": {
+    "n": 40,
+    "nulls": 4,
+    "medianPct": 10.7,
+    "q1Pct": -0.9,
+    "q3Pct": 32.1,
+    "minPct": -78.8,
+    "maxPct": 142.9,
+    "within20Pct": 55
+   },
+   "v1": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -3.6,
+    "q1Pct": -17.7,
+    "q3Pct": 4.1,
+    "minPct": -65.9,
+    "maxPct": 97.6,
+    "within20Pct": 71.8
+   },
+   "v2_r0.35": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -23,
+    "q1Pct": -41.6,
+    "q3Pct": -11.2,
+    "minPct": -74.8,
+    "maxPct": 38.1,
+    "within20Pct": 43.2
+   },
+   "v2_r0.475": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -20.5,
+    "q1Pct": -34.4,
+    "q3Pct": -6.7,
+    "minPct": -65.9,
+    "maxPct": 49.5,
+    "within20Pct": 45.9
+   },
+   "v2_r0.575": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -18.4,
+    "q1Pct": -28.7,
+    "q3Pct": -5.6,
+    "minPct": -65.9,
+    "maxPct": 58.7,
+    "within20Pct": 51.4
+   },
+   "v2_r0.9": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -7.4,
+    "q1Pct": -19,
+    "q3Pct": -0.1,
+    "minPct": -82.5,
+    "maxPct": 88.4,
+    "within20Pct": 69.2
+   },
+   "v3_p0.11": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -23,
+    "q1Pct": -48,
+    "q3Pct": -4.6,
+    "minPct": -94.7,
+    "maxPct": 50.9,
+    "within20Pct": 43.2
+   },
+   "v3_p0.2": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -12.7,
+    "q1Pct": -35.2,
+    "q3Pct": 3.3,
+    "minPct": -78.2,
+    "maxPct": 87.6,
+    "within20Pct": 45.9
+   },
+   "v3_p0.35": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": -0.1,
+    "q1Pct": -23,
+    "q3Pct": 23,
+    "minPct": -65.9,
+    "maxPct": 148.7,
+    "within20Pct": 43.2
+   },
+   "v3_p0.61": {
+    "n": 37,
+    "nulls": 7,
+    "medianPct": 35.5,
+    "q1Pct": -4.6,
+    "q3Pct": 58.6,
+    "minPct": -65.9,
+    "maxPct": 254.7,
+    "within20Pct": 27
+   },
+   "v2c_r0.35": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -6.1,
+    "q1Pct": -18.2,
+    "q3Pct": -0.1,
+    "minPct": -73.3,
+    "maxPct": 91.6,
+    "within20Pct": 69.2
+   },
+   "v2c_r0.475": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -5.6,
+    "q1Pct": -18.2,
+    "q3Pct": -0.1,
+    "minPct": -69.9,
+    "maxPct": 92.8,
+    "within20Pct": 71.8
+   },
+   "v2c_r0.575": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -5.3,
+    "q1Pct": -18.2,
+    "q3Pct": 0.7,
+    "minPct": -67.3,
+    "maxPct": 93.7,
+    "within20Pct": 71.8
+   },
+   "v2c_r0.9": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -4,
+    "q1Pct": -17.9,
+    "q3Pct": 3.3,
+    "minPct": -65.9,
+    "maxPct": 96.7,
+    "within20Pct": 71.8
+   },
+   "v3c": {
+    "n": 39,
+    "nulls": 5,
+    "medianPct": -7.4,
+    "q1Pct": -19,
+    "q3Pct": -0.1,
+    "minPct": -82.5,
+    "maxPct": 88.4,
+    "within20Pct": 69.2
+   }
+  },
+  "batch5_16": {
+   "cur": {
+    "n": 16,
+    "nulls": 0,
+    "medianPct": 24.2,
+    "q1Pct": 9.3,
+    "q3Pct": 80.4,
+    "minPct": -49.1,
+    "maxPct": 359.8,
+    "within20Pct": 18.8
+   },
+   "v1": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 7.7,
+    "q1Pct": -3.4,
+    "q3Pct": 29.1,
+    "minPct": -88.4,
+    "maxPct": 281.4,
+    "within20Pct": 53.3
+   },
+   "v2_r0.35": {
+    "n": 13,
+    "nulls": 3,
+    "medianPct": -33.6,
+    "q1Pct": -64.1,
+    "q3Pct": -14.4,
+    "minPct": -96.5,
+    "maxPct": 44.4,
+    "within20Pct": 38.5
+   },
+   "v2_r0.475": {
+    "n": 14,
+    "nulls": 2,
+    "medianPct": -25.2,
+    "q1Pct": -72.3,
+    "q3Pct": -12.4,
+    "minPct": -86.4,
+    "maxPct": 90.1,
+    "within20Pct": 35.7
+   },
+   "v2_r0.575": {
+    "n": 14,
+    "nulls": 2,
+    "medianPct": -17.7,
+    "q1Pct": -53,
+    "q3Pct": -9.9,
+    "minPct": -81.8,
+    "maxPct": 126.6,
+    "within20Pct": 42.9
+   },
+   "v2_r0.9": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": -0.1,
+    "q1Pct": -6.7,
+    "q3Pct": 12.4,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 73.3
+   },
+   "v3_p0.11": {
+    "n": 11,
+    "nulls": 5,
+    "medianPct": -18.3,
+    "q1Pct": -58.4,
+    "q3Pct": -4.1,
+    "minPct": -90.7,
+    "maxPct": 6.4,
+    "within20Pct": 54.5
+   },
+   "v3_p0.2": {
+    "n": 14,
+    "nulls": 2,
+    "medianPct": -29.9,
+    "q1Pct": -63.2,
+    "q3Pct": 4.2,
+    "minPct": -97.7,
+    "maxPct": 60.7,
+    "within20Pct": 28.6
+   },
+   "v3_p0.35": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 12.4,
+    "q1Pct": -30,
+    "q3Pct": 23.3,
+    "minPct": -71.1,
+    "maxPct": 170.6,
+    "within20Pct": 33.3
+   },
+   "v3_p0.61": {
+    "n": 16,
+    "nulls": 0,
+    "medianPct": 50.9,
+    "q1Pct": 11.3,
+    "q3Pct": 122.3,
+    "minPct": -12.9,
+    "maxPct": 354,
+    "within20Pct": 31.3
+   },
+   "v2c_r0.35": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 2.4,
+    "q1Pct": -4.7,
+    "q3Pct": 16.6,
+    "minPct": -93.9,
+    "maxPct": 258.1,
+    "within20Pct": 66.7
+   },
+   "v2c_r0.475": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 3.4,
+    "q1Pct": -4.3,
+    "q3Pct": 19,
+    "minPct": -92.8,
+    "maxPct": 262.6,
+    "within20Pct": 66.7
+   },
+   "v2c_r0.575": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 4.2,
+    "q1Pct": -4.2,
+    "q3Pct": 20.9,
+    "minPct": -92,
+    "maxPct": 266.2,
+    "within20Pct": 60
+   },
+   "v2c_r0.9": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": 6.9,
+    "q1Pct": -3.6,
+    "q3Pct": 27.2,
+    "minPct": -89.2,
+    "maxPct": 277.8,
+    "within20Pct": 60
+   },
+   "v3c": {
+    "n": 15,
+    "nulls": 1,
+    "medianPct": -0.1,
+    "q1Pct": -6.7,
+    "q3Pct": 12.4,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 73.3
+   }
+  },
+  "mansion": {
+   "cur": {
+    "n": 36,
+    "nulls": 3,
+    "medianPct": 9.2,
+    "q1Pct": -5.9,
+    "q3Pct": 36.4,
+    "minPct": -78.8,
+    "maxPct": 359.8,
+    "within20Pct": 41.7
+   },
+   "v1": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -3.3,
+    "q1Pct": -18.2,
+    "q3Pct": 17.2,
+    "minPct": -88.4,
+    "maxPct": 281.4,
+    "within20Pct": 55.9
+   },
+   "v2_r0.35": {
+    "n": 30,
+    "nulls": 9,
+    "medianPct": -28.6,
+    "q1Pct": -56.6,
+    "q3Pct": -17.7,
+    "minPct": -96.5,
+    "maxPct": 44.4,
+    "within20Pct": 30
+   },
+   "v2_r0.475": {
+    "n": 31,
+    "nulls": 8,
+    "medianPct": -24.3,
+    "q1Pct": -56.6,
+    "q3Pct": -12.7,
+    "minPct": -86.4,
+    "maxPct": 90.1,
+    "within20Pct": 32.3
+   },
+   "v2_r0.575": {
+    "n": 31,
+    "nulls": 8,
+    "medianPct": -22.3,
+    "q1Pct": -49.1,
+    "q3Pct": -8.6,
+    "minPct": -81.8,
+    "maxPct": 126.6,
+    "within20Pct": 41.9
+   },
+   "v2_r0.9": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -9.2,
+    "q1Pct": -27.3,
+    "q3Pct": 7.2,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 61.8
+   },
+   "v3_p0.11": {
+    "n": 28,
+    "nulls": 11,
+    "medianPct": -28.9,
+    "q1Pct": -49.2,
+    "q3Pct": -6.6,
+    "minPct": -94.7,
+    "maxPct": 11.7,
+    "within20Pct": 39.3
+   },
+   "v3_p0.2": {
+    "n": 31,
+    "nulls": 8,
+    "medianPct": -26.2,
+    "q1Pct": -58.8,
+    "q3Pct": -3.8,
+    "minPct": -97.7,
+    "maxPct": 60.7,
+    "within20Pct": 38.7
+   },
+   "v3_p0.35": {
+    "n": 32,
+    "nulls": 7,
+    "medianPct": -1,
+    "q1Pct": -31,
+    "q3Pct": 19.9,
+    "minPct": -71.1,
+    "maxPct": 170.6,
+    "within20Pct": 43.8
+   },
+   "v3_p0.61": {
+    "n": 33,
+    "nulls": 6,
+    "medianPct": 35.5,
+    "q1Pct": -5.7,
+    "q3Pct": 59.5,
+    "minPct": -65.9,
+    "maxPct": 354,
+    "within20Pct": 27.3
+   },
+   "v2c_r0.35": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -7,
+    "q1Pct": -20.5,
+    "q3Pct": 11.5,
+    "minPct": -93.9,
+    "maxPct": 258.1,
+    "within20Pct": 58.8
+   },
+   "v2c_r0.475": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -6,
+    "q1Pct": -20,
+    "q3Pct": 13,
+    "minPct": -92.8,
+    "maxPct": 262.6,
+    "within20Pct": 61.8
+   },
+   "v2c_r0.575": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -5.4,
+    "q1Pct": -19.5,
+    "q3Pct": 14.3,
+    "minPct": -92,
+    "maxPct": 266.2,
+    "within20Pct": 58.8
+   },
+   "v2c_r0.9": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -3.7,
+    "q1Pct": -18.2,
+    "q3Pct": 16.6,
+    "minPct": -89.2,
+    "maxPct": 277.8,
+    "within20Pct": 58.8
+   },
+   "v3c": {
+    "n": 34,
+    "nulls": 5,
+    "medianPct": -9.2,
+    "q1Pct": -27.3,
+    "q3Pct": 7.2,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 61.8
+   }
+  },
+  "house": {
+   "cur": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": 18.9,
+    "q1Pct": 7.8,
+    "q3Pct": 25.2,
+    "minPct": -5.7,
+    "maxPct": 80.4,
+    "within20Pct": 53.8
+   },
+   "v1": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": 4.1,
+    "q1Pct": -5.3,
+    "q3Pct": 8,
+    "minPct": -23,
+    "maxPct": 53.5,
+    "within20Pct": 84.6
+   },
+   "v2_r0.35": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -19.7,
+    "q1Pct": -41.6,
+    "q3Pct": -11.7,
+    "minPct": -64.1,
+    "maxPct": 11.1,
+    "within20Pct": 53.8
+   },
+   "v2_r0.475": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -16.1,
+    "q1Pct": -34.4,
+    "q3Pct": -11.2,
+    "minPct": -50.2,
+    "maxPct": 12.8,
+    "within20Pct": 53.8
+   },
+   "v2_r0.575": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -15.7,
+    "q1Pct": -26.9,
+    "q3Pct": -9.9,
+    "minPct": -39.1,
+    "maxPct": 20,
+    "within20Pct": 53.8
+   },
+   "v2_r0.9": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -3.8,
+    "q1Pct": -9.7,
+    "q3Pct": 1,
+    "minPct": -23,
+    "maxPct": 45.6,
+    "within20Pct": 84.6
+   },
+   "v3_p0.11": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -18.3,
+    "q1Pct": -48,
+    "q3Pct": -4.6,
+    "minPct": -85.7,
+    "maxPct": 24.9,
+    "within20Pct": 46.2
+   },
+   "v3_p0.2": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -4.7,
+    "q1Pct": -36.9,
+    "q3Pct": 6.1,
+    "minPct": -71.6,
+    "maxPct": 40,
+    "within20Pct": 38.5
+   },
+   "v3_p0.35": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -4.6,
+    "q1Pct": -23,
+    "q3Pct": 23.4,
+    "minPct": -48,
+    "maxPct": 65.2,
+    "within20Pct": 30.8
+   },
+   "v3_p0.61": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": 23.6,
+    "q1Pct": 7,
+    "q3Pct": 56,
+    "minPct": -23,
+    "maxPct": 122.3,
+    "within20Pct": 38.5
+   },
+   "v2c_r0.35": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -1,
+    "q1Pct": -8.1,
+    "q3Pct": 3.4,
+    "minPct": -23,
+    "maxPct": 48.3,
+    "within20Pct": 84.6
+   },
+   "v2c_r0.475": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -0.1,
+    "q1Pct": -7.4,
+    "q3Pct": 4.2,
+    "minPct": -23,
+    "maxPct": 49.3,
+    "within20Pct": 84.6
+   },
+   "v2c_r0.575": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": 0.7,
+    "q1Pct": -6.8,
+    "q3Pct": 4.9,
+    "minPct": -23,
+    "maxPct": 50.1,
+    "within20Pct": 84.6
+   },
+   "v2c_r0.9": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": 3.3,
+    "q1Pct": -5.4,
+    "q3Pct": 7,
+    "minPct": -23,
+    "maxPct": 52.7,
+    "within20Pct": 84.6
+   },
+   "v3c": {
+    "n": 13,
+    "nulls": 0,
+    "medianPct": -3.8,
+    "q1Pct": -9.7,
+    "q3Pct": 1,
+    "minPct": -23,
+    "maxPct": 45.6,
+    "within20Pct": 84.6
+   }
+  },
+  "land_ref": {
+   "cur": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 25.9,
+    "q1Pct": 13.5,
+    "q3Pct": 40.6,
+    "minPct": 9.3,
+    "maxPct": 142.9,
+    "within20Pct": 42.9
+   },
+   "v1": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 0.9,
+    "q1Pct": -3.2,
+    "q3Pct": 19.5,
+    "minPct": -3.4,
+    "maxPct": 97.6,
+    "within20Pct": 85.7
+   },
+   "v2_r0.35": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -4,
+    "q1Pct": -14.6,
+    "q3Pct": 4,
+    "minPct": -44.5,
+    "maxPct": 38.1,
+    "within20Pct": 71.4
+   },
+   "v2_r0.475": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -3.2,
+    "q1Pct": -12.4,
+    "q3Pct": 7,
+    "minPct": -35.4,
+    "maxPct": 49.5,
+    "within20Pct": 71.4
+   },
+   "v2_r0.575": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -3.2,
+    "q1Pct": -10.7,
+    "q3Pct": 9.3,
+    "minPct": -28.2,
+    "maxPct": 58.7,
+    "within20Pct": 71.4
+   },
+   "v2_r0.9": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -1,
+    "q1Pct": -4.7,
+    "q3Pct": 17.1,
+    "minPct": -5.2,
+    "maxPct": 88.4,
+    "within20Pct": 85.7
+   },
+   "v3_p0.11": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -3.2,
+    "q1Pct": -8,
+    "q3Pct": 16.4,
+    "minPct": -46.6,
+    "maxPct": 50.9,
+    "within20Pct": 71.4
+   },
+   "v3_p0.2": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 8.4,
+    "q1Pct": -3.2,
+    "q3Pct": 33.5,
+    "minPct": -27.7,
+    "maxPct": 87.6,
+    "within20Pct": 57.1
+   },
+   "v3_p0.35": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 28.1,
+    "q1Pct": 3.9,
+    "q3Pct": 62.1,
+    "minPct": -3.2,
+    "maxPct": 148.7,
+    "within20Pct": 42.9
+   },
+   "v3_p0.61": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 62.1,
+    "q1Pct": 49.3,
+    "q3Pct": 110.3,
+    "minPct": -3.2,
+    "maxPct": 254.7,
+    "within20Pct": 14.3
+   },
+   "v2c_r0.35": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -0.3,
+    "q1Pct": -3.2,
+    "q3Pct": 18,
+    "minPct": -4.6,
+    "maxPct": 91.6,
+    "within20Pct": 85.7
+   },
+   "v2c_r0.475": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -0.1,
+    "q1Pct": -3.2,
+    "q3Pct": 18.3,
+    "minPct": -4.3,
+    "maxPct": 92.8,
+    "within20Pct": 85.7
+   },
+   "v2c_r0.575": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 0.1,
+    "q1Pct": -3.2,
+    "q3Pct": 18.5,
+    "minPct": -4.2,
+    "maxPct": 93.7,
+    "within20Pct": 85.7
+   },
+   "v2c_r0.9": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": 0.7,
+    "q1Pct": -3.2,
+    "q3Pct": 19.3,
+    "minPct": -3.6,
+    "maxPct": 96.7,
+    "within20Pct": 85.7
+   },
+   "v3c": {
+    "n": 7,
+    "nulls": 1,
+    "medianPct": -1,
+    "q1Pct": -4.7,
+    "q3Pct": 17.1,
+    "minPct": -5.2,
+    "maxPct": 88.4,
+    "within20Pct": 85.7
+   }
+  },
+  "asIs_R0": {
+   "cur": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -1.9,
+    "q1Pct": -35.6,
+    "q3Pct": 14.3,
+    "minPct": -44.1,
+    "maxPct": 33.5,
+    "within20Pct": 54.5
+   },
+   "v1": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2_r0.35": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2_r0.475": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2_r0.575": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2_r0.9": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v3_p0.11": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v3_p0.2": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v3_p0.35": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v3_p0.61": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2c_r0.35": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2c_r0.475": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2c_r0.575": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v2c_r0.9": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   },
+   "v3c": {
+    "n": 11,
+    "nulls": 3,
+    "medianPct": -23,
+    "q1Pct": -56.6,
+    "q3Pct": -4.6,
+    "minPct": -65.9,
+    "maxPct": -0.1,
+    "within20Pct": 45.5
+   }
+  },
+  "reno_Rpos": {
+   "cur": {
+    "n": 45,
+    "nulls": 1,
+    "medianPct": 18.9,
+    "q1Pct": 3.6,
+    "q3Pct": 38.6,
+    "minPct": -78.8,
+    "maxPct": 359.8,
+    "within20Pct": 42.2
+   },
+   "v1": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": 1.5,
+    "q1Pct": -7.4,
+    "q3Pct": 19.5,
+    "minPct": -88.4,
+    "maxPct": 281.4,
+    "within20Pct": 72.1
+   },
+   "v2_r0.35": {
+    "n": 39,
+    "nulls": 7,
+    "medianPct": -25.5,
+    "q1Pct": -45.3,
+    "q3Pct": -11.7,
+    "minPct": -96.5,
+    "maxPct": 44.4,
+    "within20Pct": 41
+   },
+   "v2_r0.475": {
+    "n": 40,
+    "nulls": 6,
+    "medianPct": -20.8,
+    "q1Pct": -35.4,
+    "q3Pct": -8.9,
+    "minPct": -86.4,
+    "maxPct": 90.1,
+    "within20Pct": 42.5
+   },
+   "v2_r0.575": {
+    "n": 40,
+    "nulls": 6,
+    "medianPct": -18,
+    "q1Pct": -28.7,
+    "q3Pct": -6.4,
+    "minPct": -81.8,
+    "maxPct": 126.6,
+    "within20Pct": 50
+   },
+   "v2_r0.9": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": -3.8,
+    "q1Pct": -11.9,
+    "q3Pct": 11.6,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 76.7
+   },
+   "v3_p0.11": {
+    "n": 37,
+    "nulls": 9,
+    "medianPct": -19.4,
+    "q1Pct": -48,
+    "q3Pct": -4.1,
+    "minPct": -94.7,
+    "maxPct": 50.9,
+    "within20Pct": 45.9
+   },
+   "v3_p0.2": {
+    "n": 40,
+    "nulls": 6,
+    "medianPct": -10.3,
+    "q1Pct": -36.9,
+    "q3Pct": 7.8,
+    "minPct": -97.7,
+    "maxPct": 87.6,
+    "within20Pct": 40
+   },
+   "v3_p0.35": {
+    "n": 41,
+    "nulls": 5,
+    "medianPct": 12.4,
+    "q1Pct": -14.7,
+    "q3Pct": 24.4,
+    "minPct": -71.1,
+    "maxPct": 170.6,
+    "within20Pct": 39
+   },
+   "v3_p0.61": {
+    "n": 42,
+    "nulls": 4,
+    "medianPct": 49.8,
+    "q1Pct": 22.6,
+    "q3Pct": 67.2,
+    "minPct": -12.9,
+    "maxPct": 354,
+    "within20Pct": 23.8
+   },
+   "v2c_r0.35": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": -1.9,
+    "q1Pct": -9.5,
+    "q3Pct": 15.4,
+    "minPct": -93.9,
+    "maxPct": 258.1,
+    "within20Pct": 74.4
+   },
+   "v2c_r0.475": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": -1.3,
+    "q1Pct": -9.5,
+    "q3Pct": 16.4,
+    "minPct": -92.8,
+    "maxPct": 262.6,
+    "within20Pct": 76.7
+   },
+   "v2c_r0.575": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": -0.5,
+    "q1Pct": -9.4,
+    "q3Pct": 17.3,
+    "minPct": -92,
+    "maxPct": 266.2,
+    "within20Pct": 74.4
+   },
+   "v2c_r0.9": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": 0.7,
+    "q1Pct": -7.5,
+    "q3Pct": 19.3,
+    "minPct": -89.2,
+    "maxPct": 277.8,
+    "within20Pct": 74.4
+   },
+   "v3c": {
+    "n": 43,
+    "nulls": 3,
+    "medianPct": -3.8,
+    "q1Pct": -11.9,
+    "q3Pct": 11.6,
+    "minPct": -96.8,
+    "maxPct": 245.6,
+    "within20Pct": 76.7
+   }
+  }
+ },
+ "impliedStats": {
+  "all60": {
+   "rhoStar": {
+    "n": 46,
+    "median": 0.972,
+    "q1": 0.842,
+    "q3": 1.374,
+    "min": -0.473,
+    "max": 36.645,
+    "iqr": 0.532
+   },
+   "piStar": {
+    "n": 46,
+    "median": 0.325,
+    "q1": 0.164,
+    "q3": 0.529,
+    "min": -0.038,
+    "max": 1.852,
+    "iqr": 0.365
+   }
+  },
+  "batch14_44": {
+   "rhoStar": {
+    "n": 30,
+    "median": 1.04,
+    "q1": 0.842,
+    "q3": 1.41,
+    "min": -0.473,
+    "max": 36.645,
+    "iqr": 0.568
+   },
+   "piStar": {
+    "n": 30,
+    "median": 0.314,
+    "q1": 0.15,
+    "q3": 0.529,
+    "min": -0.038,
+    "max": 1.852,
+    "iqr": 0.379
+   }
+  },
+  "batch5_16": {
+   "rhoStar": {
+    "n": 16,
+    "median": 0.913,
+    "q1": 0.843,
+    "q3": 1.374,
+    "min": 0.228,
+    "max": 2.343,
+    "iqr": 0.531
+   },
+   "piStar": {
+    "n": 16,
+    "median": 0.343,
+    "q1": 0.18,
+    "q3": 0.618,
+    "min": 0.055,
+    "max": 0.676,
+    "iqr": 0.438
+   }
+  },
+  "mansion": {
+   "rhoStar": {
+    "n": 28,
+    "median": 1.047,
+    "q1": 0.843,
+    "q3": 1.452,
+    "min": 0.159,
+    "max": 36.645,
+    "iqr": 0.609
+   },
+   "piStar": {
+    "n": 28,
+    "median": 0.341,
+    "q1": 0.233,
+    "q3": 0.626,
+    "min": 0.051,
+    "max": 1.852,
+    "iqr": 0.393
+   }
+  },
+  "house": {
+   "rhoStar": {
+    "n": 11,
+    "median": 0.928,
+    "q1": 0.805,
+    "q3": 1.374,
+    "min": -0.473,
+    "max": 4.047,
+    "iqr": 0.569
+   },
+   "piStar": {
+    "n": 11,
+    "median": 0.232,
+    "q1": 0.125,
+    "q3": 0.529,
+    "min": -0.038,
+    "max": 0.656,
+    "iqr": 0.404
+   }
+  },
+  "land_ref": {
+   "rhoStar": {
+    "n": 7,
+    "median": 0.953,
+    "q1": 0.184,
+    "q3": 1.202,
+    "min": -0.066,
+    "max": 1.657,
+    "iqr": 1.018
+   },
+   "piStar": {
+    "n": 7,
+    "median": 0.136,
+    "q1": 0.023,
+    "q3": 0.332,
+    "min": -0.015,
+    "max": 1.412,
+    "iqr": 0.309
+   }
+  },
+  "asIs_R0": {
+   "rhoStar": {
+    "n": 0
+   },
+   "piStar": {
+    "n": 0
+   }
+  },
+  "reno_Rpos": {
+   "rhoStar": {
+    "n": 46,
+    "median": 0.972,
+    "q1": 0.842,
+    "q3": 1.374,
+    "min": -0.473,
+    "max": 36.645,
+    "iqr": 0.532
+   },
+   "piStar": {
+    "n": 46,
+    "median": 0.325,
+    "q1": 0.164,
+    "q3": 0.529,
+    "min": -0.038,
+    "max": 1.852,
+    "iqr": 0.365
+   }
+  }
+ },
+ "rhoBandShare": {
+  "n": 46,
+  "lt0_3": 5,
+  "b0_3_0_5": 1,
+  "b0_5_0_65": 1,
+  "b0_65_0_8": 3,
+  "b0_8_1_0": 15,
+  "gt1_0": 21
+ },
+ "profitByGroup": {
+  "all": {
+   "n": 60,
+   "medianMan": 295,
+   "q1Man": 179,
+   "q3Man": 430,
+   "minMan": 34,
+   "maxMan": 1053,
+   "lt200": 18
+  },
+  "reno_Rpos": {
+   "n": 46,
+   "medianMan": 371,
+   "q1Man": 252,
+   "q3Man": 454,
+   "minMan": 78,
+   "maxMan": 1053,
+   "lt200": 9
+  },
+  "asIs_R0": {
+   "n": 14,
+   "medianMan": 148,
+   "q1Man": 112,
+   "q3Man": 248,
+   "minMan": 34,
+   "maxMan": 343,
+   "lt200": 9
+  }
+ },
+ "bt": [
+  {
+   "id": 1,
+   "batch": 1,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 970,
+   "Rman": 99,
+   "PactMan": 400,
+   "impliedMan": 871,
+   "asIs": false,
+   "rhoStar": 0.184,
+   "piStar": 0.023,
+   "errPct": {
+    "cur": 40.6,
+    "v1": 19.5,
+    "v2_r0.35": 4,
+    "v2_r0.475": 7,
+    "v2_r0.575": 9.3,
+    "v2_r0.9": 17.1,
+    "v3_p0.11": 16.4,
+    "v3_p0.2": 33.5,
+    "v3_p0.35": 62.1,
+    "v3_p0.61": 110.3,
+    "v2c_r0.35": 18,
+    "v2c_r0.475": 18.3,
+    "v2c_r0.575": 18.5,
+    "v2c_r0.9": 19.3,
+    "v3c": 17.1
+   },
+   "pV2man": {
+    "r0.475": 428,
+    "r0.575": 437
+   }
+  },
+  {
+   "id": 2,
+   "batch": 1,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2830,
+   "Rman": 565,
+   "PactMan": 1550,
+   "impliedMan": 2265,
+   "asIs": false,
+   "rhoStar": 1.089,
+   "piStar": 0.302,
+   "errPct": {
+    "cur": 10.8,
+    "v1": -3.1,
+    "v2_r0.35": -25.5,
+    "v2_r0.475": -21.2,
+    "v2_r0.575": -17.7,
+    "v2_r0.9": -6.5,
+    "v3_p0.11": -23.9,
+    "v3_p0.2": -12.7,
+    "v3_p0.35": 6,
+    "v3_p0.61": 38.4,
+    "v2c_r0.35": -5.3,
+    "v2c_r0.475": -4.9,
+    "v2c_r0.575": -4.5,
+    "v2c_r0.9": -3.4,
+    "v3c": -6.5
+   },
+   "pV2man": {
+    "r0.475": 1221,
+    "r0.575": 1275
+   }
+  },
+  {
+   "id": 3,
+   "batch": 1,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1400,
+   "Rman": 700,
+   "PactMan": 230,
+   "impliedMan": 700,
+   "asIs": false,
+   "rhoStar": 0.995,
+   "piStar": 1.105,
+   "errPct": {
+    "cur": 30.3,
+    "v1": 1.5,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": -27.3,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": -17.3,
+    "v2c_r0.475": -13.6,
+    "v2c_r0.575": -10.8,
+    "v2c_r0.9": -1.4,
+    "v3c": -27.3
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 4,
+   "batch": 1,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 500,
+   "Rman": 0,
+   "PactMan": 150,
+   "impliedMan": 500,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": 32.1,
+    "v1": -0.1,
+    "v2_r0.35": -0.1,
+    "v2_r0.475": -0.1,
+    "v2_r0.575": -0.1,
+    "v2_r0.9": -0.1,
+    "v3_p0.11": -0.1,
+    "v3_p0.2": -0.1,
+    "v3_p0.35": -0.1,
+    "v3_p0.61": -0.1,
+    "v2c_r0.35": -0.1,
+    "v2c_r0.475": -0.1,
+    "v2c_r0.575": -0.1,
+    "v2c_r0.9": -0.1,
+    "v3c": -0.1
+   },
+   "pV2man": {
+    "r0.475": 150,
+    "r0.575": 150
+   }
+  },
+  {
+   "id": 5,
+   "batch": 1,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 2880,
+   "Rman": 997,
+   "PactMan": 1200,
+   "impliedMan": 1883,
+   "asIs": false,
+   "rhoStar": 0.948,
+   "piStar": 0.558,
+   "errPct": {
+    "cur": 18.9,
+    "v1": 4.1,
+    "v2_r0.35": -47.1,
+    "v2_r0.475": -37.2,
+    "v2_r0.575": -29.4,
+    "v2_r0.9": -3.8,
+    "v3_p0.11": -59.9,
+    "v3_p0.2": -47.9,
+    "v3_p0.35": -27.8,
+    "v3_p0.61": 7,
+    "v2c_r0.35": -1,
+    "v2c_r0.475": -0.1,
+    "v2c_r0.575": 0.7,
+    "v2c_r0.9": 3.3,
+    "v3c": -3.8
+   },
+   "pV2man": {
+    "r0.475": 753,
+    "r0.575": 848
+   }
+  },
+  {
+   "id": 6,
+   "batch": 2,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 1380,
+   "Rman": 232,
+   "PactMan": 240,
+   "impliedMan": 1148,
+   "asIs": false,
+   "rhoStar": -0.066,
+   "piStar": -0.015,
+   "errPct": {
+    "cur": 142.9,
+    "v1": 97.6,
+    "v2_r0.35": 38.1,
+    "v2_r0.475": 49.5,
+    "v2_r0.575": 58.7,
+    "v2_r0.9": 88.4,
+    "v3_p0.11": 50.9,
+    "v3_p0.2": 87.6,
+    "v3_p0.35": 148.7,
+    "v3_p0.61": 254.7,
+    "v2c_r0.35": 91.6,
+    "v2c_r0.475": 92.8,
+    "v2c_r0.575": 93.7,
+    "v2c_r0.9": 96.7,
+    "v3c": 88.4
+   },
+   "pV2man": {
+    "r0.475": 359,
+    "r0.575": 381
+   }
+  },
+  {
+   "id": 7,
+   "batch": 2,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2280,
+   "Rman": 690,
+   "PactMan": 750,
+   "impliedMan": 1590,
+   "asIs": false,
+   "rhoStar": 0.673,
+   "piStar": 0.325,
+   "errPct": {
+    "cur": 48.5,
+    "v1": 28.5,
+    "v2_r0.35": -28.2,
+    "v2_r0.475": -17.3,
+    "v2_r0.575": -8.6,
+    "v2_r0.9": 19.8,
+    "v3_p0.11": -38.8,
+    "v3_p0.2": -22.5,
+    "v3_p0.35": 4.6,
+    "v3_p0.61": 51.6,
+    "v2c_r0.35": 22.8,
+    "v2c_r0.475": 23.9,
+    "v2c_r0.575": 24.8,
+    "v2c_r0.9": 27.6,
+    "v3c": 19.8
+   },
+   "pV2man": {
+    "r0.475": 620,
+    "r0.575": 686
+   }
+  },
+  {
+   "id": 8,
+   "batch": 2,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 209,
+   "Rman": 0,
+   "PactMan": 15,
+   "impliedMan": 209,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": null,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 9,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 3450,
+   "Rman": 270,
+   "PactMan": 2550,
+   "impliedMan": 3180,
+   "asIs": false,
+   "rhoStar": 1.734,
+   "piStar": 0.164,
+   "errPct": {
+    "cur": 4.5,
+    "v1": -7.4,
+    "v2_r0.35": -13.9,
+    "v2_r0.475": -12.7,
+    "v2_r0.575": -11.7,
+    "v2_r0.9": -8.4,
+    "v3_p0.11": -5.7,
+    "v3_p0.2": 3.9,
+    "v3_p0.35": 19.9,
+    "v3_p0.61": 47.7,
+    "v2c_r0.35": -8.1,
+    "v2c_r0.475": -7.9,
+    "v2c_r0.575": -7.8,
+    "v2c_r0.9": -7.5,
+    "v3c": -8.4
+   },
+   "pV2man": {
+    "r0.475": 2226,
+    "r0.575": 2252
+   }
+  },
+  {
+   "id": 10,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 880,
+   "Rman": 60,
+   "PactMan": 470,
+   "impliedMan": 820,
+   "asIs": false,
+   "rhoStar": 2.441,
+   "piStar": 0.198,
+   "errPct": {
+    "cur": -0.9,
+    "v1": -17.8,
+    "v2_r0.35": -25.8,
+    "v2_r0.475": -24.3,
+    "v2_r0.575": -23,
+    "v2_r0.9": -19,
+    "v3_p0.11": -13.4,
+    "v3_p0.2": 0.2,
+    "v3_p0.35": 23,
+    "v3_p0.61": 62.1,
+    "v2c_r0.35": -18.6,
+    "v2c_r0.475": -18.4,
+    "v2c_r0.575": -18.3,
+    "v2c_r0.9": -17.9,
+    "v3c": -19
+   },
+   "pV2man": {
+    "r0.475": 356,
+    "r0.575": 362
+   }
+  },
+  {
+   "id": 11,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 850,
+   "Rman": 0,
+   "PactMan": 600,
+   "impliedMan": 850,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -17.3,
+    "v1": -31,
+    "v2_r0.35": -31,
+    "v2_r0.475": -31,
+    "v2_r0.575": -31,
+    "v2_r0.9": -31,
+    "v3_p0.11": -31,
+    "v3_p0.2": -31,
+    "v3_p0.35": -31,
+    "v3_p0.61": -31,
+    "v2c_r0.35": -31,
+    "v2c_r0.475": -31,
+    "v2c_r0.575": -31,
+    "v2c_r0.9": -31,
+    "v3c": -31
+   },
+   "pV2man": {
+    "r0.475": 414,
+    "r0.575": 414
+   }
+  },
+  {
+   "id": 12,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2680,
+   "Rman": 270,
+   "PactMan": 1950,
+   "impliedMan": 2410,
+   "asIs": false,
+   "rhoStar": 2.036,
+   "piStar": 0.254,
+   "errPct": {
+    "cur": -1.9,
+    "v1": -13.6,
+    "v2_r0.35": -22.1,
+    "v2_r0.475": -20.5,
+    "v2_r0.575": -19.2,
+    "v2_r0.9": -14.9,
+    "v3_p0.11": -15.1,
+    "v3_p0.2": -5.6,
+    "v3_p0.35": 10.2,
+    "v3_p0.61": 37.5,
+    "v2c_r0.35": -14.4,
+    "v2c_r0.475": -14.3,
+    "v2c_r0.575": -14.1,
+    "v2c_r0.9": -13.7,
+    "v3c": -14.9
+   },
+   "pV2man": {
+    "r0.475": 1551,
+    "r0.575": 1576
+   }
+  },
+  {
+   "id": 13,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2430,
+   "Rman": 520,
+   "PactMan": 1280,
+   "impliedMan": 1910,
+   "asIs": false,
+   "rhoStar": 1.093,
+   "piStar": 0.331,
+   "errPct": {
+    "cur": 10.6,
+    "v1": -3.6,
+    "v2_r0.35": -28.6,
+    "v2_r0.475": -23.8,
+    "v2_r0.575": -19.9,
+    "v2_r0.9": -7.4,
+    "v3_p0.11": -28.1,
+    "v3_p0.2": -16.6,
+    "v3_p0.35": 2.5,
+    "v3_p0.61": 35.5,
+    "v2c_r0.35": -6.1,
+    "v2c_r0.475": -5.6,
+    "v2c_r0.575": -5.2,
+    "v2c_r0.9": -4,
+    "v3c": -7.4
+   },
+   "pV2man": {
+    "r0.475": 976,
+    "r0.575": 1025
+   }
+  },
+  {
+   "id": 14,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1830,
+   "Rman": 0,
+   "PactMan": 1300,
+   "impliedMan": 1830,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": 7.8,
+    "v1": -5.5,
+    "v2_r0.35": -5.5,
+    "v2_r0.475": -5.5,
+    "v2_r0.575": -5.5,
+    "v2_r0.9": -5.5,
+    "v3_p0.11": -5.5,
+    "v3_p0.2": -5.5,
+    "v3_p0.35": -5.5,
+    "v3_p0.61": -5.5,
+    "v2c_r0.35": -5.5,
+    "v2c_r0.475": -5.5,
+    "v2c_r0.575": -5.5,
+    "v2c_r0.9": -5.5,
+    "v3c": -5.5
+   },
+   "pV2man": {
+    "r0.475": 1228,
+    "r0.575": 1228
+   }
+  },
+  {
+   "id": 15,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1650,
+   "Rman": 370,
+   "PactMan": 630,
+   "impliedMan": 1280,
+   "asIs": false,
+   "rhoStar": 0.691,
+   "piStar": 0.222,
+   "errPct": {
+    "cur": 36.4,
+    "v1": 17.2,
+    "v2_r0.35": -19,
+    "v2_r0.475": -12,
+    "v2_r0.575": -6.4,
+    "v2_r0.9": 11.6,
+    "v3_p0.11": -19.4,
+    "v3_p0.2": -3.8,
+    "v3_p0.35": 22.2,
+    "v3_p0.61": 67.2,
+    "v2c_r0.35": 13.6,
+    "v2c_r0.475": 14.3,
+    "v2c_r0.575": 14.8,
+    "v2c_r0.9": 16.6,
+    "v3c": 11.6
+   },
+   "pV2man": {
+    "r0.475": 554,
+    "r0.575": 589
+   }
+  },
+  {
+   "id": 16,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1550,
+   "Rman": 560,
+   "PactMan": 430,
+   "impliedMan": 990,
+   "asIs": false,
+   "rhoStar": 0.842,
+   "piStar": 0.529,
+   "errPct": {
+    "cur": 41.3,
+    "v1": 19.5,
+    "v2_r0.35": -60.6,
+    "v2_r0.475": -45.2,
+    "v2_r0.575": -32.9,
+    "v2_r0.9": 7.2,
+    "v3_p0.11": -82.7,
+    "v3_p0.2": -64.6,
+    "v3_p0.35": -35.1,
+    "v3_p0.61": 15.9,
+    "v2c_r0.35": 11.5,
+    "v2c_r0.475": 13,
+    "v2c_r0.575": 14.3,
+    "v2c_r0.9": 18.3,
+    "v3c": 7.2
+   },
+   "pV2man": {
+    "r0.475": 236,
+    "r0.575": 289
+   }
+  },
+  {
+   "id": 17,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1780,
+   "Rman": 640,
+   "PactMan": 530,
+   "impliedMan": 1140,
+   "asIs": false,
+   "rhoStar": 1.004,
+   "piStar": 0.626,
+   "errPct": {
+    "cur": 19.9,
+    "v1": -0.5,
+    "v2_r0.35": -74.8,
+    "v2_r0.475": -60.5,
+    "v2_r0.575": -49.1,
+    "v2_r0.9": -11.9,
+    "v3_p0.11": -94.7,
+    "v3_p0.2": -78.2,
+    "v3_p0.35": -50.7,
+    "v3_p0.61": -3,
+    "v2c_r0.35": -7.9,
+    "v2c_r0.475": -6.5,
+    "v2c_r0.575": -5.3,
+    "v2c_r0.9": -1.6,
+    "v3c": -11.9
+   },
+   "pV2man": {
+    "r0.475": 209,
+    "r0.575": 270
+   }
+  },
+  {
+   "id": 18,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 120,
+   "Rman": 0,
+   "PactMan": 20,
+   "impliedMan": 120,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": null,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 19,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 430,
+   "Rman": 0,
+   "PactMan": 130,
+   "impliedMan": 430,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": 3.3,
+    "v1": -28.6,
+    "v2_r0.35": -28.6,
+    "v2_r0.475": -28.6,
+    "v2_r0.575": -28.6,
+    "v2_r0.9": -28.6,
+    "v3_p0.11": -28.6,
+    "v3_p0.2": -28.6,
+    "v3_p0.35": -28.6,
+    "v3_p0.61": -28.6,
+    "v2c_r0.35": -28.6,
+    "v2c_r0.475": -28.6,
+    "v2c_r0.575": -28.6,
+    "v2c_r0.9": -28.6,
+    "v3c": -28.6
+   },
+   "pV2man": {
+    "r0.475": 93,
+    "r0.575": 93
+   }
+  },
+  {
+   "id": 20,
+   "batch": 3,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 980,
+   "Rman": 0,
+   "PactMan": 500,
+   "impliedMan": 980,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": 14.3,
+    "v1": -4.6,
+    "v2_r0.35": -4.6,
+    "v2_r0.475": -4.6,
+    "v2_r0.575": -4.6,
+    "v2_r0.9": -4.6,
+    "v3_p0.11": -4.6,
+    "v3_p0.2": -4.6,
+    "v3_p0.35": -4.6,
+    "v3_p0.61": -4.6,
+    "v2c_r0.35": -4.6,
+    "v2c_r0.475": -4.6,
+    "v2c_r0.575": -4.6,
+    "v2c_r0.9": -4.6,
+    "v3c": -4.6
+   },
+   "pV2man": {
+    "r0.475": 477,
+    "r0.575": 477
+   }
+  },
+  {
+   "id": 21,
+   "batch": 3,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 380,
+   "Rman": 0,
+   "PactMan": 100,
+   "impliedMan": 380,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": 33.5,
+    "v1": -3.2,
+    "v2_r0.35": -3.2,
+    "v2_r0.475": -3.2,
+    "v2_r0.575": -3.2,
+    "v2_r0.9": -3.2,
+    "v3_p0.11": -3.2,
+    "v3_p0.2": -3.2,
+    "v3_p0.35": -3.2,
+    "v3_p0.61": -3.2,
+    "v2c_r0.35": -3.2,
+    "v2c_r0.475": -3.2,
+    "v2c_r0.575": -3.2,
+    "v2c_r0.9": -3.2,
+    "v3c": -3.2
+   },
+   "pV2man": {
+    "r0.475": 97,
+    "r0.575": 97
+   }
+  },
+  {
+   "id": 22,
+   "batch": 3,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 400,
+   "Rman": 0,
+   "PactMan": 250,
+   "impliedMan": 400,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -41.1,
+    "v1": -56.6,
+    "v2_r0.35": -56.6,
+    "v2_r0.475": -56.6,
+    "v2_r0.575": -56.6,
+    "v2_r0.9": -56.6,
+    "v3_p0.11": -56.6,
+    "v3_p0.2": -56.6,
+    "v3_p0.35": -56.6,
+    "v3_p0.61": -56.6,
+    "v2c_r0.35": -56.6,
+    "v2c_r0.475": -56.6,
+    "v2c_r0.575": -56.6,
+    "v2c_r0.9": -56.6,
+    "v3c": -56.6
+   },
+   "pV2man": {
+    "r0.475": 108,
+    "r0.575": 108
+   }
+  },
+  {
+   "id": 23,
+   "batch": 4,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 2880,
+   "Rman": 847,
+   "PactMan": 1400,
+   "impliedMan": 2033,
+   "asIs": false,
+   "rhoStar": 1.076,
+   "piStar": 0.498,
+   "errPct": {
+    "cur": 9.4,
+    "v1": -4.3,
+    "v2_r0.35": -41.6,
+    "v2_r0.475": -34.4,
+    "v2_r0.575": -28.7,
+    "v2_r0.9": -10.1,
+    "v3_p0.11": -48,
+    "v3_p0.2": -36.9,
+    "v3_p0.35": -18.3,
+    "v3_p0.61": 13.9,
+    "v2c_r0.35": -8.1,
+    "v2c_r0.475": -7.4,
+    "v2c_r0.575": -6.8,
+    "v2c_r0.9": -4.9,
+    "v3c": -10.1
+   },
+   "pV2man": {
+    "r0.475": 918,
+    "r0.575": 998
+   }
+  },
+  {
+   "id": 24,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 430,
+   "Rman": 0,
+   "PactMan": 190,
+   "impliedMan": 430,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -44.1,
+    "v1": -65.9,
+    "v2_r0.35": -65.9,
+    "v2_r0.475": -65.9,
+    "v2_r0.575": -65.9,
+    "v2_r0.9": -65.9,
+    "v3_p0.11": -65.9,
+    "v3_p0.2": -65.9,
+    "v3_p0.35": -65.9,
+    "v3_p0.61": -65.9,
+    "v2c_r0.35": -65.9,
+    "v2c_r0.475": -65.9,
+    "v2c_r0.575": -65.9,
+    "v2c_r0.9": -65.9,
+    "v3c": -65.9
+   },
+   "pV2man": {
+    "r0.475": 65,
+    "r0.575": 65
+   }
+  },
+  {
+   "id": 25,
+   "batch": 4,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 3180,
+   "Rman": 100,
+   "PactMan": 2500,
+   "impliedMan": 3080,
+   "asIs": false,
+   "rhoStar": 3.474,
+   "piStar": 0.125,
+   "errPct": {
+    "cur": 2.3,
+    "v1": -9.3,
+    "v2_r0.35": -11.7,
+    "v2_r0.475": -11.2,
+    "v2_r0.575": -10.9,
+    "v2_r0.9": -9.7,
+    "v3_p0.11": -1.6,
+    "v3_p0.2": 7.8,
+    "v3_p0.35": 23.4,
+    "v3_p0.61": 50.4,
+    "v2c_r0.35": -9.5,
+    "v2c_r0.475": -9.5,
+    "v2c_r0.575": -9.4,
+    "v2c_r0.9": -9.3,
+    "v3c": -9.7
+   },
+   "pV2man": {
+    "r0.475": 2219,
+    "r0.575": 2228
+   }
+  },
+  {
+   "id": 26,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 3280,
+   "Rman": 733,
+   "PactMan": 1100,
+   "impliedMan": 2547,
+   "asIs": false,
+   "rhoStar": 0.159,
+   "piStar": 0.051,
+   "errPct": {
+    "cur": 75,
+    "v1": 53,
+    "v2_r0.35": 12,
+    "v2_r0.475": 19.9,
+    "v2_r0.575": 26.2,
+    "v2_r0.9": 46.7,
+    "v3_p0.11": 11.7,
+    "v3_p0.2": 29.4,
+    "v3_p0.35": 59,
+    "v3_p0.61": 110.3,
+    "v2c_r0.35": 48.9,
+    "v2c_r0.475": 49.7,
+    "v2c_r0.575": 50.3,
+    "v2c_r0.9": 52.4,
+    "v3c": 46.7
+   },
+   "pV2man": {
+    "r0.475": 1319,
+    "r0.575": 1388
+   }
+  },
+  {
+   "id": 27,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1950,
+   "Rman": 565,
+   "PactMan": 500,
+   "impliedMan": 1385,
+   "asIs": false,
+   "rhoStar": 0.515,
+   "piStar": 0.233,
+   "errPct": {
+    "cur": 78.1,
+    "v1": 51.9,
+    "v2_r0.35": -17.7,
+    "v2_r0.475": -4.3,
+    "v2_r0.575": 6.4,
+    "v2_r0.9": 41.2,
+    "v3_p0.11": -29.2,
+    "v3_p0.2": -7.9,
+    "v3_p0.35": 27.5,
+    "v3_p0.61": 88.9,
+    "v2c_r0.35": 44.9,
+    "v2c_r0.475": 46.3,
+    "v2c_r0.575": 47.3,
+    "v2c_r0.9": 50.8,
+    "v3c": 41.2
+   },
+   "pV2man": {
+    "r0.475": 479,
+    "r0.575": 532
+   }
+  },
+  {
+   "id": 28,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2380,
+   "Rman": 699,
+   "PactMan": 1000,
+   "impliedMan": 1681,
+   "asIs": false,
+   "rhoStar": 0.979,
+   "piStar": 0.453,
+   "errPct": {
+    "cur": 17.3,
+    "v1": 1.4,
+    "v2_r0.35": -41.6,
+    "v2_r0.475": -33.4,
+    "v2_r0.575": -26.8,
+    "v2_r0.9": -5.2,
+    "v3_p0.11": -49.1,
+    "v3_p0.2": -36.2,
+    "v3_p0.35": -14.7,
+    "v3_p0.61": 22.6,
+    "v2c_r0.35": -2.9,
+    "v2c_r0.475": -2.1,
+    "v2c_r0.575": -1.4,
+    "v2c_r0.9": 0.7,
+    "v3c": -5.2
+   },
+   "pV2man": {
+    "r0.475": 666,
+    "r0.575": 732
+   }
+  },
+  {
+   "id": 29,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1350,
+   "Rman": 6,
+   "PactMan": 1040,
+   "impliedMan": 1344,
+   "asIs": false,
+   "rhoStar": 36.645,
+   "piStar": 0.17,
+   "errPct": {
+    "cur": -5.9,
+    "v1": -18.2,
+    "v2_r0.35": -18.5,
+    "v2_r0.475": -18.4,
+    "v2_r0.575": -18.4,
+    "v2_r0.9": -18.2,
+    "v3_p0.11": -6.6,
+    "v3_p0.2": 3.3,
+    "v3_p0.35": 19.9,
+    "v3_p0.61": 48.5,
+    "v2c_r0.35": -18.2,
+    "v2c_r0.475": -18.2,
+    "v2c_r0.575": -18.2,
+    "v2c_r0.9": -18.2,
+    "v3c": -18.2
+   },
+   "pV2man": {
+    "r0.475": 848,
+    "r0.575": 849
+   }
+  },
+  {
+   "id": 30,
+   "batch": 4,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 1480,
+   "Rman": 100,
+   "PactMan": 700,
+   "impliedMan": 1380,
+   "asIs": false,
+   "rhoStar": -0.473,
+   "piStar": -0.038,
+   "errPct": {
+    "cur": 38.6,
+    "v1": 19.9,
+    "v2_r0.35": 11.1,
+    "v2_r0.475": 12.8,
+    "v2_r0.575": 14.2,
+    "v2_r0.9": 18.6,
+    "v3_p0.11": 24.9,
+    "v3_p0.2": 40,
+    "v3_p0.35": 65.2,
+    "v3_p0.61": 108.9,
+    "v2c_r0.35": 19,
+    "v2c_r0.475": 19.2,
+    "v2c_r0.575": 19.4,
+    "v2c_r0.9": 19.8,
+    "v3c": 18.6
+   },
+   "pV2man": {
+    "r0.475": 790,
+    "r0.575": 799
+   }
+  },
+  {
+   "id": 31,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 3180,
+   "Rman": 237,
+   "PactMan": 2150,
+   "impliedMan": 2944,
+   "asIs": false,
+   "rhoStar": 1.117,
+   "piStar": 0.1,
+   "errPct": {
+    "cur": 11.7,
+    "v1": -1.2,
+    "v2_r0.35": -8,
+    "v2_r0.475": -6.7,
+    "v2_r0.575": -5.6,
+    "v2_r0.9": -2.3,
+    "v3_p0.11": 1.2,
+    "v3_p0.2": 11.7,
+    "v3_p0.35": 29.2,
+    "v3_p0.61": 59.5,
+    "v2c_r0.35": -1.9,
+    "v2c_r0.475": -1.8,
+    "v2c_r0.575": -1.7,
+    "v2c_r0.9": -1.3,
+    "v3c": -2.3
+   },
+   "pV2man": {
+    "r0.475": 2006,
+    "r0.575": 2029
+   }
+  },
+  {
+   "id": 32,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1280,
+   "Rman": 700,
+   "PactMan": 250,
+   "impliedMan": 580,
+   "asIs": false,
+   "rhoStar": 1.211,
+   "piStar": 1.624,
+   "errPct": {
+    "cur": -34.1,
+    "v1": -56,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": -82.5,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": -73.3,
+    "v2c_r0.475": -69.9,
+    "v2c_r0.575": -67.3,
+    "v2c_r0.9": -58.7,
+    "v3c": -82.5
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 33,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 880,
+   "Rman": 161,
+   "PactMan": 360,
+   "impliedMan": 719,
+   "asIs": false,
+   "rhoStar": 1.41,
+   "piStar": 0.351,
+   "errPct": {
+    "cur": 1.6,
+    "v1": -17.7,
+    "v2_r0.35": -45.8,
+    "v2_r0.475": -40.4,
+    "v2_r0.575": -36.1,
+    "v2_r0.9": -22,
+    "v3_p0.11": -41.8,
+    "v3_p0.2": -26.2,
+    "v3_p0.35": -0.1,
+    "v3_p0.61": 45.3,
+    "v2c_r0.35": -20.5,
+    "v2c_r0.475": -20,
+    "v2c_r0.575": -19.5,
+    "v2c_r0.9": -18.1,
+    "v3c": -22
+   },
+   "pV2man": {
+    "r0.475": 215,
+    "r0.575": 230
+   }
+  },
+  {
+   "id": 34,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 1980,
+   "Rman": 0,
+   "PactMan": 1500,
+   "impliedMan": 1980,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -1.9,
+    "v1": -14.4,
+    "v2_r0.35": -14.4,
+    "v2_r0.475": -14.4,
+    "v2_r0.575": -14.4,
+    "v2_r0.9": -14.4,
+    "v3_p0.11": -14.4,
+    "v3_p0.2": -14.4,
+    "v3_p0.35": -14.4,
+    "v3_p0.61": -14.4,
+    "v2c_r0.35": -14.4,
+    "v2c_r0.475": -14.4,
+    "v2c_r0.575": -14.4,
+    "v2c_r0.9": -14.4,
+    "v3c": -14.4
+   },
+   "pV2man": {
+    "r0.475": 1284,
+    "r0.575": 1284
+   }
+  },
+  {
+   "id": 35,
+   "batch": 4,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 500,
+   "Rman": 217,
+   "PactMan": 50,
+   "impliedMan": 283,
+   "asIs": false,
+   "rhoStar": 1.657,
+   "piStar": 1.412,
+   "errPct": {
+    "cur": null,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 36,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2980,
+   "Rman": 1018,
+   "PactMan": 1400,
+   "impliedMan": 1962,
+   "asIs": false,
+   "rhoStar": 1.141,
+   "piStar": 0.658,
+   "errPct": {
+    "cur": 3.6,
+    "v1": -9.7,
+    "v2_r0.35": -54.4,
+    "v2_r0.475": -45.8,
+    "v2_r0.575": -39,
+    "v2_r0.9": -16.6,
+    "v3_p0.11": -65.4,
+    "v3_p0.2": -54.7,
+    "v3_p0.35": -36.7,
+    "v3_p0.61": -5.7,
+    "v2c_r0.35": -14.2,
+    "v2c_r0.475": -13.3,
+    "v2c_r0.575": -12.6,
+    "v2c_r0.9": -10.4,
+    "v3c": -16.6
+   },
+   "pV2man": {
+    "r0.475": 758,
+    "r0.575": 855
+   }
+  },
+  {
+   "id": 37,
+   "batch": 4,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 800,
+   "Rman": 189,
+   "PactMan": 250,
+   "impliedMan": 611,
+   "asIs": false,
+   "rhoStar": 0.965,
+   "piStar": 0.332,
+   "errPct": {
+    "cur": 25.9,
+    "v1": 2.5,
+    "v2_r0.35": -44.5,
+    "v2_r0.475": -35.4,
+    "v2_r0.575": -28.2,
+    "v2_r0.9": -4.7,
+    "v3_p0.11": -46.6,
+    "v3_p0.2": -27.7,
+    "v3_p0.35": 3.9,
+    "v3_p0.61": 58.6,
+    "v2c_r0.35": -2.2,
+    "v2c_r0.475": -1.3,
+    "v2c_r0.575": -0.5,
+    "v2c_r0.9": 1.8,
+    "v3c": -4.7
+   },
+   "pV2man": {
+    "r0.475": 161,
+    "r0.575": 179
+   }
+  },
+  {
+   "id": 38,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 480,
+   "Rman": 0,
+   "PactMan": 200,
+   "impliedMan": 480,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -35.6,
+    "v1": -58.8,
+    "v2_r0.35": -58.8,
+    "v2_r0.475": -58.8,
+    "v2_r0.575": -58.8,
+    "v2_r0.9": -58.8,
+    "v3_p0.11": -58.8,
+    "v3_p0.2": -58.8,
+    "v3_p0.35": -58.8,
+    "v3_p0.61": -58.8,
+    "v2c_r0.35": -58.8,
+    "v2c_r0.475": -58.8,
+    "v2c_r0.575": -58.8,
+    "v2c_r0.9": -58.8,
+    "v3c": -58.8
+   },
+   "pV2man": {
+    "r0.475": 82,
+    "r0.575": 82
+   }
+  },
+  {
+   "id": 39,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 300,
+   "Rman": 0,
+   "PactMan": 50,
+   "impliedMan": 300,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": null,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 40,
+   "batch": 4,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 1550,
+   "Rman": 50,
+   "PactMan": 1050,
+   "impliedMan": 1500,
+   "asIs": false,
+   "rhoStar": 4.047,
+   "piStar": 0.15,
+   "errPct": {
+    "cur": -0.2,
+    "v1": -13.7,
+    "v2_r0.35": -16.7,
+    "v2_r0.475": -16.1,
+    "v2_r0.575": -15.7,
+    "v2_r0.9": -14.2,
+    "v3_p0.11": -4.9,
+    "v3_p0.2": 6.1,
+    "v3_p0.35": 24.4,
+    "v3_p0.61": 56,
+    "v2c_r0.35": -14,
+    "v2c_r0.475": -14,
+    "v2c_r0.575": -13.9,
+    "v2c_r0.9": -13.8,
+    "v3c": -14.2
+   },
+   "pV2man": {
+    "r0.475": 881,
+    "r0.575": 886
+   }
+  },
+  {
+   "id": 41,
+   "batch": 4,
+   "type": "戸建",
+   "Osource": "実績内訳",
+   "Sman": 680,
+   "Rman": 0,
+   "PactMan": 380,
+   "impliedMan": 680,
+   "asIs": true,
+   "rhoStar": null,
+   "piStar": null,
+   "errPct": {
+    "cur": -5.7,
+    "v1": -23,
+    "v2_r0.35": -23,
+    "v2_r0.475": -23,
+    "v2_r0.575": -23,
+    "v2_r0.9": -23,
+    "v3_p0.11": -23,
+    "v3_p0.2": -23,
+    "v3_p0.35": -23,
+    "v3_p0.61": -23,
+    "v2c_r0.35": -23,
+    "v2c_r0.475": -23,
+    "v2c_r0.575": -23,
+    "v2c_r0.9": -23,
+    "v3c": -23
+   },
+   "pV2man": {
+    "r0.475": 293,
+    "r0.575": 293
+   }
+  },
+  {
+   "id": 42,
+   "batch": 4,
+   "type": "土地",
+   "Osource": "実績内訳",
+   "Sman": 2080,
+   "Rman": 236,
+   "PactMan": 1200,
+   "impliedMan": 1844,
+   "asIs": false,
+   "rhoStar": 0.953,
+   "piStar": 0.136,
+   "errPct": {
+    "cur": 15.4,
+    "v1": 0.9,
+    "v2_r0.35": -11.2,
+    "v2_r0.475": -8.9,
+    "v2_r0.575": -7,
+    "v2_r0.9": -1,
+    "v3_p0.11": -3.3,
+    "v3_p0.2": 8.4,
+    "v3_p0.35": 28.1,
+    "v3_p0.61": 62.1,
+    "v2c_r0.35": -0.3,
+    "v2c_r0.475": -0.1,
+    "v2c_r0.575": 0.1,
+    "v2c_r0.9": 0.7,
+    "v3c": -1
+   },
+   "pV2man": {
+    "r0.475": 1093,
+    "r0.575": 1116
+   }
+  },
+  {
+   "id": 43,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 850,
+   "Rman": 487,
+   "PactMan": 100,
+   "impliedMan": 363,
+   "asIs": false,
+   "rhoStar": 1.242,
+   "piStar": 1.852,
+   "errPct": {
+    "cur": -78.8,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": null,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 44,
+   "batch": 4,
+   "type": "MS",
+   "Osource": "実績内訳",
+   "Sman": 2180,
+   "Rman": 670,
+   "PactMan": 830,
+   "impliedMan": 1510,
+   "asIs": false,
+   "rhoStar": 0.867,
+   "piStar": 0.427,
+   "errPct": {
+    "cur": 27.4,
+    "v1": 10.2,
+    "v2_r0.35": -39.5,
+    "v2_r0.475": -29.9,
+    "v2_r0.575": -22.3,
+    "v2_r0.9": 2.5,
+    "v3_p0.11": -49.2,
+    "v3_p0.2": -35.2,
+    "v3_p0.35": -12,
+    "v3_p0.61": 28.3,
+    "v2c_r0.35": 5.2,
+    "v2c_r0.475": 6.2,
+    "v2c_r0.575": 6.9,
+    "v2c_r0.9": 9.4,
+    "v3c": 2.5
+   },
+   "pV2man": {
+    "r0.475": 581,
+    "r0.575": 645
+   }
+  },
+  {
+   "id": 45,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 650,
+   "Rman": 134,
+   "PactMan": 280,
+   "impliedMan": 516,
+   "asIs": false,
+   "rhoStar": 2.343,
+   "piStar": 0.676,
+   "errPct": {
+    "cur": -44.3,
+    "v1": -62.1,
+    "v2_r0.35": -92.2,
+    "v2_r0.475": -86.4,
+    "v2_r0.575": -81.8,
+    "v2_r0.9": -66.7,
+    "v3_p0.11": -90.7,
+    "v3_p0.2": -76.3,
+    "v3_p0.35": -52.3,
+    "v3_p0.61": -10.6,
+    "v2c_r0.35": -65.1,
+    "v2c_r0.475": -64.5,
+    "v2c_r0.575": -64.1,
+    "v2c_r0.9": -62.6,
+    "v3c": -66.7
+   },
+   "pV2man": {
+    "r0.475": 38,
+    "r0.575": 51
+   }
+  },
+  {
+   "id": 46,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 1750,
+   "Rman": 528,
+   "PactMan": 600,
+   "impliedMan": 1222,
+   "asIs": false,
+   "rhoStar": 0.751,
+   "piStar": 0.361,
+   "errPct": {
+    "cur": 40.2,
+    "v1": 20.8,
+    "v2_r0.35": -33.6,
+    "v2_r0.475": -23.1,
+    "v2_r0.575": -14.8,
+    "v2_r0.9": 12.4,
+    "v3_p0.11": -43.7,
+    "v3_p0.2": -28,
+    "v3_p0.35": -1.9,
+    "v3_p0.61": 43.5,
+    "v2c_r0.35": 15.4,
+    "v2c_r0.475": 16.4,
+    "v2c_r0.575": 17.3,
+    "v2c_r0.9": 20,
+    "v3c": 12.4
+   },
+   "pV2man": {
+    "r0.475": 461,
+    "r0.575": 511
+   }
+  },
+  {
+   "id": 47,
+   "batch": 5,
+   "type": "土地",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 2530,
+   "Rman": 300,
+   "PactMan": 1660,
+   "impliedMan": 2230,
+   "asIs": false,
+   "rhoStar": 1.202,
+   "piStar": 0.18,
+   "errPct": {
+    "cur": 9.3,
+    "v1": -3.4,
+    "v2_r0.35": -14.6,
+    "v2_r0.475": -12.4,
+    "v2_r0.575": -10.7,
+    "v2_r0.9": -5.2,
+    "v3_p0.11": -8,
+    "v3_p0.2": 2.3,
+    "v3_p0.35": 19.5,
+    "v3_p0.61": 49.3,
+    "v2c_r0.35": -4.6,
+    "v2c_r0.475": -4.3,
+    "v2c_r0.575": -4.2,
+    "v2c_r0.9": -3.6,
+    "v3c": -5.2
+   },
+   "pV2man": {
+    "r0.475": 1454,
+    "r0.575": 1482
+   }
+  },
+  {
+   "id": 48,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 750,
+   "Rman": 231,
+   "PactMan": 100,
+   "impliedMan": 519,
+   "asIs": false,
+   "rhoStar": 0.843,
+   "piStar": 0.416,
+   "errPct": {
+    "cur": 85.2,
+    "v1": 35,
+    "v2_r0.35": null,
+    "v2_r0.475": -82.1,
+    "v2_r0.575": -59.8,
+    "v2_r0.9": 12.7,
+    "v3_p0.11": null,
+    "v3_p0.2": -97.7,
+    "v3_p0.35": -30,
+    "v3_p0.61": 87.4,
+    "v2c_r0.35": 20.5,
+    "v2c_r0.475": 23.3,
+    "v2c_r0.575": 25.5,
+    "v2c_r0.9": 32.8,
+    "v3c": 12.7
+   },
+   "pV2man": {
+    "r0.475": 18,
+    "r0.575": 40
+   }
+  },
+  {
+   "id": 49,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 780,
+   "Rman": 200,
+   "PactMan": 100,
+   "impliedMan": 580,
+   "asIs": false,
+   "rhoStar": 0.849,
+   "piStar": 0.325,
+   "errPct": {
+    "cur": 85.2,
+    "v1": 29.1,
+    "v2_r0.35": -96.5,
+    "v2_r0.475": -72.3,
+    "v2_r0.575": -53,
+    "v2_r0.9": 9.8,
+    "v3_p0.11": null,
+    "v3_p0.2": -63.2,
+    "v3_p0.35": 12.4,
+    "v3_p0.61": 143.6,
+    "v2c_r0.35": 16.6,
+    "v2c_r0.475": 19,
+    "v2c_r0.575": 20.9,
+    "v2c_r0.9": 27.2,
+    "v3c": 9.8
+   },
+   "pV2man": {
+    "r0.475": 28,
+    "r0.575": 47
+   }
+  },
+  {
+   "id": 50,
+   "batch": 5,
+   "type": "土地",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 3600,
+   "Rman": 185,
+   "PactMan": 2500,
+   "impliedMan": 3415,
+   "asIs": false,
+   "rhoStar": 0.92,
+   "piStar": 0.055,
+   "errPct": {
+    "cur": 13.5,
+    "v1": 0.6,
+    "v2_r0.35": -4,
+    "v2_r0.475": -3.1,
+    "v2_r0.575": -2.4,
+    "v2_r0.9": -0.1,
+    "v3_p0.11": 6.4,
+    "v3_p0.2": 16.8,
+    "v3_p0.35": 34.3,
+    "v3_p0.61": 64.6,
+    "v2c_r0.35": 0.1,
+    "v2c_r0.475": 0.2,
+    "v2c_r0.575": 0.3,
+    "v2c_r0.9": 0.5,
+    "v3c": -0.1
+   },
+   "pV2man": {
+    "r0.475": 2422,
+    "r0.575": 2439
+   }
+  },
+  {
+   "id": 51,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 1250,
+   "Rman": 480,
+   "PactMan": 300,
+   "impliedMan": 770,
+   "asIs": false,
+   "rhoStar": 0.966,
+   "piStar": 0.669,
+   "errPct": {
+    "cur": 29.7,
+    "v1": 5.2,
+    "v2_r0.35": -95.3,
+    "v2_r0.475": -75.8,
+    "v2_r0.575": -60.3,
+    "v2_r0.9": -10,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": -71.1,
+    "v3_p0.61": -12.9,
+    "v2c_r0.35": -4.7,
+    "v2c_r0.475": -2.8,
+    "v2c_r0.575": -1.2,
+    "v2c_r0.9": 3.7,
+    "v3c": -10
+   },
+   "pV2man": {
+    "r0.475": 72,
+    "r0.575": 119
+   }
+  },
+  {
+   "id": 52,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 2400,
+   "Rman": 933,
+   "PactMan": 800,
+   "impliedMan": 1467,
+   "asIs": false,
+   "rhoStar": 0.928,
+   "piStar": 0.656,
+   "errPct": {
+    "cur": 25.5,
+    "v1": 8,
+    "v2_r0.35": -64.1,
+    "v2_r0.475": -50.2,
+    "v2_r0.575": -39.1,
+    "v2_r0.9": -3.1,
+    "v3_p0.11": -85.7,
+    "v3_p0.2": -71.6,
+    "v3_p0.35": -48,
+    "v3_p0.61": -7.2,
+    "v2c_r0.35": 0.8,
+    "v2c_r0.475": 2.2,
+    "v2c_r0.575": 3.3,
+    "v2c_r0.9": 6.9,
+    "v3c": -3.1
+   },
+   "pV2man": {
+    "r0.475": 398,
+    "r0.575": 487
+   }
+  },
+  {
+   "id": 53,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 1780,
+   "Rman": 366,
+   "PactMan": 800,
+   "impliedMan": 1414,
+   "asIs": false,
+   "rhoStar": 0.805,
+   "piStar": 0.232,
+   "errPct": {
+    "cur": 25.2,
+    "v1": 8.5,
+    "v2_r0.35": -19.7,
+    "v2_r0.475": -14.3,
+    "v2_r0.575": -9.9,
+    "v2_r0.9": 4.1,
+    "v3_p0.11": -18.3,
+    "v3_p0.2": -4.7,
+    "v3_p0.35": 17.8,
+    "v3_p0.61": 57,
+    "v2c_r0.35": 5.7,
+    "v2c_r0.475": 6.2,
+    "v2c_r0.575": 6.6,
+    "v2c_r0.9": 8,
+    "v3c": 4.1
+   },
+   "pV2man": {
+    "r0.475": 686,
+    "r0.575": 720
+   }
+  },
+  {
+   "id": 54,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 2280,
+   "Rman": 700,
+   "PactMan": 1000,
+   "impliedMan": 1580,
+   "asIs": false,
+   "rhoStar": 0.885,
+   "piStar": 0.435,
+   "errPct": {
+    "cur": 22.7,
+    "v1": 7.7,
+    "v2_r0.35": -35.6,
+    "v2_r0.475": -27.3,
+    "v2_r0.575": -20.6,
+    "v2_r0.9": 1,
+    "v3_p0.11": -44,
+    "v3_p0.2": -31.9,
+    "v3_p0.35": -11.6,
+    "v3_p0.61": 23.6,
+    "v2c_r0.35": 3.4,
+    "v2c_r0.475": 4.2,
+    "v2c_r0.575": 4.9,
+    "v2c_r0.9": 7,
+    "v3c": 1
+   },
+   "pV2man": {
+    "r0.475": 727,
+    "r0.575": 794
+   }
+  },
+  {
+   "id": 55,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 400,
+   "Rman": 48,
+   "PactMan": 55,
+   "impliedMan": 352,
+   "asIs": false,
+   "rhoStar": 2.05,
+   "piStar": 0.308,
+   "errPct": {
+    "cur": -26.2,
+    "v1": -88.4,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": -96.8,
+    "v3_p0.11": null,
+    "v3_p0.2": -60.7,
+    "v3_p0.35": 23.3,
+    "v3_p0.61": 168.8,
+    "v2c_r0.35": -93.9,
+    "v2c_r0.475": -92.8,
+    "v2c_r0.575": -92,
+    "v2c_r0.9": -89.2,
+    "v3c": -96.8
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 56,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 1200,
+   "Rman": 376,
+   "PactMan": 100,
+   "impliedMan": 824,
+   "asIs": false,
+   "rhoStar": 0.228,
+   "piStar": 0.116,
+   "errPct": {
+    "cur": 359.8,
+    "v1": 281.4,
+    "v2_r0.35": 44.4,
+    "v2_r0.475": 90.1,
+    "v2_r0.575": 126.6,
+    "v2_r0.9": 245.6,
+    "v3_p0.11": -4.1,
+    "v3_p0.2": 60.7,
+    "v3_p0.35": 170.6,
+    "v3_p0.61": 354,
+    "v2c_r0.35": 258.1,
+    "v2c_r0.475": 262.6,
+    "v2c_r0.575": 266.2,
+    "v2c_r0.9": 277.8,
+    "v3c": 245.6
+   },
+   "pV2man": {
+    "r0.475": 190,
+    "r0.575": 227
+   }
+  },
+  {
+   "id": 57,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 1280,
+   "Rman": 290,
+   "PactMan": 350,
+   "impliedMan": 990,
+   "asIs": false,
+   "rhoStar": 0.33,
+   "piStar": 0.107,
+   "errPct": {
+    "cur": 80.4,
+    "v1": 53.5,
+    "v2_r0.35": 1.6,
+    "v2_r0.475": 12.1,
+    "v2_r0.575": 20,
+    "v2_r0.9": 45.6,
+    "v3_p0.11": 0.6,
+    "v3_p0.2": 23,
+    "v3_p0.35": 59.4,
+    "v3_p0.61": 122.3,
+    "v2c_r0.35": 48.3,
+    "v2c_r0.475": 49.3,
+    "v2c_r0.575": 50.1,
+    "v2c_r0.9": 52.7,
+    "v3c": 45.6
+   },
+   "pV2man": {
+    "r0.475": 392,
+    "r0.575": 420
+   }
+  },
+  {
+   "id": 58,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 2980,
+   "Rman": 1027,
+   "PactMan": 1200,
+   "impliedMan": 1953,
+   "asIs": false,
+   "rhoStar": 0.906,
+   "piStar": 0.529,
+   "errPct": {
+    "cur": 23.1,
+    "v1": 7.7,
+    "v2_r0.35": -45.3,
+    "v2_r0.475": -35.1,
+    "v2_r0.575": -26.9,
+    "v2_r0.9": -0.5,
+    "v3_p0.11": -58.4,
+    "v3_p0.2": -45.9,
+    "v3_p0.35": -25,
+    "v3_p0.61": 11.3,
+    "v2c_r0.35": 2.4,
+    "v2c_r0.475": 3.4,
+    "v2c_r0.575": 4.2,
+    "v2c_r0.9": 6.8,
+    "v3c": -0.5
+   },
+   "pV2man": {
+    "r0.475": 779,
+    "r0.575": 877
+   }
+  },
+  {
+   "id": 59,
+   "batch": 5,
+   "type": "MS",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 480,
+   "Rman": 133,
+   "PactMan": 50,
+   "impliedMan": 347,
+   "asIs": false,
+   "rhoStar": 1.452,
+   "piStar": 0.618,
+   "errPct": {
+    "cur": -49.1,
+    "v1": null,
+    "v2_r0.35": null,
+    "v2_r0.475": null,
+    "v2_r0.575": null,
+    "v2_r0.9": null,
+    "v3_p0.11": null,
+    "v3_p0.2": null,
+    "v3_p0.35": null,
+    "v3_p0.61": -5,
+    "v2c_r0.35": null,
+    "v2c_r0.475": null,
+    "v2c_r0.575": null,
+    "v2c_r0.9": null,
+    "v3c": null
+   },
+   "pV2man": {
+    "r0.475": null,
+    "r0.575": null
+   }
+  },
+  {
+   "id": 60,
+   "batch": 5,
+   "type": "戸建",
+   "Osource": "残差逆算（金利近似）",
+   "Sman": 2130,
+   "Rman": 207,
+   "PactMan": 1400,
+   "impliedMan": 1924,
+   "asIs": false,
+   "rhoStar": 1.374,
+   "piStar": 0.164,
+   "errPct": {
+    "cur": 7.8,
+    "v1": -5.3,
+    "v2_r0.35": -14.4,
+    "v2_r0.475": -12.6,
+    "v2_r0.575": -11.2,
+    "v2_r0.9": -6.7,
+    "v3_p0.11": -6.3,
+    "v3_p0.2": 4.2,
+    "v3_p0.35": 21.9,
+    "v3_p0.61": 52.5,
+    "v2c_r0.35": -6.2,
+    "v2c_r0.475": -6,
+    "v2c_r0.575": -5.8,
+    "v2c_r0.9": -5.4,
+    "v3c": -6.7
+   },
+   "pV2man": {
+    "r0.475": 1223,
+    "r0.575": 1243
+   }
+  }
+ ]
+}

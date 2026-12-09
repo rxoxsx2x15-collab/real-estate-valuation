@@ -1,0 +1,473 @@
+{
+ "reference_period": "2026年第2四半期",
+ "windows": {
+  "L0": "2024年第3四半期〜2026年第2四半期",
+  "L1": "2021年第3四半期〜2026年第2四半期"
+ },
+ "cities": {
+  "01203": {
+   "name": "小樽市",
+   "type_tally": {
+    "中古マンション等": 284,
+    "宅地(土地と建物)": 701
+   },
+   "mansion": {
+    "records_all_valid": 276,
+    "records_invalid": 8,
+    "records_l0_window": 107,
+    "records_l1_window": 250,
+    "districts_total": 25,
+    "districts_l0_ok": 15,
+    "cells_total": 150,
+    "cells_l0_ok": 19,
+    "cells_l1_ok": 32,
+    "l2_bands_ok": 6,
+    "l2_stats": {
+     "0-5": {
+      "n": 3,
+      "median": 316667,
+      "q1": 308333,
+      "q3": 352083
+     },
+     "11-15": {
+      "n": 17,
+      "median": 320000,
+      "q1": 300000,
+      "q3": 350000
+     },
+     "16-20": {
+      "n": 27,
+      "median": 280000,
+      "q1": 260000,
+      "q3": 324706
+     },
+     "21-30": {
+      "n": 67,
+      "median": 187500,
+      "q1": 131714,
+      "q3": 226786
+     },
+     "31+": {
+      "n": 131,
+      "median": 84762,
+      "q1": 49282,
+      "q3": 122500
+     },
+     "6-10": {
+      "n": 5,
+      "median": 325000,
+      "q1": 287500,
+      "q3": 325000
+     }
+    },
+    "top_districts_l0": [
+     [
+      "稲穂",
+      18
+     ],
+     [
+      "花園",
+      11
+     ],
+     [
+      "真栄",
+      8
+     ],
+     [
+      "桜",
+      8
+     ],
+     [
+      "山田町",
+      6
+     ]
+    ],
+    "top_districts_l1": [
+     [
+      "稲穂",
+      45
+     ],
+     [
+      "花園",
+      32
+     ],
+     [
+      "銭函",
+      19
+     ],
+     [
+      "築港",
+      18
+     ],
+     [
+      "桜",
+      16
+     ]
+    ],
+    "districts_l1_never_ok": [
+     "奥沢",
+     "張碓町",
+     "新光",
+     "朝里",
+     "松ケ枝",
+     "潮見台",
+     "長橋"
+    ]
+   },
+   "house": {
+    "records_all": 701,
+    "records_valid": 684,
+    "records_l0_window": 348,
+    "records_l1_window": 669,
+    "districts_total": 50
+   }
+  },
+  "01217": {
+   "name": "江別市",
+   "type_tally": {
+    "宅地(土地と建物)": 802,
+    "中古マンション等": 204
+   },
+   "mansion": {
+    "records_all_valid": 193,
+    "records_invalid": 11,
+    "records_l0_window": 84,
+    "records_l1_window": 173,
+    "districts_total": 20,
+    "districts_l0_ok": 9,
+    "cells_total": 120,
+    "cells_l0_ok": 10,
+    "cells_l1_ok": 19,
+    "l2_bands_ok": 3,
+    "l2_stats": {
+     "16-20": {
+      "n": 3,
+      "median": 200000,
+      "q1": 200000,
+      "q3": 225000
+     },
+     "21-30": {
+      "n": 74,
+      "median": 146667,
+      "q1": 122500,
+      "q3": 175000
+     },
+     "31+": {
+      "n": 96,
+      "median": 125000,
+      "q1": 79545,
+      "q3": 153167
+     }
+    },
+    "top_districts_l0": [
+     [
+      "東野幌本町",
+      20
+     ],
+     [
+      "上江別",
+      12
+     ],
+     [
+      "上江別西町",
+      7
+     ],
+     [
+      "大麻東町",
+      6
+     ],
+     [
+      "野幌末広町",
+      5
+     ]
+    ],
+    "top_districts_l1": [
+     [
+      "東野幌本町",
+      44
+     ],
+     [
+      "上江別",
+      20
+     ],
+     [
+      "大麻北町",
+      16
+     ],
+     [
+      "大麻中町",
+      14
+     ],
+     [
+      "野幌末広町",
+      13
+     ]
+    ],
+    "districts_l1_never_ok": [
+     "大麻園町",
+     "文京台東町",
+     "野幌住吉町",
+     "高砂町",
+     "４条"
+    ]
+   },
+   "house": {
+    "records_all": 802,
+    "records_valid": 798,
+    "records_l0_window": 335,
+    "records_l1_window": 755,
+    "districts_total": 64
+   }
+  },
+  "01231": {
+   "name": "恵庭市",
+   "type_tally": {
+    "宅地(土地と建物)": 353,
+    "中古マンション等": 46
+   },
+   "mansion": {
+    "records_all_valid": 45,
+    "records_invalid": 1,
+    "records_l0_window": 17,
+    "records_l1_window": 43,
+    "districts_total": 7,
+    "districts_l0_ok": 3,
+    "cells_total": 42,
+    "cells_l0_ok": 3,
+    "cells_l1_ok": 6,
+    "l2_bands_ok": 2,
+    "l2_stats": {
+     "21-30": {
+      "n": 11,
+      "median": 141176,
+      "q1": 125571,
+      "q3": 173950
+     },
+     "31+": {
+      "n": 32,
+      "median": 150769,
+      "q1": 119405,
+      "q3": 185714
+     }
+    },
+    "top_districts_l0": [
+     [
+      "相生町",
+      6
+     ],
+     [
+      "栄恵町",
+      6
+     ],
+     [
+      "本町",
+      3
+     ],
+     [
+      "中島町",
+      1
+     ],
+     [
+      "漁町",
+      1
+     ]
+    ],
+    "top_districts_l1": [
+     [
+      "相生町",
+      18
+     ],
+     [
+      "栄恵町",
+      8
+     ],
+     [
+      "漁町",
+      6
+     ],
+     [
+      "本町",
+      5
+     ],
+     [
+      "末広町",
+      3
+     ]
+    ],
+    "districts_l1_never_ok": [
+     "中島町",
+     "島松本町"
+    ]
+   },
+   "house": {
+    "records_all": 353,
+    "records_valid": 352,
+    "records_l0_window": 173,
+    "records_l1_window": 327,
+    "districts_total": 33
+   }
+  },
+  "01234": {
+   "name": "北広島市",
+   "type_tally": {
+    "中古マンション等": 98,
+    "宅地(土地と建物)": 399
+   },
+   "mansion": {
+    "records_all_valid": 93,
+    "records_invalid": 5,
+    "records_l0_window": 38,
+    "records_l1_window": 83,
+    "districts_total": 9,
+    "districts_l0_ok": 5,
+    "cells_total": 54,
+    "cells_l0_ok": 7,
+    "cells_l1_ok": 10,
+    "l2_bands_ok": 4,
+    "l2_stats": {
+     "0-5": {
+      "n": 3,
+      "median": 885714,
+      "q1": 763910,
+      "q3": 1021805
+     },
+     "16-20": {
+      "n": 9,
+      "median": 320000,
+      "q1": 310000,
+      "q3": 330000
+     },
+     "21-30": {
+      "n": 46,
+      "median": 158947,
+      "q1": 115789,
+      "q3": 200000
+     },
+     "31+": {
+      "n": 25,
+      "median": 150000,
+      "q1": 97778,
+      "q3": 162500
+     }
+    },
+    "top_districts_l0": [
+     [
+      "松葉町",
+      11
+     ],
+     [
+      "北進町",
+      10
+     ],
+     [
+      "大曲並木",
+      7
+     ],
+     [
+      "Ｆビレッジ",
+      3
+     ],
+     [
+      "中央",
+      3
+     ]
+    ],
+    "top_districts_l1": [
+     [
+      "北進町",
+      25
+     ],
+     [
+      "松葉町",
+      24
+     ],
+     [
+      "大曲並木",
+      12
+     ],
+     [
+      "大曲中央",
+      7
+     ],
+     [
+      "大曲南ヶ丘",
+      6
+     ]
+    ],
+    "districts_l1_never_ok": [
+     "大曲緑ヶ丘",
+     "朝日町"
+    ]
+   },
+   "house": {
+    "records_all": 399,
+    "records_valid": 398,
+    "records_l0_window": 156,
+    "records_l1_window": 375,
+    "districts_total": 37
+   }
+  },
+  "01235": {
+   "name": "石狩市",
+   "type_tally": {
+    "宅地(土地と建物)": 451,
+    "中古マンション等": 9
+   },
+   "mansion": {
+    "records_all_valid": 9,
+    "records_invalid": 0,
+    "records_l0_window": 5,
+    "records_l1_window": 8,
+    "districts_total": 3,
+    "districts_l0_ok": 1,
+    "cells_total": 18,
+    "cells_l0_ok": 1,
+    "cells_l1_ok": 1,
+    "l2_bands_ok": 1,
+    "l2_stats": {
+     "31+": {
+      "n": 8,
+      "median": 117857,
+      "q1": 92188,
+      "q3": 156044
+     }
+    },
+    "top_districts_l0": [
+     [
+      "花川北３条",
+      4
+     ],
+     [
+      "花川南２条",
+      1
+     ]
+    ],
+    "top_districts_l1": [
+     [
+      "花川北３条",
+      6
+     ],
+     [
+      "花川南３条",
+      1
+     ],
+     [
+      "花川南２条",
+      1
+     ]
+    ],
+    "districts_l1_never_ok": [
+     "花川南２条",
+     "花川南３条"
+    ]
+   },
+   "house": {
+    "records_all": 451,
+    "records_valid": 447,
+    "records_l0_window": 181,
+    "records_l1_window": 406,
+    "districts_total": 38
+   }
+  }
+ }
+}

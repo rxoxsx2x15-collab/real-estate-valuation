@@ -1,0 +1,350 @@
+{
+ "meta": {
+  "generated_by": "data/accuracy-source-compare.py",
+  "question": "01+02合算は 02のみより悪化しないか（粒度A・LOO・評価対象は02レコード）",
+  "decision_rule": "両窓で MAE_0102 <= MAE_02 + 0.5pt かつ |bias_0102| <= |bias_02| + 1.0pt、かつ薄い4区の区別MAE悪化が 2pt 以内なら合算を本採用",
+  "source_info": {
+   "mode": "0102",
+   "duplicates_removed": 116,
+   "records_01_kept": 7462
+  },
+  "tally": {
+   "02": {
+    "total": 20793,
+    "mansion": 13071,
+    "skipped_invalid": 112
+   },
+   "01": {
+    "total": 24910,
+    "mansion": 7712,
+    "skipped_invalid": 134
+   }
+  },
+  "records_total_combined": 20421,
+  "records_02": 12959,
+  "records_01_kept": 7462
+ },
+ "L0_2yr": {
+  "window": "L0_2yr",
+  "eval_records_02": 5182,
+  "pool_sizes": {
+   "P02": 5182,
+   "P0102": 7699
+  },
+  "P02": {
+   "n": 4322,
+   "bias_median_pct": 0.0,
+   "mae_median_pct": 17.43,
+   "within15_pct": 44.4,
+   "within20_pct": 54.7,
+   "coverage_pct": 83.4
+  },
+  "P0102": {
+   "n": 4646,
+   "bias_median_pct": 3.7,
+   "mae_median_pct": 16.77,
+   "within15_pct": 45.9,
+   "within20_pct": 55.9,
+   "coverage_pct": 89.7
+  },
+  "paired_common": {
+   "n": 4322,
+   "mae_02": 17.43,
+   "mae_0102": 17.26,
+   "bias_02": 0.0,
+   "bias_0102": 3.4
+  },
+  "gained_records": {
+   "n": 324,
+   "bias_median_pct": 6.25,
+   "mae_median_pct": 11.69,
+   "within15_pct": 60.2,
+   "within20_pct": 68.8
+  },
+  "by_ward": {
+   "中央区": {
+    "eval_records": 1800,
+    "mae_02": 16.12,
+    "mae_0102": 15.71,
+    "coverage_02_pct": 91.4,
+    "coverage_0102_pct": 94.3
+   },
+   "北区": {
+    "eval_records": 467,
+    "mae_02": 15.38,
+    "mae_0102": 15.98,
+    "coverage_02_pct": 73.4,
+    "coverage_0102_pct": 84.6
+   },
+   "東区": {
+    "eval_records": 378,
+    "mae_02": 13.4,
+    "mae_0102": 12.03,
+    "coverage_02_pct": 64.6,
+    "coverage_0102_pct": 82.3
+   },
+   "白石区": {
+    "eval_records": 435,
+    "mae_02": 17.5,
+    "mae_0102": 17.5,
+    "coverage_02_pct": 83.4,
+    "coverage_0102_pct": 85.1
+   },
+   "豊平区": {
+    "eval_records": 714,
+    "mae_02": 20.59,
+    "mae_0102": 18.06,
+    "coverage_02_pct": 84.9,
+    "coverage_0102_pct": 91.3
+   },
+   "南区": {
+    "eval_records": 311,
+    "mae_02": 29.17,
+    "mae_0102": 26.67,
+    "coverage_02_pct": 85.9,
+    "coverage_0102_pct": 91.0
+   },
+   "西区": {
+    "eval_records": 559,
+    "mae_02": 21.3,
+    "mae_0102": 20.96,
+    "coverage_02_pct": 77.1,
+    "coverage_0102_pct": 85.2
+   },
+   "厚別区": {
+    "eval_records": 296,
+    "mae_02": 17.97,
+    "mae_0102": 16.76,
+    "coverage_02_pct": 89.2,
+    "coverage_0102_pct": 93.6
+   },
+   "手稲区": {
+    "eval_records": 128,
+    "mae_02": 16.67,
+    "mae_0102": 16.67,
+    "coverage_02_pct": 72.7,
+    "coverage_0102_pct": 83.6
+   },
+   "清田区": {
+    "eval_records": 94,
+    "mae_02": 13.01,
+    "mae_0102": 15.83,
+    "coverage_02_pct": 70.2,
+    "coverage_0102_pct": 81.9
+   }
+  },
+  "cell_coverage": {
+   "P02": {
+    "cells_n3": 558,
+    "cells_total_nonempty": 945,
+    "districts_with_cell_n3": 290
+   },
+   "P0102": {
+    "cells_n3": 677,
+    "cells_total_nonempty": 999,
+    "districts_with_cell_n3": 330
+   }
+  }
+ },
+ "L1_5yr": {
+  "window": "L1_5yr",
+  "eval_records_02": 11867,
+  "pool_sizes": {
+   "P02": 11867,
+   "P0102": 18506
+  },
+  "P02": {
+   "n": 11027,
+   "bias_median_pct": 0.0,
+   "mae_median_pct": 16.37,
+   "within15_pct": 46.8,
+   "within20_pct": 57.6,
+   "coverage_pct": 92.9
+  },
+  "P0102": {
+   "n": 11442,
+   "bias_median_pct": 2.7,
+   "mae_median_pct": 16.03,
+   "within15_pct": 47.6,
+   "within20_pct": 57.9,
+   "coverage_pct": 96.4
+  },
+  "paired_common": {
+   "n": 11027,
+   "mae_02": 16.37,
+   "mae_0102": 16.29,
+   "bias_02": 0.0,
+   "bias_0102": 2.57
+  },
+  "gained_records": {
+   "n": 415,
+   "bias_median_pct": 5.81,
+   "mae_median_pct": 12.37,
+   "within15_pct": 58.6,
+   "within20_pct": 69.9
+  },
+  "by_ward": {
+   "中央区": {
+    "eval_records": 4091,
+    "mae_02": 15.99,
+    "mae_0102": 15.95,
+    "coverage_02_pct": 96.5,
+    "coverage_0102_pct": 98.1
+   },
+   "北区": {
+    "eval_records": 1081,
+    "mae_02": 16.94,
+    "mae_0102": 16.03,
+    "coverage_02_pct": 90.7,
+    "coverage_0102_pct": 95.9
+   },
+   "東区": {
+    "eval_records": 804,
+    "mae_02": 12.5,
+    "mae_0102": 12.22,
+    "coverage_02_pct": 81.5,
+    "coverage_0102_pct": 90.8
+   },
+   "白石区": {
+    "eval_records": 977,
+    "mae_02": 16.27,
+    "mae_0102": 16.18,
+    "coverage_02_pct": 91.7,
+    "coverage_0102_pct": 95.5
+   },
+   "豊平区": {
+    "eval_records": 1671,
+    "mae_02": 17.09,
+    "mae_0102": 16.67,
+    "coverage_02_pct": 94.2,
+    "coverage_0102_pct": 96.9
+   },
+   "南区": {
+    "eval_records": 638,
+    "mae_02": 24.34,
+    "mae_0102": 23.21,
+    "coverage_02_pct": 94.2,
+    "coverage_0102_pct": 95.5
+   },
+   "西区": {
+    "eval_records": 1362,
+    "mae_02": 17.03,
+    "mae_0102": 15.62,
+    "coverage_02_pct": 91.2,
+    "coverage_0102_pct": 95.7
+   },
+   "厚別区": {
+    "eval_records": 734,
+    "mae_02": 16.67,
+    "mae_0102": 15.56,
+    "coverage_02_pct": 95.0,
+    "coverage_0102_pct": 98.2
+   },
+   "手稲区": {
+    "eval_records": 282,
+    "mae_02": 14.06,
+    "mae_0102": 15.41,
+    "coverage_02_pct": 87.6,
+    "coverage_0102_pct": 95.0
+   },
+   "清田区": {
+    "eval_records": 227,
+    "mae_02": 14.07,
+    "mae_0102": 14.2,
+    "coverage_02_pct": 82.8,
+    "coverage_0102_pct": 92.1
+   }
+  },
+  "cell_coverage": {
+   "P02": {
+    "cells_n3": 884,
+    "cells_total_nonempty": 1214,
+    "districts_with_cell_n3": 362
+   },
+   "P0102": {
+    "cells_n3": 1019,
+    "cells_total_nonempty": 1265,
+    "districts_with_cell_n3": 390
+   }
+  }
+ },
+ "checks": [
+  {
+   "window": "L0_2yr",
+   "mae_ok": true,
+   "bias_ok": false,
+   "mae_02": 17.43,
+   "mae_0102": 16.77,
+   "bias_02": 0.0,
+   "bias_0102": 3.7
+  },
+  {
+   "window": "L1_5yr",
+   "mae_ok": true,
+   "bias_ok": false,
+   "mae_02": 16.37,
+   "mae_0102": 16.03,
+   "bias_02": 0.0,
+   "bias_0102": 2.7
+  }
+ ],
+ "thin_ward_checks": [
+  {
+   "window": "L0_2yr",
+   "ward": "北区",
+   "mae_02": 15.38,
+   "mae_0102": 15.98,
+   "ok": true
+  },
+  {
+   "window": "L0_2yr",
+   "ward": "南区",
+   "mae_02": 29.17,
+   "mae_0102": 26.67,
+   "ok": true
+  },
+  {
+   "window": "L0_2yr",
+   "ward": "手稲区",
+   "mae_02": 16.67,
+   "mae_0102": 16.67,
+   "ok": true
+  },
+  {
+   "window": "L0_2yr",
+   "ward": "清田区",
+   "mae_02": 13.01,
+   "mae_0102": 15.83,
+   "ok": false
+  },
+  {
+   "window": "L1_5yr",
+   "ward": "北区",
+   "mae_02": 16.94,
+   "mae_0102": 16.03,
+   "ok": true
+  },
+  {
+   "window": "L1_5yr",
+   "ward": "南区",
+   "mae_02": 24.34,
+   "mae_0102": 23.21,
+   "ok": true
+  },
+  {
+   "window": "L1_5yr",
+   "ward": "手稲区",
+   "mae_02": 14.06,
+   "mae_0102": 15.41,
+   "ok": true
+  },
+  {
+   "window": "L1_5yr",
+   "ward": "清田区",
+   "mae_02": 14.07,
+   "mae_0102": 14.2,
+   "ok": true
+  }
+ ],
+ "decision": "KEEP_02_ONLY"
+}

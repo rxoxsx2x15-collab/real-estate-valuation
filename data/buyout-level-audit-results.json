@@ -1,0 +1,911 @@
+{
+ "cases": [
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "大通西",
+   "buildYear": 2001,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 13,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 43.33,
+   "unitMedianFactored": 39,
+   "q1Ratio": 0.779,
+   "q3Ratio": 1.298,
+   "resale": {
+    "low": 2147.51,
+    "mid": 2757.3,
+    "high": 3579.19
+   },
+   "rawMedianPrice": 3063.66,
+   "calcMid": 1629.68,
+   "disp": {
+    "low": 952.044,
+    "mid": 1466.7146,
+    "high": 2160.4051
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.443,
+    "dispMid_per_Smid": 0.532,
+    "dispHigh_per_Shigh": 0.604,
+    "dispMid_per_rawMid": 0.479,
+    "dispHigh_per_rawMid": 0.705,
+    "calcMid_per_Smid": 0.591
+   },
+   "label": "M1 厚い地区・第1段（大通西/2001/70㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "大通西",
+   "buildYear": 2001,
+   "area": 50,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 13,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 43.33,
+   "unitMedianFactored": 39,
+   "q1Ratio": 0.779,
+   "q3Ratio": 1.298,
+   "resale": {
+    "low": 1533.94,
+    "mid": 1969.5,
+    "high": 2556.56
+   },
+   "rawMedianPrice": 2188.33,
+   "calcMid": 1018.48,
+   "disp": {
+    "low": 549.0075,
+    "mid": 916.6293,
+    "high": 1412.1226
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.358,
+    "dispMid_per_Smid": 0.465,
+    "dispHigh_per_Shigh": 0.552,
+    "dispMid_per_rawMid": 0.419,
+    "dispHigh_per_rawMid": 0.645,
+    "calcMid_per_Smid": 0.517
+   },
+   "label": "M2 厚い地区・小面積（大通西/2001/50㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "大通西",
+   "buildYear": 2001,
+   "area": 90,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 13,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 43.33,
+   "unitMedianFactored": 39,
+   "q1Ratio": 0.779,
+   "q3Ratio": 1.298,
+   "resale": {
+    "low": 2761.09,
+    "mid": 3545.1,
+    "high": 4601.81
+   },
+   "rawMedianPrice": 3939,
+   "calcMid": 2304.68,
+   "disp": {
+    "low": 1412.4968,
+    "mid": 2074.2161,
+    "high": 2966.1039
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.512,
+    "dispMid_per_Smid": 0.585,
+    "dispHigh_per_Shigh": 0.645,
+    "dispMid_per_rawMid": 0.527,
+    "dispHigh_per_rawMid": 0.753,
+    "calcMid_per_Smid": 0.65
+   },
+   "label": "M3 厚い地区・大面積（大通西/2001/90㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "大通西",
+   "buildYear": 2018,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 7,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 61.67,
+   "unitMedianFactored": 55.5,
+   "q1Ratio": 0.932,
+   "q3Ratio": 1.084,
+   "resale": {
+    "low": 3658.73,
+    "mid": 3923.85,
+    "high": 4255.26
+   },
+   "rawMedianPrice": 4359.84,
+   "calcMid": 2723.68,
+   "disp": {
+    "low": 2227.5363,
+    "mid": 2451.3087,
+    "high": 2731.0202
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.609,
+    "dispMid_per_Smid": 0.625,
+    "dispHigh_per_Shigh": 0.642,
+    "dispMid_per_rawMid": 0.562,
+    "dispHigh_per_rawMid": 0.626,
+    "calcMid_per_Smid": 0.694
+   },
+   "label": "M4 厚い地区・築浅（大通西/2018/70㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "円山西町",
+   "buildYear": 2001,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 2,
+   "basis": "district_band_5y",
+   "n": 4,
+   "level": 1,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 22.49,
+   "unitMedianFactored": 20.24,
+   "q1Ratio": 0.886,
+   "q3Ratio": 1.083,
+   "resale": {
+    "low": 1255.55,
+    "mid": 1431.11,
+    "high": 1559.95
+   },
+   "rawMedianPrice": 1590.12,
+   "calcMid": 385.98,
+   "disp": {
+    "low": 199.2095,
+    "mid": 347.3855,
+    "high": 456.1265
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.159,
+    "dispMid_per_Smid": 0.243,
+    "dispHigh_per_Shigh": 0.292,
+    "dispMid_per_rawMid": 0.218,
+    "dispHigh_per_rawMid": 0.287,
+    "calcMid_per_Smid": 0.27
+   },
+   "label": "M5 第2段（円山西町/2001/70㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "伏見",
+   "buildYear": 2023,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 3,
+   "basis": "ward_band",
+   "n": 152,
+   "level": 2,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 70,
+   "unitMedianFactored": 63,
+   "q1Ratio": 0.857,
+   "q3Ratio": 1.241,
+   "resale": {
+    "low": 3715.99,
+    "mid": 4454.1,
+    "high": 5699.66
+   },
+   "rawMedianPrice": 4949,
+   "calcMid": 3220.94,
+   "disp": {
+    "low": 2275.8708,
+    "mid": 2898.8481,
+    "high": 3950.1223
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.612,
+    "dispMid_per_Smid": 0.651,
+    "dispHigh_per_Shigh": 0.693,
+    "dispMid_per_rawMid": 0.586,
+    "dispHigh_per_rawMid": 0.798,
+    "calcMid_per_Smid": 0.723
+   },
+   "label": "M6 第3段（伏見/2023/70㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市手稲区",
+   "district": "手稲本町１条",
+   "buildYear": 2013,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 4,
+   "basis": "district_pool",
+   "n": 7,
+   "level": 2,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 25.88,
+   "unitMedianFactored": 23.29,
+   "q1Ratio": 0.926,
+   "q3Ratio": 1.376,
+   "resale": {
+    "low": 1505.36,
+    "mid": 1646.9,
+    "high": 2366.01
+   },
+   "rawMedianPrice": 1829.89,
+   "calcMid": 588.35,
+   "disp": {
+    "low": 410.0592,
+    "mid": 529.5151,
+    "high": 1136.457
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.272,
+    "dispMid_per_Smid": 0.322,
+    "dispHigh_per_Shigh": 0.48,
+    "dispMid_per_rawMid": 0.289,
+    "dispHigh_per_rawMid": 0.621,
+    "calcMid_per_Smid": 0.357
+   },
+   "label": "M7 第4段POOL（手稲本町/2013/70㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市清田区",
+   "district": "平岡公園東",
+   "buildYear": 2000,
+   "area": 60,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 4,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 20,
+   "unitMedianFactored": 18,
+   "q1Ratio": 0.969,
+   "q3Ratio": 1.016,
+   "resale": {
+    "low": 1056.71,
+    "mid": 1090.8,
+    "high": 1107.84
+   },
+   "rawMedianPrice": 1212,
+   "calcMid": 98.74,
+   "disp": {
+    "low": 60.0961,
+    "mid": 88.8666,
+    "high": 103.2519
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.057,
+    "dispMid_per_Smid": 0.081,
+    "dispHigh_per_Shigh": 0.093,
+    "dispMid_per_rawMid": 0.073,
+    "dispHigh_per_rawMid": 0.085,
+    "calcMid_per_Smid": 0.091
+   },
+   "label": "M8 低価格帯（清田区S1地区/2000/60㎡）"
+  },
+  {
+   "type": "mansion",
+   "city": "札幌市中央区",
+   "district": "（区全体）",
+   "buildYear": 2000,
+   "area": 70,
+   "buildingArea": null,
+   "landArea": null,
+   "stage": 3,
+   "basis": "ward_band",
+   "n": 408,
+   "level": 2,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 35,
+   "unitMedianFactored": 31.5,
+   "q1Ratio": 0.842,
+   "q3Ratio": 1.172,
+   "resale": {
+    "low": 1819.15,
+    "mid": 2227.05,
+    "high": 2670.89
+   },
+   "rawMedianPrice": 2474.5,
+   "calcMid": 1132.42,
+   "disp": {
+    "low": 674.8993,
+    "mid": 1019.1752,
+    "high": 1393.7839
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.371,
+    "dispMid_per_Smid": 0.458,
+    "dispHigh_per_Shigh": 0.522,
+    "dispMid_per_rawMid": 0.412,
+    "dispHigh_per_rawMid": 0.563,
+    "calcMid_per_Smid": 0.508
+   },
+   "label": "M9 地区未入力・区全体（中央区/2000/70㎡）"
+  },
+  {
+   "city": "札幌市中央区",
+   "district": "北１３条西",
+   "input": {
+    "buildYear": 2023,
+    "area": 70,
+    "floor": 5,
+    "totalFloors": 10,
+    "hasElevator": true,
+    "orientation": "",
+    "reno": ""
+   },
+   "noData": true,
+   "label": "M10 薄い地区（北13条西/2023/70㎡）"
+  },
+  {
+   "type": "house",
+   "city": "札幌市北区",
+   "district": "あいの里４条",
+   "buildYear": 2008,
+   "area": null,
+   "buildingArea": 90,
+   "landArea": 180,
+   "stage": 1,
+   "basis": "district_band",
+   "n": 4,
+   "level": 0,
+   "demolition": false,
+   "fallbackStage": 2,
+   "floorDisplay": false,
+   "unitMedianRaw": 8.86,
+   "unitMedianFactored": 7.97,
+   "q1Ratio": 0.928,
+   "q3Ratio": 1.108,
+   "resale": {
+    "low": 1127.87,
+    "mid": 1215.8,
+    "high": 1347.27
+   },
+   "rawMedianPrice": 1350.89,
+   "calcMid": null,
+   "disp": {
+    "low": null,
+    "mid": null,
+    "high": 15.6948
+   },
+   "ratio": {
+    "dispLow_per_Slow": null,
+    "dispMid_per_Smid": null,
+    "dispHigh_per_Shigh": 0.012,
+    "dispMid_per_rawMid": null,
+    "dispHigh_per_rawMid": 0.012,
+    "calcMid_per_Smid": null
+   },
+   "label": "H1 戸建・第1段（あいの里/2008）"
+  },
+  {
+   "type": "house",
+   "city": "札幌市中央区",
+   "district": "伏見",
+   "buildYear": 2023,
+   "area": null,
+   "buildingArea": 100,
+   "landArea": 150,
+   "stage": 3,
+   "basis": "ward_band",
+   "n": 21,
+   "level": 2,
+   "demolition": false,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": 41.67,
+   "unitMedianFactored": 37.5,
+   "q1Ratio": 0.774,
+   "q3Ratio": 1.143,
+   "resale": {
+    "low": 1821.17,
+    "mid": 2467.5,
+    "high": 2876.39
+   },
+   "rawMedianPrice": 2741.66,
+   "calcMid": 1036.09,
+   "disp": {
+    "low": 386.9709,
+    "mid": 932.4811,
+    "high": 1277.5954
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.212,
+    "dispMid_per_Smid": 0.378,
+    "dispHigh_per_Shigh": 0.444,
+    "dispMid_per_rawMid": 0.34,
+    "dispHigh_per_rawMid": 0.466,
+    "calcMid_per_Smid": 0.42
+   },
+   "label": "H2 戸建・第3段（伏見/2023）"
+  },
+  {
+   "type": "house",
+   "city": "札幌市中央区",
+   "district": "伏見",
+   "buildYear": 1975,
+   "area": null,
+   "buildingArea": 90,
+   "landArea": 165,
+   "stage": 1,
+   "basis": "land_district",
+   "n": 4,
+   "level": 0,
+   "demolition": true,
+   "fallbackStage": 1,
+   "floorDisplay": false,
+   "unitMedianRaw": null,
+   "unitMedianFactored": null,
+   "q1Ratio": 0.864,
+   "q3Ratio": 1.155,
+   "resale": {
+    "low": 1113.75,
+    "mid": 1289.25,
+    "high": 1489.43
+   },
+   "rawMedianPrice": 1432.5,
+   "calcMid": 715.8,
+   "disp": {
+    "low": 496.0978,
+    "mid": 644.2209,
+    "high": 813.175
+   },
+   "ratio": {
+    "dispLow_per_Slow": 0.445,
+    "dispMid_per_Smid": 0.5,
+    "dispHigh_per_Shigh": 0.546,
+    "dispMid_per_rawMid": 0.45,
+    "dispHigh_per_rawMid": 0.568,
+    "calcMid_per_Smid": 0.555
+   },
+   "label": "H3 戸建・解体分岐（伏見/1975）"
+  },
+  {
+   "city": "札幌市中央区",
+   "district": "北１０条西",
+   "input": {
+    "buildYear": 2013,
+    "buildingArea": 90,
+    "landArea": 150,
+    "structure": "木造"
+   },
+   "noData": true,
+   "label": "H4 戸建・薄い地区（北10条西/2013）"
+  }
+ ],
+ "sens": {
+  "factor085": [
+   {
+    "label": "M1",
+    "stage": 1,
+    "dispMid": 1337.4251,
+    "dispHigh": 1992.5773,
+    "ratioHighRaw": 0.65
+   },
+   {
+    "label": "M5",
+    "stage": 1,
+    "dispMid": 280.2809,
+    "dispHigh": 382.9807,
+    "ratioHighRaw": 0.241
+   },
+   {
+    "label": "M6",
+    "stage": 1,
+    "dispMid": 2689.9955,
+    "dispHigh": 3682.8655,
+    "ratioHighRaw": 0.744
+   },
+   {
+    "label": "M7",
+    "stage": 1,
+    "dispMid": 452.2921,
+    "dispHigh": 1025.515,
+    "ratioHighRaw": 0.56
+   },
+   {
+    "label": "M8",
+    "stage": 1,
+    "dispMid": 37.719,
+    "dispHigh": 51.3052,
+    "ratioHighRaw": 0.042
+   },
+   {
+    "label": "H1",
+    "stage": 2,
+    "dispMid": null,
+    "dispHigh": null,
+    "ratioHighRaw": null
+   }
+  ],
+  "factor080": [
+   {
+    "label": "M1",
+    "stage": 1,
+    "dispMid": 1208.1355,
+    "dispHigh": 1824.7493,
+    "ratioHighRaw": 0.596
+   },
+   {
+    "label": "M5",
+    "stage": 1,
+    "dispMid": 213.1763,
+    "dispHigh": 309.8349,
+    "ratioHighRaw": 0.195
+   },
+   {
+    "label": "M6",
+    "stage": 1,
+    "dispMid": 2481.143,
+    "dispHigh": 3415.6089,
+    "ratioHighRaw": 0.69
+   },
+   {
+    "label": "M7",
+    "stage": 1,
+    "dispMid": 375.0692,
+    "dispHigh": 914.5731,
+    "ratioHighRaw": 0.5
+   },
+   {
+    "label": "M8",
+    "stage": 2,
+    "dispMid": null,
+    "dispHigh": null,
+    "ratioHighRaw": null
+   },
+   {
+    "label": "H1",
+    "stage": 2,
+    "dispMid": null,
+    "dispHigh": null,
+    "ratioHighRaw": null
+   }
+  ],
+  "margin085": [
+   {
+    "label": "M1",
+    "stage": 1,
+    "dispMid": 1385.2304,
+    "dispHigh": 2040.3826,
+    "ratioHighRaw": 0.666
+   },
+   {
+    "label": "M5",
+    "stage": 1,
+    "dispMid": 328.0863,
+    "dispHigh": 430.7861,
+    "ratioHighRaw": 0.271
+   },
+   {
+    "label": "M6",
+    "stage": 1,
+    "dispMid": 2737.801,
+    "dispHigh": 3730.6711,
+    "ratioHighRaw": 0.754
+   },
+   {
+    "label": "M7",
+    "stage": 1,
+    "dispMid": 500.0976,
+    "dispHigh": 1073.3205,
+    "ratioHighRaw": 0.587
+   },
+   {
+    "label": "M8",
+    "stage": 1,
+    "dispMid": 83.9296,
+    "dispHigh": 97.5157,
+    "ratioHighRaw": 0.08
+   },
+   {
+    "label": "H1",
+    "stage": 2,
+    "dispMid": null,
+    "dispHigh": 14.8229,
+    "ratioHighRaw": 0.011
+   }
+  ],
+  "margin080": [
+   {
+    "label": "M1",
+    "stage": 1,
+    "dispMid": 1303.7463,
+    "dispHigh": 1920.3601,
+    "ratioHighRaw": 0.627
+   },
+   {
+    "label": "M5",
+    "stage": 1,
+    "dispMid": 308.7871,
+    "dispHigh": 405.4457,
+    "ratioHighRaw": 0.255
+   },
+   {
+    "label": "M6",
+    "stage": 1,
+    "dispMid": 2576.7538,
+    "dispHigh": 3511.2198,
+    "ratioHighRaw": 0.709
+   },
+   {
+    "label": "M7",
+    "stage": 1,
+    "dispMid": 470.6801,
+    "dispHigh": 1010.184,
+    "ratioHighRaw": 0.552
+   },
+   {
+    "label": "M8",
+    "stage": 1,
+    "dispMid": 78.9925,
+    "dispHigh": 91.7794,
+    "ratioHighRaw": 0.076
+   },
+   {
+    "label": "H1",
+    "stage": 2,
+    "dispMid": null,
+    "dispHigh": 13.9509,
+    "ratioHighRaw": 0.01
+   }
+  ]
+ },
+ "caps": [
+  {
+   "label": "M1 厚い地区・第1段（大通西/2001/70㎡）",
+   "now": {
+    "low": 952.044,
+    "mid": 1466.7146,
+    "high": 2160.4051
+   },
+   "capA_highEqMid": 1466.7146,
+   "capB_highSpread20": 1932.16
+  },
+  {
+   "label": "M2 厚い地区・小面積（大通西/2001/50㎡）",
+   "now": {
+    "low": 549.0075,
+    "mid": 916.6293,
+    "high": 1412.1226
+   },
+   "capA_highEqMid": 916.6293,
+   "capB_highSpread20": 1249.09
+  },
+  {
+   "label": "M3 厚い地区・大面積（大通西/2001/90㎡）",
+   "now": {
+    "low": 1412.4968,
+    "mid": 2074.2161,
+    "high": 2966.1039
+   },
+   "capA_highEqMid": 2074.2161,
+   "capB_highSpread20": 2672.64
+  },
+  {
+   "label": "M4 厚い地区・築浅（大通西/2018/70㎡）",
+   "now": {
+    "low": 2227.5363,
+    "mid": 2451.3087,
+    "high": 2731.0202
+   },
+   "capA_highEqMid": 2451.3087,
+   "capB_highSpread20": 2731.02
+  },
+  {
+   "label": "M5 第2段（円山西町/2001/70㎡）",
+   "now": {
+    "low": 199.2095,
+    "mid": 347.3855,
+    "high": 456.1265
+   },
+   "capA_highEqMid": 347.3855,
+   "capB_highSpread20": 456.13
+  },
+  {
+   "label": "M6 第3段（伏見/2023/70㎡）",
+   "now": {
+    "low": 2275.8708,
+    "mid": 2898.8481,
+    "high": 3950.1223
+   },
+   "capA_highEqMid": 2898.8481,
+   "capB_highSpread20": 3650.72
+  },
+  {
+   "label": "M7 第4段POOL（手稲本町/2013/70㎡）",
+   "now": {
+    "low": 410.0592,
+    "mid": 529.5151,
+    "high": 1136.457
+   },
+   "capA_highEqMid": 529.5151,
+   "capB_highSpread20": 807.52
+  },
+  {
+   "label": "M8 低価格帯（清田区S1地区/2000/60㎡）",
+   "now": {
+    "low": 60.0961,
+    "mid": 88.8666,
+    "high": 103.2519
+   },
+   "capA_highEqMid": 88.8666,
+   "capB_highSpread20": 103.25
+  },
+  {
+   "label": "M9 地区未入力・区全体（中央区/2000/70㎡）",
+   "now": {
+    "low": 674.8993,
+    "mid": 1019.1752,
+    "high": 1393.7839
+   },
+   "capA_highEqMid": 1019.1752,
+   "capB_highSpread20": 1393.78
+  },
+  {
+   "label": "H1 戸建・第1段（あいの里/2008）",
+   "now": {
+    "low": null,
+    "mid": null,
+    "high": 15.6948
+   },
+   "capA_highEqMid": null,
+   "capB_highSpread20": 15.7
+  },
+  {
+   "label": "H2 戸建・第3段（伏見/2023）",
+   "now": {
+    "low": 386.9709,
+    "mid": 932.4811,
+    "high": 1277.5954
+   },
+   "capA_highEqMid": 932.4811,
+   "capB_highSpread20": 1277.59
+  },
+  {
+   "label": "H3 戸建・解体分岐（伏見/1975）",
+   "now": {
+    "low": 496.0978,
+    "mid": 644.2209,
+    "high": 813.175
+   },
+   "capA_highEqMid": 644.2209,
+   "capB_highSpread20": 813.18
+  }
+ ],
+ "actualStats": {
+  "all": {
+   "n": 60,
+   "median": 0.411,
+   "q1": 0.263,
+   "q3": 0.559,
+   "min": 0.072,
+   "max": 0.786
+  },
+  "mansion": {
+   "n": 39,
+   "median": 0.343,
+   "q1": 0.167,
+   "q3": 0.534,
+   "min": 0.072,
+   "max": 0.77
+  },
+  "house": {
+   "n": 13,
+   "median": 0.473,
+   "q1": 0.417,
+   "q3": 0.559,
+   "min": 0.273,
+   "max": 0.786
+  },
+  "land": {
+   "n": 8,
+   "median": 0.362,
+   "q1": 0.263,
+   "q3": 0.656,
+   "min": 0.1,
+   "max": 0.694
+  },
+  "batch123": {
+   "n": 22,
+   "median": 0.397,
+   "q1": 0.277,
+   "q3": 0.548,
+   "min": 0.072,
+   "max": 0.739
+  },
+  "batch45": {
+   "n": 38,
+   "median": 0.413,
+   "q1": 0.24,
+   "q3": 0.559,
+   "min": 0.083,
+   "max": 0.786
+  },
+  "bands": [
+   {
+    "band": "S<500万",
+    "n": 10,
+    "median": 0.215,
+    "q1": 0.138,
+    "q3": 0.417,
+    "min": 0.072,
+    "max": 0.625
+   },
+   {
+    "band": "500万≦S<1000万",
+    "n": 13,
+    "median": 0.409,
+    "q1": 0.133,
+    "q3": 0.51,
+    "min": 0.1,
+    "max": 0.706
+   },
+   {
+    "band": "1000万≦S<2000万",
+    "n": 17,
+    "median": 0.298,
+    "q1": 0.24,
+    "q3": 0.473,
+    "min": 0.083,
+    "max": 0.77
+   },
+   {
+    "band": "S≧2000万",
+    "n": 20,
+    "median": 0.506,
+    "q1": 0.417,
+    "q3": 0.676,
+    "min": 0.329,
+    "max": 0.786
+   }
+  ]
+ }
+}
